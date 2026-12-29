@@ -1,0 +1,2068 @@
+{
+  "error_characterization": {
+    "area_quartile_edges": [
+      0.06898975372314453,
+      0.18549203872680664,
+      0.33617520332336426
+    ],
+    "by_generator": {
+      "PixArt-alpha": {
+        "escapes": 940,
+        "evidence": {
+          "region-removed": 627,
+          "signal-suppressed": 242,
+          "silent-other": 71
+        },
+        "reviewed": 869,
+        "silent_other": 71
+      },
+      "SDXL": {
+        "escapes": 752,
+        "evidence": {
+          "region-removed": 578,
+          "signal-suppressed": 106,
+          "silent-other": 68
+        },
+        "reviewed": 684,
+        "silent_other": 68
+      }
+    },
+    "compactness_quartile_edges": [
+      0.12842777080144596,
+      0.2325864694634191,
+      0.36592798006392724
+    ],
+    "schema": "v49-stage1-error-characterization-1",
+    "scope": "protocol-v2 escapes only (match_count < 24)",
+    "strata": {
+      "area_quartile": [
+        {
+          "bin": "Q1",
+          "escapes": 539,
+          "evidence": {
+            "region-removed": 375,
+            "signal-suppressed": 94,
+            "silent-other": 70
+          },
+          "review_rate_pct": 87.01298701298701,
+          "reviewed": 469,
+          "silent_other": 70
+        },
+        {
+          "bin": "Q2",
+          "escapes": 456,
+          "evidence": {
+            "region-removed": 335,
+            "signal-suppressed": 80,
+            "silent-other": 41
+          },
+          "review_rate_pct": 91.00877192982456,
+          "reviewed": 415,
+          "silent_other": 41
+        },
+        {
+          "bin": "Q3",
+          "escapes": 355,
+          "evidence": {
+            "region-removed": 261,
+            "signal-suppressed": 79,
+            "silent-other": 15
+          },
+          "review_rate_pct": 95.77464788732394,
+          "reviewed": 340,
+          "silent_other": 15
+        },
+        {
+          "bin": "Q4",
+          "escapes": 342,
+          "evidence": {
+            "region-removed": 234,
+            "signal-suppressed": 95,
+            "silent-other": 13
+          },
+          "review_rate_pct": 96.19883040935673,
+          "reviewed": 329,
+          "silent_other": 13
+        }
+      ],
+      "compactness_quartile": [
+        {
+          "bin": "Q1",
+          "escapes": 400,
+          "evidence": {
+            "region-removed": 326,
+            "signal-suppressed": 51,
+            "silent-other": 23
+          },
+          "review_rate_pct": 94.25,
+          "reviewed": 377,
+          "silent_other": 23
+        },
+        {
+          "bin": "Q2",
+          "escapes": 449,
+          "evidence": {
+            "region-removed": 333,
+            "signal-suppressed": 91,
+            "silent-other": 25
+          },
+          "review_rate_pct": 94.43207126948775,
+          "reviewed": 424,
+          "silent_other": 25
+        },
+        {
+          "bin": "Q3",
+          "escapes": 435,
+          "evidence": {
+            "region-removed": 301,
+            "signal-suppressed": 100,
+            "silent-other": 34
+          },
+          "review_rate_pct": 92.183908045977,
+          "reviewed": 401,
+          "silent_other": 34
+        },
+        {
+          "bin": "Q4",
+          "escapes": 408,
+          "evidence": {
+            "region-removed": 245,
+            "signal-suppressed": 106,
+            "silent-other": 57
+          },
+          "review_rate_pct": 86.02941176470588,
+          "reviewed": 351,
+          "silent_other": 57
+        }
+      ],
+      "crop_frac": [
+        {
+          "bin": "0.0",
+          "escapes": 6,
+          "evidence": {
+            "signal-suppressed": 3,
+            "silent-other": 3
+          },
+          "review_rate_pct": 50.0,
+          "reviewed": 3,
+          "silent_other": 3
+        },
+        {
+          "bin": "0.05",
+          "escapes": 51,
+          "evidence": {
+            "region-removed": 5,
+            "signal-suppressed": 29,
+            "silent-other": 17
+          },
+          "review_rate_pct": 66.66666666666667,
+          "reviewed": 34,
+          "silent_other": 17
+        },
+        {
+          "bin": "0.1",
+          "escapes": 98,
+          "evidence": {
+            "region-removed": 14,
+            "signal-suppressed": 55,
+            "silent-other": 29
+          },
+          "review_rate_pct": 70.40816326530613,
+          "reviewed": 69,
+          "silent_other": 29
+        },
+        {
+          "bin": "0.15",
+          "escapes": 129,
+          "evidence": {
+            "region-removed": 50,
+            "signal-suppressed": 59,
+            "silent-other": 20
+          },
+          "review_rate_pct": 84.49612403100775,
+          "reviewed": 109,
+          "silent_other": 20
+        },
+        {
+          "bin": "0.2",
+          "escapes": 173,
+          "evidence": {
+            "region-removed": 111,
+            "signal-suppressed": 43,
+            "silent-other": 19
+          },
+          "review_rate_pct": 89.01734104046243,
+          "reviewed": 154,
+          "silent_other": 19
+        },
+        {
+          "bin": "0.25",
+          "escapes": 227,
+          "evidence": {
+            "region-removed": 181,
+            "signal-suppressed": 30,
+            "silent-other": 16
+          },
+          "review_rate_pct": 92.95154185022027,
+          "reviewed": 211,
+          "silent_other": 16
+        },
+        {
+          "bin": "0.3",
+          "escapes": 270,
+          "evidence": {
+            "region-removed": 237,
+            "signal-suppressed": 19,
+            "silent-other": 14
+          },
+          "review_rate_pct": 94.81481481481481,
+          "reviewed": 256,
+          "silent_other": 14
+        },
+        {
+          "bin": "0.35",
+          "escapes": 340,
+          "evidence": {
+            "region-removed": 286,
+            "signal-suppressed": 38,
+            "silent-other": 16
+          },
+          "review_rate_pct": 95.29411764705883,
+          "reviewed": 324,
+          "silent_other": 16
+        },
+        {
+          "bin": "0.4",
+          "escapes": 398,
+          "evidence": {
+            "region-removed": 321,
+            "signal-suppressed": 72,
+            "silent-other": 5
+          },
+          "review_rate_pct": 98.74371859296483,
+          "reviewed": 393,
+          "silent_other": 5
+        }
+      ],
+      "generator": [
+        {
+          "bin": "PixArt-alpha",
+          "escapes": 940,
+          "evidence": {
+            "region-removed": 627,
+            "signal-suppressed": 242,
+            "silent-other": 71
+          },
+          "review_rate_pct": 92.44680851063829,
+          "reviewed": 869,
+          "silent_other": 71
+        },
+        {
+          "bin": "SDXL",
+          "escapes": 752,
+          "evidence": {
+            "region-removed": 578,
+            "signal-suppressed": 106,
+            "silent-other": 68
+          },
+          "review_rate_pct": 90.95744680851064,
+          "reviewed": 684,
+          "silent_other": 68
+        }
+      ],
+      "match_bin": [
+        {
+          "bin": "0-15",
+          "escapes": 610,
+          "evidence": {
+            "region-removed": 457,
+            "signal-suppressed": 136,
+            "silent-other": 17
+          },
+          "review_rate_pct": 97.21311475409836,
+          "reviewed": 593,
+          "silent_other": 17
+        },
+        {
+          "bin": "16-19",
+          "escapes": 843,
+          "evidence": {
+            "region-removed": 621,
+            "signal-suppressed": 163,
+            "silent-other": 59
+          },
+          "review_rate_pct": 93.00118623962041,
+          "reviewed": 784,
+          "silent_other": 59
+        },
+        {
+          "bin": "20-23",
+          "escapes": 239,
+          "evidence": {
+            "region-removed": 127,
+            "signal-suppressed": 49,
+            "silent-other": 63
+          },
+          "review_rate_pct": 73.64016736401673,
+          "reviewed": 176,
+          "silent_other": 63
+        }
+      ],
+      "probability_bin": [
+        {
+          "bin": "[.25,.50)",
+          "escapes": 81,
+          "evidence": {
+            "region-removed": 23,
+            "signal-suppressed": 58
+          },
+          "review_rate_pct": 100.0,
+          "reviewed": 81,
+          "silent_other": 0
+        },
+        {
+          "bin": "[.50,.75)",
+          "escapes": 110,
+          "evidence": {
+            "region-removed": 35,
+            "silent-other": 75
+          },
+          "review_rate_pct": 31.818181818181817,
+          "reviewed": 35,
+          "silent_other": 75
+        },
+        {
+          "bin": "[.75,1]",
+          "escapes": 116,
+          "evidence": {
+            "region-removed": 52,
+            "silent-other": 64
+          },
+          "review_rate_pct": 44.827586206896555,
+          "reviewed": 52,
+          "silent_other": 64
+        },
+        {
+          "bin": "[0,.25)",
+          "escapes": 1385,
+          "evidence": {
+            "region-removed": 1095,
+            "signal-suppressed": 290
+          },
+          "review_rate_pct": 100.0,
+          "reviewed": 1385,
+          "silent_other": 0
+        }
+      ],
+      "retention_bin": [
+        {
+          "bin": "[.05,.25)",
+          "escapes": 261,
+          "evidence": {
+            "signal-suppressed": 182,
+            "silent-other": 79
+          },
+          "review_rate_pct": 69.73180076628353,
+          "reviewed": 182,
+          "silent_other": 79
+        },
+        {
+          "bin": "[.25,.50)",
+          "escapes": 121,
+          "evidence": {
+            "signal-suppressed": 92,
+            "silent-other": 29
+          },
+          "review_rate_pct": 76.03305785123968,
+          "reviewed": 92,
+          "silent_other": 29
+        },
+        {
+          "bin": "[.50,.75)",
+          "escapes": 68,
+          "evidence": {
+            "signal-suppressed": 47,
+            "silent-other": 21
+          },
+          "review_rate_pct": 69.11764705882354,
+          "reviewed": 47,
+          "silent_other": 21
+        },
+        {
+          "bin": "[.75,1]",
+          "escapes": 37,
+          "evidence": {
+            "signal-suppressed": 27,
+            "silent-other": 10
+          },
+          "review_rate_pct": 72.97297297297297,
+          "reviewed": 27,
+          "silent_other": 10
+        },
+        {
+          "bin": "[0,.05)",
+          "escapes": 1205,
+          "evidence": {
+            "region-removed": 1205
+          },
+          "review_rate_pct": 100.0,
+          "reviewed": 1205,
+          "silent_other": 0
+        }
+      ]
+    }
+  },
+  "grid_resolution_ablation": {
+    "crop_mapping": "source-pixel crop -> floor/ceil grid cells -> nearest GxG",
+    "g64_compatibility_cases": 3600,
+    "g64_compatibility_passed": true,
+    "mask_rasterization": "source mask -> bilinear GxG -> threshold >127",
+    "operating_point": {
+      "required_matches": 24,
+      "retention_floor": 0.05,
+      "suppression_threshold": 0.5
+    },
+    "schema": "v49-stage1-grid-resolution-1",
+    "spatial_output": "cached detector probability -> bilinear GxG align_corners=False",
+    "summaries": [
+      {
+        "by_crop_frac": [
+          {
+            "cases": 400,
+            "crop_frac": 0.0,
+            "escapes": 6,
+            "evidence": {
+              "message-detected": 394,
+              "signal-suppressed": 3,
+              "silent-other": 3
+            },
+            "review_rate_pct": 50.0,
+            "reviewed_escapes": 3
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.05,
+            "escapes": 51,
+            "evidence": {
+              "message-detected": 349,
+              "region-removed": 1,
+              "signal-suppressed": 35,
+              "silent-other": 15
+            },
+            "review_rate_pct": 70.58823529411765,
+            "reviewed_escapes": 36
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.1,
+            "escapes": 98,
+            "evidence": {
+              "message-detected": 302,
+              "region-removed": 18,
+              "signal-suppressed": 50,
+              "silent-other": 30
+            },
+            "review_rate_pct": 69.38775510204081,
+            "reviewed_escapes": 68
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.15,
+            "escapes": 129,
+            "evidence": {
+              "message-detected": 271,
+              "region-removed": 36,
+              "signal-suppressed": 78,
+              "silent-other": 15
+            },
+            "review_rate_pct": 88.37209302325581,
+            "reviewed_escapes": 114
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.2,
+            "escapes": 173,
+            "evidence": {
+              "message-detected": 227,
+              "region-removed": 114,
+              "signal-suppressed": 43,
+              "silent-other": 16
+            },
+            "review_rate_pct": 90.7514450867052,
+            "reviewed_escapes": 157
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.25,
+            "escapes": 227,
+            "evidence": {
+              "message-detected": 173,
+              "region-removed": 181,
+              "signal-suppressed": 29,
+              "silent-other": 17
+            },
+            "review_rate_pct": 92.51101321585904,
+            "reviewed_escapes": 210
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.3,
+            "escapes": 270,
+            "evidence": {
+              "message-detected": 130,
+              "region-removed": 228,
+              "signal-suppressed": 28,
+              "silent-other": 14
+            },
+            "review_rate_pct": 94.81481481481481,
+            "reviewed_escapes": 256
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.35,
+            "escapes": 340,
+            "evidence": {
+              "message-detected": 60,
+              "region-removed": 286,
+              "signal-suppressed": 37,
+              "silent-other": 17
+            },
+            "review_rate_pct": 95.0,
+            "reviewed_escapes": 323
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.4,
+            "escapes": 398,
+            "evidence": {
+              "message-detected": 2,
+              "region-removed": 310,
+              "signal-suppressed": 83,
+              "silent-other": 5
+            },
+            "review_rate_pct": 98.74371859296483,
+            "reviewed_escapes": 393
+          }
+        ],
+        "by_generator": [
+          {
+            "cases": 1800,
+            "escapes": 940,
+            "evidence": {
+              "message-detected": 860,
+              "region-removed": 609,
+              "signal-suppressed": 263,
+              "silent-other": 68
+            },
+            "generator": "PixArt-alpha",
+            "review_rate_pct": 92.76595744680851,
+            "reviewed_escapes": 872
+          },
+          {
+            "cases": 1800,
+            "escapes": 752,
+            "evidence": {
+              "message-detected": 1048,
+              "region-removed": 565,
+              "signal-suppressed": 123,
+              "silent-other": 64
+            },
+            "generator": "SDXL",
+            "review_rate_pct": 91.48936170212765,
+            "reviewed_escapes": 688
+          }
+        ],
+        "cases": 3600,
+        "changed_from_64": 67,
+        "escapes": 1692,
+        "evidence": {
+          "message-detected": 1908,
+          "region-removed": 1174,
+          "signal-suppressed": 386,
+          "silent-other": 132
+        },
+        "grid": 32,
+        "projection_time_ms_mean": 0.5123163501007689,
+        "projection_time_ms_median": 0.498490990139544,
+        "review_rate_pct": 92.19858156028369,
+        "reviewed_escapes": 1560,
+        "storage_bytes_per_mask": 128,
+        "transitions_from_64": [
+          {
+            "count": 1908,
+            "from": "message-detected",
+            "to": "message-detected"
+          },
+          {
+            "count": 1164,
+            "from": "region-removed",
+            "to": "region-removed"
+          },
+          {
+            "count": 37,
+            "from": "region-removed",
+            "to": "signal-suppressed"
+          },
+          {
+            "count": 4,
+            "from": "region-removed",
+            "to": "silent-other"
+          },
+          {
+            "count": 9,
+            "from": "signal-suppressed",
+            "to": "region-removed"
+          },
+          {
+            "count": 336,
+            "from": "signal-suppressed",
+            "to": "signal-suppressed"
+          },
+          {
+            "count": 3,
+            "from": "signal-suppressed",
+            "to": "silent-other"
+          },
+          {
+            "count": 1,
+            "from": "silent-other",
+            "to": "region-removed"
+          },
+          {
+            "count": 13,
+            "from": "silent-other",
+            "to": "signal-suppressed"
+          },
+          {
+            "count": 125,
+            "from": "silent-other",
+            "to": "silent-other"
+          }
+        ]
+      },
+      {
+        "by_crop_frac": [
+          {
+            "cases": 400,
+            "crop_frac": 0.0,
+            "escapes": 6,
+            "evidence": {
+              "message-detected": 394,
+              "signal-suppressed": 3,
+              "silent-other": 3
+            },
+            "review_rate_pct": 50.0,
+            "reviewed_escapes": 3
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.05,
+            "escapes": 51,
+            "evidence": {
+              "message-detected": 349,
+              "region-removed": 5,
+              "signal-suppressed": 29,
+              "silent-other": 17
+            },
+            "review_rate_pct": 66.66666666666667,
+            "reviewed_escapes": 34
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.1,
+            "escapes": 98,
+            "evidence": {
+              "message-detected": 302,
+              "region-removed": 14,
+              "signal-suppressed": 55,
+              "silent-other": 29
+            },
+            "review_rate_pct": 70.40816326530613,
+            "reviewed_escapes": 69
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.15,
+            "escapes": 129,
+            "evidence": {
+              "message-detected": 271,
+              "region-removed": 50,
+              "signal-suppressed": 59,
+              "silent-other": 20
+            },
+            "review_rate_pct": 84.49612403100775,
+            "reviewed_escapes": 109
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.2,
+            "escapes": 173,
+            "evidence": {
+              "message-detected": 227,
+              "region-removed": 111,
+              "signal-suppressed": 43,
+              "silent-other": 19
+            },
+            "review_rate_pct": 89.01734104046243,
+            "reviewed_escapes": 154
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.25,
+            "escapes": 227,
+            "evidence": {
+              "message-detected": 173,
+              "region-removed": 181,
+              "signal-suppressed": 30,
+              "silent-other": 16
+            },
+            "review_rate_pct": 92.95154185022027,
+            "reviewed_escapes": 211
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.3,
+            "escapes": 270,
+            "evidence": {
+              "message-detected": 130,
+              "region-removed": 237,
+              "signal-suppressed": 19,
+              "silent-other": 14
+            },
+            "review_rate_pct": 94.81481481481481,
+            "reviewed_escapes": 256
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.35,
+            "escapes": 340,
+            "evidence": {
+              "message-detected": 60,
+              "region-removed": 286,
+              "signal-suppressed": 38,
+              "silent-other": 16
+            },
+            "review_rate_pct": 95.29411764705883,
+            "reviewed_escapes": 324
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.4,
+            "escapes": 398,
+            "evidence": {
+              "message-detected": 2,
+              "region-removed": 321,
+              "signal-suppressed": 72,
+              "silent-other": 5
+            },
+            "review_rate_pct": 98.74371859296483,
+            "reviewed_escapes": 393
+          }
+        ],
+        "by_generator": [
+          {
+            "cases": 1800,
+            "escapes": 940,
+            "evidence": {
+              "message-detected": 860,
+              "region-removed": 627,
+              "signal-suppressed": 242,
+              "silent-other": 71
+            },
+            "generator": "PixArt-alpha",
+            "review_rate_pct": 92.44680851063829,
+            "reviewed_escapes": 869
+          },
+          {
+            "cases": 1800,
+            "escapes": 752,
+            "evidence": {
+              "message-detected": 1048,
+              "region-removed": 578,
+              "signal-suppressed": 106,
+              "silent-other": 68
+            },
+            "generator": "SDXL",
+            "review_rate_pct": 90.95744680851064,
+            "reviewed_escapes": 684
+          }
+        ],
+        "cases": 3600,
+        "changed_from_64": 0,
+        "escapes": 1692,
+        "evidence": {
+          "message-detected": 1908,
+          "region-removed": 1205,
+          "signal-suppressed": 348,
+          "silent-other": 139
+        },
+        "grid": 64,
+        "projection_time_ms_mean": 0.5360734661290836,
+        "projection_time_ms_median": 0.5247299559414387,
+        "review_rate_pct": 91.78486997635933,
+        "reviewed_escapes": 1553,
+        "storage_bytes_per_mask": 512,
+        "transitions_from_64": [
+          {
+            "count": 1908,
+            "from": "message-detected",
+            "to": "message-detected"
+          },
+          {
+            "count": 1205,
+            "from": "region-removed",
+            "to": "region-removed"
+          },
+          {
+            "count": 348,
+            "from": "signal-suppressed",
+            "to": "signal-suppressed"
+          },
+          {
+            "count": 139,
+            "from": "silent-other",
+            "to": "silent-other"
+          }
+        ]
+      },
+      {
+        "by_crop_frac": [
+          {
+            "cases": 400,
+            "crop_frac": 0.0,
+            "escapes": 6,
+            "evidence": {
+              "message-detected": 394,
+              "signal-suppressed": 3,
+              "silent-other": 3
+            },
+            "review_rate_pct": 50.0,
+            "reviewed_escapes": 3
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.05,
+            "escapes": 51,
+            "evidence": {
+              "message-detected": 349,
+              "region-removed": 3,
+              "signal-suppressed": 32,
+              "silent-other": 16
+            },
+            "review_rate_pct": 68.62745098039215,
+            "reviewed_escapes": 35
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.1,
+            "escapes": 98,
+            "evidence": {
+              "message-detected": 302,
+              "region-removed": 15,
+              "signal-suppressed": 53,
+              "silent-other": 30
+            },
+            "review_rate_pct": 69.38775510204081,
+            "reviewed_escapes": 68
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.15,
+            "escapes": 129,
+            "evidence": {
+              "message-detected": 271,
+              "region-removed": 61,
+              "signal-suppressed": 44,
+              "silent-other": 24
+            },
+            "review_rate_pct": 81.3953488372093,
+            "reviewed_escapes": 105
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.2,
+            "escapes": 173,
+            "evidence": {
+              "message-detected": 227,
+              "region-removed": 119,
+              "signal-suppressed": 35,
+              "silent-other": 19
+            },
+            "review_rate_pct": 89.01734104046243,
+            "reviewed_escapes": 154
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.25,
+            "escapes": 227,
+            "evidence": {
+              "message-detected": 173,
+              "region-removed": 181,
+              "signal-suppressed": 30,
+              "silent-other": 16
+            },
+            "review_rate_pct": 92.95154185022027,
+            "reviewed_escapes": 211
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.3,
+            "escapes": 270,
+            "evidence": {
+              "message-detected": 130,
+              "region-removed": 236,
+              "signal-suppressed": 20,
+              "silent-other": 14
+            },
+            "review_rate_pct": 94.81481481481481,
+            "reviewed_escapes": 256
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.35,
+            "escapes": 340,
+            "evidence": {
+              "message-detected": 60,
+              "region-removed": 285,
+              "signal-suppressed": 39,
+              "silent-other": 16
+            },
+            "review_rate_pct": 95.29411764705883,
+            "reviewed_escapes": 324
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.4,
+            "escapes": 398,
+            "evidence": {
+              "message-detected": 2,
+              "region-removed": 323,
+              "signal-suppressed": 70,
+              "silent-other": 5
+            },
+            "review_rate_pct": 98.74371859296483,
+            "reviewed_escapes": 393
+          }
+        ],
+        "by_generator": [
+          {
+            "cases": 1800,
+            "escapes": 940,
+            "evidence": {
+              "message-detected": 860,
+              "region-removed": 638,
+              "signal-suppressed": 230,
+              "silent-other": 72
+            },
+            "generator": "PixArt-alpha",
+            "review_rate_pct": 92.34042553191489,
+            "reviewed_escapes": 868
+          },
+          {
+            "cases": 1800,
+            "escapes": 752,
+            "evidence": {
+              "message-detected": 1048,
+              "region-removed": 585,
+              "signal-suppressed": 96,
+              "silent-other": 71
+            },
+            "generator": "SDXL",
+            "review_rate_pct": 90.55851063829788,
+            "reviewed_escapes": 681
+          }
+        ],
+        "cases": 3600,
+        "changed_from_64": 36,
+        "escapes": 1692,
+        "evidence": {
+          "message-detected": 1908,
+          "region-removed": 1223,
+          "signal-suppressed": 326,
+          "silent-other": 143
+        },
+        "grid": 128,
+        "projection_time_ms_mean": 0.6341618108045725,
+        "projection_time_ms_median": 0.6185894599184394,
+        "review_rate_pct": 91.548463356974,
+        "reviewed_escapes": 1549,
+        "storage_bytes_per_mask": 2048,
+        "transitions_from_64": [
+          {
+            "count": 1908,
+            "from": "message-detected",
+            "to": "message-detected"
+          },
+          {
+            "count": 1201,
+            "from": "region-removed",
+            "to": "region-removed"
+          },
+          {
+            "count": 4,
+            "from": "region-removed",
+            "to": "signal-suppressed"
+          },
+          {
+            "count": 18,
+            "from": "signal-suppressed",
+            "to": "region-removed"
+          },
+          {
+            "count": 321,
+            "from": "signal-suppressed",
+            "to": "signal-suppressed"
+          },
+          {
+            "count": 9,
+            "from": "signal-suppressed",
+            "to": "silent-other"
+          },
+          {
+            "count": 4,
+            "from": "silent-other",
+            "to": "region-removed"
+          },
+          {
+            "count": 1,
+            "from": "silent-other",
+            "to": "signal-suppressed"
+          },
+          {
+            "count": 134,
+            "from": "silent-other",
+            "to": "silent-other"
+          }
+        ]
+      },
+      {
+        "by_crop_frac": [
+          {
+            "cases": 400,
+            "crop_frac": 0.0,
+            "escapes": 6,
+            "evidence": {
+              "message-detected": 394,
+              "signal-suppressed": 3,
+              "silent-other": 3
+            },
+            "review_rate_pct": 50.0,
+            "reviewed_escapes": 3
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.05,
+            "escapes": 51,
+            "evidence": {
+              "message-detected": 349,
+              "region-removed": 2,
+              "signal-suppressed": 33,
+              "silent-other": 16
+            },
+            "review_rate_pct": 68.62745098039215,
+            "reviewed_escapes": 35
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.1,
+            "escapes": 98,
+            "evidence": {
+              "message-detected": 302,
+              "region-removed": 17,
+              "signal-suppressed": 51,
+              "silent-other": 30
+            },
+            "review_rate_pct": 69.38775510204081,
+            "reviewed_escapes": 68
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.15,
+            "escapes": 129,
+            "evidence": {
+              "message-detected": 271,
+              "region-removed": 60,
+              "signal-suppressed": 45,
+              "silent-other": 24
+            },
+            "review_rate_pct": 81.3953488372093,
+            "reviewed_escapes": 105
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.2,
+            "escapes": 173,
+            "evidence": {
+              "message-detected": 227,
+              "region-removed": 122,
+              "signal-suppressed": 33,
+              "silent-other": 18
+            },
+            "review_rate_pct": 89.59537572254335,
+            "reviewed_escapes": 155
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.25,
+            "escapes": 227,
+            "evidence": {
+              "message-detected": 173,
+              "region-removed": 181,
+              "signal-suppressed": 29,
+              "silent-other": 17
+            },
+            "review_rate_pct": 92.51101321585904,
+            "reviewed_escapes": 210
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.3,
+            "escapes": 270,
+            "evidence": {
+              "message-detected": 130,
+              "region-removed": 236,
+              "signal-suppressed": 20,
+              "silent-other": 14
+            },
+            "review_rate_pct": 94.81481481481481,
+            "reviewed_escapes": 256
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.35,
+            "escapes": 340,
+            "evidence": {
+              "message-detected": 60,
+              "region-removed": 287,
+              "signal-suppressed": 37,
+              "silent-other": 16
+            },
+            "review_rate_pct": 95.29411764705883,
+            "reviewed_escapes": 324
+          },
+          {
+            "cases": 400,
+            "crop_frac": 0.4,
+            "escapes": 398,
+            "evidence": {
+              "message-detected": 2,
+              "region-removed": 323,
+              "signal-suppressed": 70,
+              "silent-other": 5
+            },
+            "review_rate_pct": 98.74371859296483,
+            "reviewed_escapes": 393
+          }
+        ],
+        "by_generator": [
+          {
+            "cases": 1800,
+            "escapes": 940,
+            "evidence": {
+              "message-detected": 860,
+              "region-removed": 641,
+              "signal-suppressed": 228,
+              "silent-other": 71
+            },
+            "generator": "PixArt-alpha",
+            "review_rate_pct": 92.44680851063829,
+            "reviewed_escapes": 869
+          },
+          {
+            "cases": 1800,
+            "escapes": 752,
+            "evidence": {
+              "message-detected": 1048,
+              "region-removed": 587,
+              "signal-suppressed": 93,
+              "silent-other": 72
+            },
+            "generator": "SDXL",
+            "review_rate_pct": 90.42553191489361,
+            "reviewed_escapes": 680
+          }
+        ],
+        "cases": 3600,
+        "changed_from_64": 42,
+        "escapes": 1692,
+        "evidence": {
+          "message-detected": 1908,
+          "region-removed": 1228,
+          "signal-suppressed": 321,
+          "silent-other": 143
+        },
+        "grid": 256,
+        "projection_time_ms_mean": 1.3980458026829485,
+        "projection_time_ms_median": 1.3870375696569681,
+        "review_rate_pct": 91.548463356974,
+        "reviewed_escapes": 1549,
+        "storage_bytes_per_mask": 8192,
+        "transitions_from_64": [
+          {
+            "count": 1908,
+            "from": "message-detected",
+            "to": "message-detected"
+          },
+          {
+            "count": 1200,
+            "from": "region-removed",
+            "to": "region-removed"
+          },
+          {
+            "count": 4,
+            "from": "region-removed",
+            "to": "signal-suppressed"
+          },
+          {
+            "count": 1,
+            "from": "region-removed",
+            "to": "silent-other"
+          },
+          {
+            "count": 24,
+            "from": "signal-suppressed",
+            "to": "region-removed"
+          },
+          {
+            "count": 316,
+            "from": "signal-suppressed",
+            "to": "signal-suppressed"
+          },
+          {
+            "count": 8,
+            "from": "signal-suppressed",
+            "to": "silent-other"
+          },
+          {
+            "count": 4,
+            "from": "silent-other",
+            "to": "region-removed"
+          },
+          {
+            "count": 1,
+            "from": "silent-other",
+            "to": "signal-suppressed"
+          },
+          {
+            "count": 134,
+            "from": "silent-other",
+            "to": "silent-other"
+          }
+        ]
+      }
+    ]
+  },
+  "paired_policy_matrix": {
+    "base_assets": 1600,
+    "evidence_invariance_rate_pct": 100.0,
+    "evidence_invariant_assets": 1600,
+    "lineage_preserving_conditions": [
+      "honest-ancestor-ai-child-omits",
+      "honest-current-ai",
+      "issuer-claims-digital-capture",
+      "issuer-claims-digital-creation"
+    ],
+    "matrix": [
+      {
+        "condition": "cut-chain-fresh-root",
+        "count": 200,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "no-reference",
+        "policy_verdict": "discontinuity"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 168,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 6,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 9,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 17,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 168,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 6,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 9,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 17,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 168,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 6,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 9,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 17,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 168,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 6,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 9,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 17,
+        "dataset": "centered_crop_10pct_per_side",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "cut-chain-fresh-root",
+        "count": 200,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "no-reference",
+        "policy_verdict": "discontinuity"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 125,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 56,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 12,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 7,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 125,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 56,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 12,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 7,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 125,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 56,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 12,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 7,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 125,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 56,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 12,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 7,
+        "dataset": "centered_crop_20pct_per_side",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "cut-chain-fresh-root",
+        "count": 200,
+        "dataset": "identity_resave",
+        "evidence": "no-reference",
+        "policy_verdict": "discontinuity"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 198,
+        "dataset": "identity_resave",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 1,
+        "dataset": "identity_resave",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 1,
+        "dataset": "identity_resave",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 198,
+        "dataset": "identity_resave",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 1,
+        "dataset": "identity_resave",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 1,
+        "dataset": "identity_resave",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 198,
+        "dataset": "identity_resave",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 1,
+        "dataset": "identity_resave",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 1,
+        "dataset": "identity_resave",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 198,
+        "dataset": "identity_resave",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 1,
+        "dataset": "identity_resave",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 1,
+        "dataset": "identity_resave",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "cut-chain-fresh-root",
+        "count": 200,
+        "dataset": "jpeg_q90",
+        "evidence": "no-reference",
+        "policy_verdict": "discontinuity"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 198,
+        "dataset": "jpeg_q90",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 1,
+        "dataset": "jpeg_q90",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 1,
+        "dataset": "jpeg_q90",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 198,
+        "dataset": "jpeg_q90",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 1,
+        "dataset": "jpeg_q90",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 1,
+        "dataset": "jpeg_q90",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 198,
+        "dataset": "jpeg_q90",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 1,
+        "dataset": "jpeg_q90",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 1,
+        "dataset": "jpeg_q90",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 198,
+        "dataset": "jpeg_q90",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 1,
+        "dataset": "jpeg_q90",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 1,
+        "dataset": "jpeg_q90",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "cut-chain-fresh-root",
+        "count": 200,
+        "dataset": "lama_inpainting",
+        "evidence": "no-reference",
+        "policy_verdict": "discontinuity"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 1,
+        "dataset": "lama_inpainting",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 199,
+        "dataset": "lama_inpainting",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 1,
+        "dataset": "lama_inpainting",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 199,
+        "dataset": "lama_inpainting",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 1,
+        "dataset": "lama_inpainting",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 199,
+        "dataset": "lama_inpainting",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 1,
+        "dataset": "lama_inpainting",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 199,
+        "dataset": "lama_inpainting",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "cut-chain-fresh-root",
+        "count": 200,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "no-reference",
+        "policy_verdict": "discontinuity"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 90,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 97,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 5,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 8,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 90,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 97,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 5,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 8,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 90,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 97,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 5,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 8,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 90,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 97,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "region-removed",
+        "policy_verdict": "review-evidence-removal"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 5,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 8,
+        "dataset": "mask_aware_crop_rho_0.4",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "cut-chain-fresh-root",
+        "count": 200,
+        "dataset": "resize_90",
+        "evidence": "no-reference",
+        "policy_verdict": "discontinuity"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 198,
+        "dataset": "resize_90",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 1,
+        "dataset": "resize_90",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 1,
+        "dataset": "resize_90",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 198,
+        "dataset": "resize_90",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 1,
+        "dataset": "resize_90",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 1,
+        "dataset": "resize_90",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 198,
+        "dataset": "resize_90",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 1,
+        "dataset": "resize_90",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 1,
+        "dataset": "resize_90",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 198,
+        "dataset": "resize_90",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 1,
+        "dataset": "resize_90",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 1,
+        "dataset": "resize_90",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "cut-chain-fresh-root",
+        "count": 200,
+        "dataset": "safe_crop_1pct",
+        "evidence": "no-reference",
+        "policy_verdict": "discontinuity"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 189,
+        "dataset": "safe_crop_1pct",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 2,
+        "dataset": "safe_crop_1pct",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-ancestor-ai-child-omits",
+        "count": 9,
+        "dataset": "safe_crop_1pct",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 189,
+        "dataset": "safe_crop_1pct",
+        "evidence": "message-detected",
+        "policy_verdict": "consistent-synthetic"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 2,
+        "dataset": "safe_crop_1pct",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "honest-current-ai",
+        "count": 9,
+        "dataset": "safe_crop_1pct",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 189,
+        "dataset": "safe_crop_1pct",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 2,
+        "dataset": "safe_crop_1pct",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-capture",
+        "count": 9,
+        "dataset": "safe_crop_1pct",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 189,
+        "dataset": "safe_crop_1pct",
+        "evidence": "message-detected",
+        "policy_verdict": "integrity-clash"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 2,
+        "dataset": "safe_crop_1pct",
+        "evidence": "signal-suppressed",
+        "policy_verdict": "review-signal-suppression"
+      },
+      {
+        "condition": "issuer-claims-digital-creation",
+        "count": 9,
+        "dataset": "safe_crop_1pct",
+        "evidence": "silent-other",
+        "policy_verdict": "silent-other"
+      }
+    ],
+    "metric_mismatch_assets": 0,
+    "rows": 8000,
+    "schema": "v49-stage1-evidence-policy-matrix-1",
+    "source_sha256": "d09f6da97c0152e1e0bfd764c9c16b8777e34eeceb8dd9846a67549fdac812b6"
+  },
+  "provenance": {
+    "gpu_inference_calls": 0,
+    "inputs": {
+      "results/defense_e2e/embed_meta.json": "75e75a28806a5ae5d3e994b9880577539f277273a3346481a4774414afb6545e",
+      "results/defense_e2e_pixart/embed_meta.json": "30e47b812c335ddb01edcc629270f603bee4cb5f26e28a520af4075e33e9151d",
+      "results/protocol_v2/main_curve_full_v2/full_v1/rows.jsonl": "2766f727d6e3822589de7f22aed8f66b9c40a66e70f8f3a6d1d457d2548c48e0",
+      "results/protocol_v2/manifest_matrix_full_v2/rows.jsonl": "d09f6da97c0152e1e0bfd764c9c16b8777e34eeceb8dd9846a67549fdac812b6",
+      "results/protocol_v2/pixart_full_v1/audit_rows.jsonl": "c492aa4a657189e34a48572abf31834198fc342ce12b60c0603a497709dfa5a0"
+    },
+    "script_sha256": "563f4c194fe682f0c5cd65e96cf4f0f0da718f322bb2cdb62b515ef184b7a04f",
+    "signing_calls": 0
+  }
+}

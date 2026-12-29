@@ -1,0 +1,15 @@
+{
+  "acceptance_passed": true,
+  "conditions": {
+    "crop_crop": 200,
+    "crop_inpaint": 200,
+    "crop_resize": 200,
+    "inpaint_crop": 200
+  },
+  "config_sha256": "2bb43cf1cbe47ce0ca1b2e0d7cc54d392b562620ab40341ebe81141a0f8310f1",
+  "records": 800,
+  "registry_sha256": "ff6c02c6f14a1fe2f8e5978649c0fa6ea7449a0459340c20806c51a6fc6f11cb",
+  "rows_sha256": "2b01cee8493ee2413eb4513eeb8e93c3055134c7727ea23008a4a0ab464062a6",
+  "schema": "v49-stage3-multistep-pixels-final-1",
+  "sources": 200
+}

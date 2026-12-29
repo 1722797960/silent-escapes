@@ -1,0 +1,25 @@
+{
+  "schema": "v49-stage2-affine-config-1",
+  "frozen_before_pixel_generation": true,
+  "output_canvas": "same-size",
+  "image_resample": "BICUBIC",
+  "mask_resample": "NEAREST",
+  "fill_rgb": [0, 0, 0],
+  "engineering_tolerance": {
+    "retention_absolute_delta_max": 0.05,
+    "evidence_state_must_match_oracle": true,
+    "projection_iou_is_reported_not_tuned": true
+  },
+  "conditions": [
+    {"name": "rotate_m05deg", "family": "rotation", "degrees": -5.0},
+    {"name": "rotate_m02deg", "family": "rotation", "degrees": -2.0},
+    {"name": "rotate_p02deg", "family": "rotation", "degrees": 2.0},
+    {"name": "rotate_p05deg", "family": "rotation", "degrees": 5.0},
+    {"name": "scale_095", "family": "scale", "factor": 0.95},
+    {"name": "scale_105", "family": "scale", "factor": 1.05},
+    {"name": "translate_x_m05", "family": "translation", "dx_fraction": -0.05, "dy_fraction": 0.0},
+    {"name": "translate_x_p05", "family": "translation", "dx_fraction": 0.05, "dy_fraction": 0.0},
+    {"name": "translate_y_m05", "family": "translation", "dx_fraction": 0.0, "dy_fraction": -0.05},
+    {"name": "translate_y_p05", "family": "translation", "dx_fraction": 0.0, "dy_fraction": 0.05}
+  ]
+}

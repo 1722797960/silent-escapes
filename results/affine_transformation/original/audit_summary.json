@@ -1,0 +1,281 @@
+{
+  "acceptance_passed": true,
+  "artifacts": {
+    "audit_rows_sha256": "e492f8f6902111104e2654cddfc548beec1d5fa7f217779efa07e8951d1fec91",
+    "config_sha256": "0d05658bf6180eed81728b96a10ca51b3a18d4165ab1b5a24392c706c2aa3072",
+    "pixel_rows_sha256": "c7530f36f5465ede485d94b0a7e9f1fe8176a675f53d2c74e75f2e53ac3bbb1f",
+    "script_sha256": "8fa7b671a6b0d65d36b3cd63384448473cad60f417457c894692ea8bdf601db7",
+    "sign_rows_sha256": "6ca84dc6617ce89b7d17fc8048de23f2ed06fb21b78a65cae83ff8a9c799c5fd",
+    "wam_rows_sha256": "1157ccb5f43a01c436ae8206d413737eca9159438e01dd4b50b588d361203b77"
+  },
+  "engineering_failures": 0,
+  "engineering_tolerance": {
+    "evidence_state_must_match_oracle": true,
+    "projection_iou_is_reported_not_tuned": true,
+    "retention_absolute_delta_max": 0.05
+  },
+  "failure_case_ids": [],
+  "per_condition": {
+    "rotate_m02deg": {
+      "evidence_states": {
+        "message-detected": 188,
+        "signal-suppressed": 2,
+        "silent-other": 10
+      },
+      "median_psnr_db": 17.29193362837358,
+      "median_ssim": 0.5303224187181326,
+      "message_escapes": 12,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 0.00018631781208977571,
+      "same_scope_median_projection_iou": 0.986119027930539,
+      "signed_scope_oracle_evidence_states": {
+        "message-detected": 188,
+        "signal-suppressed": 2,
+        "silent-other": 10
+      },
+      "source_mask_max_retention_abs_delta": 0.009013109864864477,
+      "source_mask_median_projection_iou": 0.9559590594413941,
+      "source_mask_oracle_evidence_states": {
+        "message-detected": 188,
+        "signal-suppressed": 2,
+        "silent-other": 10
+      }
+    },
+    "rotate_m05deg": {
+      "evidence_states": {
+        "message-detected": 186,
+        "signal-suppressed": 3,
+        "silent-other": 11
+      },
+      "median_psnr_db": 14.265967142368165,
+      "median_ssim": 0.4576062023003762,
+      "message_escapes": 14,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 5.666722671027191e-05,
+      "same_scope_median_projection_iou": 0.9841783921155396,
+      "signed_scope_oracle_evidence_states": {
+        "message-detected": 186,
+        "signal-suppressed": 3,
+        "silent-other": 11
+      },
+      "source_mask_max_retention_abs_delta": 0.008373610075321447,
+      "source_mask_median_projection_iou": 0.9532069425901202,
+      "source_mask_oracle_evidence_states": {
+        "message-detected": 186,
+        "signal-suppressed": 3,
+        "silent-other": 11
+      }
+    },
+    "rotate_p02deg": {
+      "evidence_states": {
+        "message-detected": 189,
+        "signal-suppressed": 3,
+        "silent-other": 8
+      },
+      "median_psnr_db": 17.285053778999597,
+      "median_ssim": 0.5304422000300406,
+      "message_escapes": 11,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 0.00038202244353380266,
+      "same_scope_median_projection_iou": 0.9850480124342623,
+      "signed_scope_oracle_evidence_states": {
+        "message-detected": 189,
+        "signal-suppressed": 3,
+        "silent-other": 8
+      },
+      "source_mask_max_retention_abs_delta": 0.05426911313094673,
+      "source_mask_median_projection_iou": 0.9556646141618559,
+      "source_mask_oracle_evidence_states": {
+        "message-detected": 189,
+        "signal-suppressed": 3,
+        "silent-other": 8
+      }
+    },
+    "rotate_p05deg": {
+      "evidence_states": {
+        "message-detected": 185,
+        "signal-suppressed": 1,
+        "silent-other": 14
+      },
+      "median_psnr_db": 14.346330044719853,
+      "median_ssim": 0.45765325154100084,
+      "message_escapes": 15,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 0.0001579688994998163,
+      "same_scope_median_projection_iou": 0.9843339943324236,
+      "signed_scope_oracle_evidence_states": {
+        "message-detected": 185,
+        "signal-suppressed": 1,
+        "silent-other": 14
+      },
+      "source_mask_max_retention_abs_delta": 0.03461047702769304,
+      "source_mask_median_projection_iou": 0.9529346622369879,
+      "source_mask_oracle_evidence_states": {
+        "message-detected": 185,
+        "signal-suppressed": 1,
+        "silent-other": 14
+      }
+    },
+    "scale_095": {
+      "evidence_states": {
+        "message-detected": 183,
+        "signal-suppressed": 6,
+        "silent-other": 11
+      },
+      "median_psnr_db": 13.101684820031824,
+      "median_ssim": 0.4501907972133665,
+      "message_escapes": 17,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 0.0,
+      "same_scope_median_projection_iou": 0.9843023711651975,
+      "signed_scope_oracle_evidence_states": {
+        "message-detected": 183,
+        "signal-suppressed": 6,
+        "silent-other": 11
+      },
+      "source_mask_max_retention_abs_delta": 0.0,
+      "source_mask_median_projection_iou": 0.9559709241952232,
+      "source_mask_oracle_evidence_states": {
+        "message-detected": 183,
+        "signal-suppressed": 6,
+        "silent-other": 11
+      }
+    },
+    "scale_105": {
+      "evidence_states": {
+        "message-detected": 186,
+        "signal-suppressed": 3,
+        "silent-other": 11
+      },
+      "median_psnr_db": 16.829986324731763,
+      "median_ssim": 0.5124768131209556,
+      "message_escapes": 14,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 0.007503658277759784,
+      "same_scope_median_projection_iou": 0.9879948761058405,
+      "signed_scope_oracle_evidence_states": {
+        "message-detected": 186,
+        "signal-suppressed": 3,
+        "silent-other": 11
+      },
+      "source_mask_max_retention_abs_delta": 0.04037245924845145,
+      "source_mask_median_projection_iou": 0.9546596619460941,
+      "source_mask_oracle_evidence_states": {
+        "message-detected": 186,
+        "signal-suppressed": 3,
+        "silent-other": 11
+      }
+    },
+    "translate_x_m05": {
+      "evidence_states": {
+        "message-detected": 185,
+        "signal-suppressed": 2,
+        "silent-other": 13
+      },
+      "median_psnr_db": 12.871370778531935,
+      "median_ssim": 0.43549941285871896,
+      "message_escapes": 15,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 0.003064516129032302,
+      "same_scope_median_projection_iou": 1.0,
+      "signed_scope_oracle_evidence_states": {
+        "message-detected": 185,
+        "signal-suppressed": 2,
+        "silent-other": 13
+      },
+      "source_mask_max_retention_abs_delta": 0.0179893507706681,
+      "source_mask_median_projection_iou": 0.9801324503311258,
+      "source_mask_oracle_evidence_states": {
+        "message-detected": 185,
+        "signal-suppressed": 2,
+        "silent-other": 13
+      }
+    },
+    "translate_x_p05": {
+      "evidence_states": {
+        "message-detected": 166,
+        "signal-suppressed": 2,
+        "silent-other": 32
+      },
+      "median_psnr_db": 12.91975524973083,
+      "median_ssim": 0.4357893934672219,
+      "message_escapes": 34,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 0.0015169902912621769,
+      "same_scope_median_projection_iou": 1.0,
+      "signed_scope_oracle_evidence_states": {
+        "message-detected": 166,
+        "signal-suppressed": 2,
+        "silent-other": 32
+      },
+      "source_mask_max_retention_abs_delta": 0.025445246279811595,
+      "source_mask_median_projection_iou": 0.9825087412587412,
+      "source_mask_oracle_evidence_states": {
+        "message-detected": 166,
+        "signal-suppressed": 2,
+        "silent-other": 32
+      }
+    },
+    "translate_y_m05": {
+      "evidence_states": {
+        "message-detected": 182,
+        "signal-suppressed": 4,
+        "silent-other": 14
+      },
+      "median_psnr_db": 13.077583570910436,
+      "median_ssim": 0.4340050005871641,
+      "message_escapes": 18,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 0.0033653846153846034,
+      "same_scope_median_projection_iou": 1.0,
+      "signed_scope_oracle_evidence_states": {
+        "message-detected": 182,
+        "signal-suppressed": 4,
+        "silent-other": 14
+      },
+      "source_mask_max_retention_abs_delta": 0.05093524361817048,
+      "source_mask_median_projection_iou": 0.9807819663779929,
+      "source_mask_oracle_evidence_states": {
+        "message-detected": 182,
+        "signal-suppressed": 4,
+        "silent-other": 14
+      }
+    },
+    "translate_y_p05": {
+      "evidence_states": {
+        "message-detected": 184,
+        "signal-suppressed": 3,
+        "silent-other": 13
+      },
+      "median_psnr_db": 12.798141576142402,
+      "median_ssim": 0.4340596483693471,
+      "message_escapes": 16,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 0.002064220183486787,
+      "same_scope_median_projection_iou": 1.0,
+      "signed_scope_oracle_evidence_states": {
+        "message-detected": 184,
+        "signal-suppressed": 3,
+        "silent-other": 13
+      },
+      "source_mask_max_retention_abs_delta": 0.03313330236877682,
+      "source_mask_median_projection_iou": 0.9788721916381491,
+      "source_mask_oracle_evidence_states": {
+        "message-detected": 184,
+        "signal-suppressed": 3,
+        "silent-other": 13
+      }
+    }
+  },
+  "records": 2000,
+  "same_scope_evidence_mismatches": 0,
+  "same_scope_max_retention_abs_delta": 0.007503658277759784,
+  "same_scope_median_projection_iou": 0.9936305732484076,
+  "same_scope_min_projection_iou": 0.8214285714285714,
+  "schema": "v49-stage3-affine-audit-1",
+  "source_mask_evidence_mismatches": 0,
+  "source_mask_max_retention_abs_delta": 0.05426911313094673,
+  "source_mask_median_projection_iou": 0.9657617979033393,
+  "source_mask_min_projection_iou": 0.65625,
+  "valid_manifests": 2000
+}

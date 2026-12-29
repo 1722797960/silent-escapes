@@ -1,0 +1,22 @@
+{
+  "analyze_locked_test": "src/statistics/analyze_locked_test.py",
+  "audit_detector_cache": "src/verification/audit_detector_cache.py",
+  "audit_locked_test_report": "src/verification/audit_locked_test_report.py",
+  "audit_pixel_conditions": "src/verification/audit_pixel_conditions.py",
+  "audit_regional_wam": "src/verification/audit_regional_wam.py",
+  "audit_sam": "src/segmentation/audit_sam.py",
+  "cache_detector_outputs": "src/verification/cache_detector_outputs.py",
+  "embed_regional_wam": "src/watermarking/embed_regional_wam.py",
+  "encode_pixart_prompts": "src/generation/encode_pixart_prompts.py",
+  "generate_pixart": "src/generation/generate_pixart.py",
+  "generate_pixel_conditions": "src/image_editing/generate_pixel_conditions.py",
+  "generate_sdxl": "src/generation/generate_sdxl.py",
+  "provenance_pixart_analysis": "src/provenance/provenance_pixart_analysis.py",
+  "provenance_pixart_audit": "src/provenance/provenance_pixart_audit.py",
+  "provenance_pixart_cohort": "src/provenance/provenance_pixart_cohort.py",
+  "provenance_pixart_cohort_audit": "src/provenance/provenance_pixart_cohort_audit.py",
+  "provenance_pixart_inventory": "src/provenance/provenance_pixart_inventory.py",
+  "provenance_pixart_verify": "src/provenance/provenance_pixart_verify.py",
+  "sam_segment": "src/segmentation/sam_segment.py",
+  "segment_sam": "src/segmentation/segment_sam.py"
+}

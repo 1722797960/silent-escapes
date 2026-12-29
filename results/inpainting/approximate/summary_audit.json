@@ -1,0 +1,10 @@
+{
+  "audit": "v54_approx_mask_summary_audit_v1",
+  "case_count": 12600,
+  "check_count": 918,
+  "qualified_source_count": 593,
+  "script_sha256": "6ebfd1172ae7c7beab5dc6668649760e7c6a82ac5579cf951b29218176bfbd21",
+  "source_count": 600,
+  "status": "pass",
+  "summary_sha256": "a359786296843e0d2013021ac9bbdbd0360cb79f4fe1771b8a3ec2136f3648ee"
+}

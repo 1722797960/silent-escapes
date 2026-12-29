@@ -1,0 +1,15 @@
+{
+  "audit_spatial_support_grid": "src/verification/audit_spatial_support_grid.py",
+  "audit_spatial_support_grid_integer": "src/verification/audit_spatial_support_grid_integer.py",
+  "audit_spatial_support_summary": "src/verification/audit_spatial_support_summary.py",
+  "build_spatial_support_registry": "src/watermarking/build_spatial_support_registry.py",
+  "diagnose_energy_match": "src/watermarking/diagnose_energy_match.py",
+  "granularity_control_detect": "src/verification/granularity_control_detect.py",
+  "granularity_control_embed": "src/watermarking/granularity_control_embed.py",
+  "granularity_control_summarize": "src/statistics/granularity_control_summarize.py",
+  "plot_spatial_support": "src/visualization/plot_spatial_support.py",
+  "spatial_support_grid": "src/watermarking/spatial_support_grid.py",
+  "spatial_support_grid_integer": "src/watermarking/spatial_support_grid_integer.py",
+  "summarize_spatial_support_grid_integer": "src/statistics/summarize_spatial_support_grid_integer.py",
+  "verify_support_native": "src/verification/verify_support_native.py"
+}

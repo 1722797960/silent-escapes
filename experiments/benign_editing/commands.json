@@ -1,0 +1,7 @@
+{
+  "benign_centered_crops": "src/image_editing/benign_centered_crops.py",
+  "benign_controls_audit": "src/verification/benign_controls_audit.py",
+  "benign_controls_generate": "src/watermarking/benign_controls_generate.py",
+  "benign_controls_resign": "src/provenance/benign_controls_resign.py",
+  "summarize_benign_controls": "src/statistics/summarize_benign_controls.py"
+}

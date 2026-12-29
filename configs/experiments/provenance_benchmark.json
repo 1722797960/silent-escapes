@@ -1,0 +1,30 @@
+{
+  "schema": "protocol-v2-benchmark-config-1",
+  "seed": 20261014,
+  "crop_fracs": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4
+  ],
+  "pilot_per_fraction": 2,
+  "full_per_fraction": 40,
+  "warmup_cases": 20,
+  "repetitions": 3,
+  "required_matches": 24,
+  "device": "cuda:0",
+  "datasets": {
+    "sdxl": {
+      "rows": "results/region_aware_audit/sdxl/rows.jsonl",
+      "signed_dir": "results/region_aware_audit/sdxl/signed"
+    },
+    "pixart": {
+      "rows": "results/region_aware_audit/pixart/audit_rows.jsonl",
+      "signed_dir": "results/region_aware_audit/pixart/signed"
+    }
+  },
+  "wam_repo": "third_party/watermark-anything",
+  "params_json": "models/wam/params.json",
+  "checkpoint": "models/wam/wam_mit.pth"
+}

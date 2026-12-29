@@ -1,0 +1,74 @@
+{
+  "acceptance": {
+    "all_manifests_valid": true,
+    "all_pixels_unchanged": true,
+    "all_states_match": true,
+    "evidence_invariant": true,
+    "no_gpu_inference": true
+  },
+  "accepted": true,
+  "case_count": 200,
+  "condition_count": 6,
+  "evidence_invariant_cases": 200,
+  "expected_state_matches": 1200,
+  "gpu_inference_calls": 0,
+  "manifest_valid": 1200,
+  "pixels_unchanged": 1200,
+  "policy_verdicts_by_condition": {
+    "ancestor-ai-disclosure-child-omits": {
+      "consistent-synthetic": 147,
+      "review-evidence-removal": 20,
+      "review-signal-suppression": 30,
+      "silent-other": 3
+    },
+    "current-ai-disclosure": {
+      "consistent-synthetic": 147,
+      "review-evidence-removal": 20,
+      "review-signal-suppression": 30,
+      "silent-other": 3
+    },
+    "cut-chain-fresh-root": {
+      "discontinuity": 200
+    },
+    "digital-capture-no-ai-disclosure": {
+      "integrity-clash": 147,
+      "review-evidence-removal": 20,
+      "review-signal-suppression": 30,
+      "silent-other": 3
+    },
+    "digital-creation-no-ai-disclosure": {
+      "integrity-clash": 147,
+      "review-evidence-removal": 20,
+      "review-signal-suppression": 30,
+      "silent-other": 3
+    },
+    "legacy-action-ai": {
+      "consistent-synthetic": 147,
+      "review-evidence-removal": 20,
+      "review-signal-suppression": 30,
+      "silent-other": 3
+    }
+  },
+  "row_count": 1200,
+  "schema": "protocol-v2-ai-disclosure-matrix-summary-1",
+  "semantics_by_condition": {
+    "ancestor-ai-disclosure-child-omits": {
+      "ai-disclosed-in-chain": 200
+    },
+    "current-ai-disclosure": {
+      "ai-disclosed-in-chain": 200
+    },
+    "cut-chain-fresh-root": {
+      "no-ai-disclosure-in-chain": 200
+    },
+    "digital-capture-no-ai-disclosure": {
+      "no-ai-disclosure-in-chain": 200
+    },
+    "digital-creation-no-ai-disclosure": {
+      "no-ai-disclosure-in-chain": 200
+    },
+    "legacy-action-ai": {
+      "ai-disclosed-in-chain": 200
+    }
+  }
+}

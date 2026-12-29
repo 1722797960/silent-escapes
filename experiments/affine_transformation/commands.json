@@ -1,0 +1,8 @@
+{
+  "editing_affine_audit": "src/verification/editing_affine_audit.py",
+  "editing_affine_finalize": "src/image_editing/editing_affine_finalize.py",
+  "editing_affine_generate": "src/image_editing/editing_affine_generate.py",
+  "editing_affine_sign": "src/provenance/editing_affine_sign.py",
+  "editing_affine_wam": "src/image_editing/editing_affine_wam.py",
+  "editing_affine_wam_finalize": "src/image_editing/editing_affine_wam_finalize.py"
+}

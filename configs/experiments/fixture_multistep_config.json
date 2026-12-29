@@ -1,0 +1,20 @@
+{
+  "schema": "v49-stage2-multistep-config-1",
+  "frozen_before_pixel_generation": true,
+  "first_crop_removed_area": 0.10,
+  "second_crop_removed_area": 0.10,
+  "crop_placement": "center",
+  "resize_filter": "LANCZOS",
+  "inpainting": "LaMa big-lama exact mapped source mask",
+  "sequences": [
+    "crop_resize",
+    "crop_inpaint",
+    "inpaint_crop",
+    "crop_crop"
+  ],
+  "engineering_tolerance": {
+    "retention_absolute_delta_max": 0.05,
+    "evidence_state_must_match_sequential_oracle": true,
+    "bit_outputs_must_match_fresh_cache": true
+  }
+}

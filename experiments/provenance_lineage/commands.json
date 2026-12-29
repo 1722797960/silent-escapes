@@ -1,0 +1,6 @@
+{
+  "lineage_ablation": "src/provenance/lineage_ablation.py",
+  "lineage_chain_check": "src/provenance/lineage_chain_check.py",
+  "read_region_lineage": "src/provenance/read_region_lineage.py",
+  "resign_with_lineage": "src/provenance/resign_with_lineage.py"
+}

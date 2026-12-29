@@ -1,0 +1,5 @@
+{
+  "select_thresholds": "src/statistics/select_thresholds.py",
+  "threshold_curve": "src/statistics/threshold_curve.py",
+  "threshold_sensitivity": "src/statistics/threshold_sensitivity.py"
+}

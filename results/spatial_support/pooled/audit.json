@@ -1,0 +1,9 @@
+{
+  "audit": "v54_spatial_support_summary_v2_audit",
+  "config_sha256": "947a2647c939344a05026f439254e0936c364c5c8ff6c42bebd919416b341817",
+  "curve_and_paired_checks": 441,
+  "registry_sha256": "124090c00ec55ad5f875643f58c1f6bf02ecc2a1db29f075494184f768f9f411",
+  "source_count": 600,
+  "status": "pass",
+  "summary_sha256": "c38195f7efcf3197006d767282e5751cce401d69bbb25f429e94fda1e87a0555"
+}

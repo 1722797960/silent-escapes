@@ -1,0 +1,32 @@
+{
+  "experiment_id": "v54_spatial_support_v2",
+  "stage_id": "v54_posthoc_spatial_support_pooled_rerun_v2",
+  "analysis_status": "post-hoc breadth extension; original and prompt-disjoint sources rerun under one control construction",
+  "registry": "datasets/metadata/spatial_support_registry.json",
+  "registry_sha256": "124090c00ec55ad5f875643f58c1f6bf02ecc2a1db29f075494184f768f9f411",
+  "wam_config": "configs/verification.json",
+  "wam_config_sha256": "28128cc80f8227ebaa36a8dbd348d53deb0af4710017853e9e5e38f20bb484d3",
+  "source_count": 600,
+  "calibration_sources_excluded": 200,
+  "conditions": [
+    "subject_region",
+    "compact_equal_area",
+    "fullframe_native",
+    "fullframe_integer_energy_matched"
+  ],
+  "removed_area_fractions": [0.0, 0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80],
+  "crop_restore": "PIL LANCZOS to the original 1024x1024 dimensions",
+  "compact_support": "deterministic contiguous near-square mask with exactly the subject-mask area",
+  "energy_control": "uniformly scaled native WAM candidate followed by deterministic source-seeded uint8 component correction",
+  "energy_constraint": "absolute squared-intensity energy differs from the subject-region target by at most one integer unit",
+  "candidate_constraint": "every corrected component remains between the original pixel and the native WAM candidate",
+  "fixed_payload_match_bits": 24,
+  "random_seed": 5411,
+  "statistics": {
+    "independent_unit": "source_image",
+    "bootstrap_resamples": 2000,
+    "report_strata": ["original_benchmark", "prompt_disjoint_extension", "pooled"],
+    "report_by_generator": true,
+    "calibration_images_excluded_from_evaluation": true
+  }
+}

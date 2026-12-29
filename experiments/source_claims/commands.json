@@ -1,0 +1,16 @@
+{
+  "format_review_policy_tables": "src/visualization/format_review_policy_tables.py",
+  "provenance_ai_disclosure_check": "src/provenance/provenance_ai_disclosure_check.py",
+  "provenance_ai_disclosure_matrix": "src/provenance/provenance_ai_disclosure_matrix.py",
+  "provenance_cache_finalize": "src/provenance/provenance_cache_finalize.py",
+  "provenance_cache_inventory": "src/provenance/provenance_cache_inventory.py",
+  "provenance_cache_warm": "src/provenance/provenance_cache_warm.py",
+  "provenance_manifest_matrix": "src/provenance/provenance_manifest_matrix.py",
+  "provenance_manifest_matrix_cohort": "src/provenance/provenance_manifest_matrix_cohort.py",
+  "read_actions": "src/provenance/read_actions.py",
+  "read_region_assertion": "src/provenance/read_region_assertion.py",
+  "resign_with_region_assertion": "src/provenance/resign_with_region_assertion.py",
+  "review_policy_reclassify": "src/verification/review_policy_reclassify.py",
+  "sign_with_region_assertion": "src/provenance/sign_with_region_assertion.py",
+  "verify_review_policy": "src/verification/verify_review_policy.py"
+}

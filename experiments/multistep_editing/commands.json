@@ -1,0 +1,8 @@
+{
+  "editing_multistep_audit": "src/verification/editing_multistep_audit.py",
+  "editing_multistep_finalize": "src/image_editing/editing_multistep_finalize.py",
+  "editing_multistep_generate": "src/image_editing/editing_multistep_generate.py",
+  "editing_multistep_sign": "src/provenance/editing_multistep_sign.py",
+  "editing_multistep_wam": "src/image_editing/editing_multistep_wam.py",
+  "editing_multistep_wam_finalize": "src/image_editing/editing_multistep_wam_finalize.py"
+}

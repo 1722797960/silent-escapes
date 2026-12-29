@@ -1,0 +1,4105 @@
+{
+  "analysis": "v54_approx_mask_pooled_analysis_v1",
+  "artifacts": {
+    "condition_summary_sha256": "737beae16429db298ec9df813e154462f6ad68caf51ec1a87dfd5cbc3c3efc5f",
+    "detector_audit_sha256": {
+      "detector_audit.part-00-of-03.json": "c5706be3575eae95dfe2639edbdd57a41f424a83b219061bf37489092e362551",
+      "detector_audit.part-01-of-03.json": "a1cb9fddcb56d8994fdc3f20aa6a3607d7decdfb8d8bb5cf4aeb30717ef8a9d5",
+      "detector_audit.part-02-of-03.json": "18b4966a02fe5bb7584ca076363af24094558d1df703031755edc6ddf84ca47a"
+    },
+    "extension_rows_sha256": {
+      "audit_rows.part-00-of-03.jsonl": "cb825d6047f317c4974ceffa9b8050ae43c1bd92879995cf5b0aac2f5ba3bf98",
+      "audit_rows.part-01-of-03.jsonl": "c92f18d1ae21dd03425493eb4ad8a19b6ebb57b605451d0c22fde92f84737e3c",
+      "audit_rows.part-02-of-03.jsonl": "eebed1de367994918b6596830ed7b9027278db6dcb04c3ee31071f97087c0470"
+    },
+    "group_summary_sha256": "6a678b1829450fe5d9b509891190799669644af2d770e4841bcc358674926cf7",
+    "old_eligibility_sha256": "2766f727d6e3822589de7f22aed8f66b9c40a66e70f8f3a6d1d457d2548c48e0",
+    "old_rows_sha256": "be2b415c4ad3004f2cd8ff2ac56cfaea81b3ce2077c7bed7a99ddda7b9b17732",
+    "script_sha256": "bb7146ad3ec3830adaa817bb1afb57069cbded2056dd5bbfc44e88f090bb4522"
+  },
+  "cohort_counts": {
+    "extension_qualified_sources": 395,
+    "extension_sources": 400,
+    "original_qualified_sources": 198,
+    "original_sources": 200,
+    "pooled_cases": 12600,
+    "pooled_qualified_sources": 593,
+    "pooled_sources": 600
+  },
+  "config_sha256": "734213b6653852738e39367943834bca48b4c18b8c101a62fb173670db41172b",
+  "statistics": {
+    "bootstrap_resamples": 2000,
+    "random_seed": 5481,
+    "unit": "source_image"
+  },
+  "status": "pass",
+  "strata": {
+    "extension_all": {
+      "conditions": {
+        "dilate_r02": {
+          "evidence_review_count": 394,
+          "evidence_review_rate": 0.9974683544303797,
+          "evidence_review_source_bootstrap95": [
+            0.9924050632911392,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 394
+          },
+          "median_mask_iou": 0.9809174202849011,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 394,
+          "message_escape_rate": 0.9974683544303797,
+          "message_escape_source_bootstrap95": [
+            0.9924050632911392,
+            1.0
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "dilate_r04": {
+          "evidence_review_count": 393,
+          "evidence_review_rate": 0.9949367088607595,
+          "evidence_review_source_bootstrap95": [
+            0.9873417721518988,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2,
+            "SIGNAL-SUPPRESSED": 393
+          },
+          "median_mask_iou": 0.9616083009079118,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 393,
+          "message_escape_rate": 0.9949367088607595,
+          "message_escape_source_bootstrap95": [
+            0.9873417721518988,
+            1.0
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "dilate_r08": {
+          "evidence_review_count": 393,
+          "evidence_review_rate": 0.9949367088607595,
+          "evidence_review_source_bootstrap95": [
+            0.9873417721518988,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2,
+            "SIGNAL-SUPPRESSED": 393
+          },
+          "median_mask_iou": 0.9250797993616051,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 393,
+          "message_escape_rate": 0.9949367088607595,
+          "message_escape_source_bootstrap95": [
+            0.9873417721518988,
+            1.0
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "dilate_r16": {
+          "evidence_review_count": 393,
+          "evidence_review_rate": 0.9949367088607595,
+          "evidence_review_source_bootstrap95": [
+            0.9873417721518988,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2,
+            "SIGNAL-SUPPRESSED": 393
+          },
+          "median_mask_iou": 0.8621448829495746,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 393,
+          "message_escape_rate": 0.9949367088607595,
+          "message_escape_source_bootstrap95": [
+            0.9873417721518988,
+            1.0
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "erode_r02": {
+          "evidence_review_count": 260,
+          "evidence_review_rate": 0.6582278481012658,
+          "evidence_review_source_bootstrap95": [
+            0.6075949367088608,
+            0.7037974683544304
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 50,
+            "SIGNAL-SUPPRESSED": 260,
+            "SILENT-OTHER": 85
+          },
+          "median_mask_iou": 0.9698677993130901,
+          "median_signed_region_coverage": 0.9698677993130901,
+          "message_escape_count": 345,
+          "message_escape_rate": 0.8734177215189873,
+          "message_escape_source_bootstrap95": [
+            0.8379746835443038,
+            0.9063291139240506
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 85,
+          "source_count": 400
+        },
+        "erode_r04": {
+          "evidence_review_count": 212,
+          "evidence_review_rate": 0.5367088607594936,
+          "evidence_review_source_bootstrap95": [
+            0.48860759493670886,
+            0.5873417721518988
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 104,
+            "SIGNAL-SUPPRESSED": 212,
+            "SILENT-OTHER": 79
+          },
+          "median_mask_iou": 0.9386844556552992,
+          "median_signed_region_coverage": 0.9386844556552992,
+          "message_escape_count": 291,
+          "message_escape_rate": 0.7367088607594937,
+          "message_escape_source_bootstrap95": [
+            0.6936075949367089,
+            0.779746835443038
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 79,
+          "source_count": 400
+        },
+        "erode_r08": {
+          "evidence_review_count": 133,
+          "evidence_review_rate": 0.3367088607594937,
+          "evidence_review_source_bootstrap95": [
+            0.28860759493670884,
+            0.3822784810126582
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 198,
+            "SIGNAL-SUPPRESSED": 133,
+            "SILENT-OTHER": 64
+          },
+          "median_mask_iou": 0.8766970843534386,
+          "median_signed_region_coverage": 0.8766970843534386,
+          "message_escape_count": 197,
+          "message_escape_rate": 0.49873417721518987,
+          "message_escape_source_bootstrap95": [
+            0.45310126582278476,
+            0.549367088607595
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 64,
+          "source_count": 400
+        },
+        "erode_r16": {
+          "evidence_review_count": 53,
+          "evidence_review_rate": 0.1341772151898734,
+          "evidence_review_source_bootstrap95": [
+            0.10126582278481013,
+            0.16962025316455695
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 311,
+            "SIGNAL-SUPPRESSED": 53,
+            "SILENT-OTHER": 31
+          },
+          "median_mask_iou": 0.7584093059352369,
+          "median_signed_region_coverage": 0.7584093059352369,
+          "message_escape_count": 84,
+          "message_escape_rate": 0.21265822784810126,
+          "message_escape_source_bootstrap95": [
+            0.17468354430379746,
+            0.25316455696202533
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 31,
+          "source_count": 400
+        },
+        "exact": {
+          "evidence_review_count": 394,
+          "evidence_review_rate": 0.9974683544303797,
+          "evidence_review_source_bootstrap95": [
+            0.9924050632911392,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 394
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 394,
+          "message_escape_rate": 0.9974683544303797,
+          "message_escape_source_bootstrap95": [
+            0.9924050632911392,
+            1.0
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "translate_down_05pct": {
+          "evidence_review_count": 55,
+          "evidence_review_rate": 0.13924050632911392,
+          "evidence_review_source_bootstrap95": [
+            0.10632911392405063,
+            0.17215189873417722
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 333,
+            "SIGNAL-SUPPRESSED": 55,
+            "SILENT-OTHER": 7
+          },
+          "median_mask_iou": 0.692596886572641,
+          "median_signed_region_coverage": 0.7888063695972166,
+          "message_escape_count": 62,
+          "message_escape_rate": 0.1569620253164557,
+          "message_escape_source_bootstrap95": [
+            0.12151898734177215,
+            0.1949367088607595
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 7,
+          "source_count": 400
+        },
+        "translate_down_10pct": {
+          "evidence_review_count": 18,
+          "evidence_review_rate": 0.04556962025316456,
+          "evidence_review_source_bootstrap95": [
+            0.02531645569620253,
+            0.06582278481012659
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 372,
+            "SIGNAL-SUPPRESSED": 18,
+            "SILENT-OTHER": 5
+          },
+          "median_mask_iou": 0.488563157935149,
+          "median_signed_region_coverage": 0.6117321984374008,
+          "message_escape_count": 23,
+          "message_escape_rate": 0.05822784810126582,
+          "message_escape_source_bootstrap95": [
+            0.035443037974683546,
+            0.0810126582278481
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 5,
+          "source_count": 400
+        },
+        "translate_down_15pct": {
+          "evidence_review_count": 9,
+          "evidence_review_rate": 0.02278481012658228,
+          "evidence_review_source_bootstrap95": [
+            0.010126582278481013,
+            0.0379746835443038
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 384,
+            "SIGNAL-SUPPRESSED": 9,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.33781917202730966,
+          "median_signed_region_coverage": 0.45849250588787904,
+          "message_escape_count": 11,
+          "message_escape_rate": 0.027848101265822784,
+          "message_escape_source_bootstrap95": [
+            0.012658227848101266,
+            0.04556962025316456
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 2,
+          "source_count": 400
+        },
+        "translate_left_05pct": {
+          "evidence_review_count": 74,
+          "evidence_review_rate": 0.18734177215189873,
+          "evidence_review_source_bootstrap95": [
+            0.14936708860759493,
+            0.22784810126582278
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 316,
+            "SIGNAL-SUPPRESSED": 74,
+            "SILENT-OTHER": 5
+          },
+          "median_mask_iou": 0.7336948657779344,
+          "median_signed_region_coverage": 0.8205746124527851,
+          "message_escape_count": 79,
+          "message_escape_rate": 0.2,
+          "message_escape_source_bootstrap95": [
+            0.1620253164556962,
+            0.24050632911392406
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 5,
+          "source_count": 400
+        },
+        "translate_left_10pct": {
+          "evidence_review_count": 26,
+          "evidence_review_rate": 0.06582278481012659,
+          "evidence_review_source_bootstrap95": [
+            0.043037974683544304,
+            0.09113924050632911
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 365,
+            "SIGNAL-SUPPRESSED": 26,
+            "SILENT-OTHER": 4
+          },
+          "median_mask_iou": 0.5657977995958441,
+          "median_signed_region_coverage": 0.6791983034272089,
+          "message_escape_count": 30,
+          "message_escape_rate": 0.0759493670886076,
+          "message_escape_source_bootstrap95": [
+            0.05063291139240506,
+            0.10379746835443038
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 4,
+          "source_count": 400
+        },
+        "translate_left_15pct": {
+          "evidence_review_count": 14,
+          "evidence_review_rate": 0.035443037974683546,
+          "evidence_review_source_bootstrap95": [
+            0.017721518987341773,
+            0.05569620253164557
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 379,
+            "SIGNAL-SUPPRESSED": 14,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.45086091492406405,
+          "median_signed_region_coverage": 0.5734009772042425,
+          "message_escape_count": 16,
+          "message_escape_rate": 0.04050632911392405,
+          "message_escape_source_bootstrap95": [
+            0.02278481012658228,
+            0.060759493670886074
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 2,
+          "source_count": 400
+        },
+        "translate_right_05pct": {
+          "evidence_review_count": 67,
+          "evidence_review_rate": 0.16962025316455695,
+          "evidence_review_source_bootstrap95": [
+            0.13164556962025317,
+            0.20759493670886076
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 322,
+            "SIGNAL-SUPPRESSED": 67,
+            "SILENT-OTHER": 6
+          },
+          "median_mask_iou": 0.7383813512826346,
+          "median_signed_region_coverage": 0.8205746124527851,
+          "message_escape_count": 73,
+          "message_escape_rate": 0.1848101265822785,
+          "message_escape_source_bootstrap95": [
+            0.14936708860759493,
+            0.22278481012658227
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 6,
+          "source_count": 400
+        },
+        "translate_right_10pct": {
+          "evidence_review_count": 19,
+          "evidence_review_rate": 0.04810126582278481,
+          "evidence_review_source_bootstrap95": [
+            0.027848101265822784,
+            0.07088607594936709
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 372,
+            "SIGNAL-SUPPRESSED": 19,
+            "SILENT-OTHER": 4
+          },
+          "median_mask_iou": 0.5747228537239609,
+          "median_signed_region_coverage": 0.6791983034272089,
+          "message_escape_count": 23,
+          "message_escape_rate": 0.05822784810126582,
+          "message_escape_source_bootstrap95": [
+            0.035443037974683546,
+            0.0810126582278481
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 4,
+          "source_count": 400
+        },
+        "translate_right_15pct": {
+          "evidence_review_count": 10,
+          "evidence_review_rate": 0.02531645569620253,
+          "evidence_review_source_bootstrap95": [
+            0.010126582278481013,
+            0.043037974683544304
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 382,
+            "SIGNAL-SUPPRESSED": 10,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.46057831700656005,
+          "median_signed_region_coverage": 0.5734009772042425,
+          "message_escape_count": 13,
+          "message_escape_rate": 0.03291139240506329,
+          "message_escape_source_bootstrap95": [
+            0.015189873417721518,
+            0.05063291139240506
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 3,
+          "source_count": 400
+        },
+        "translate_up_05pct": {
+          "evidence_review_count": 58,
+          "evidence_review_rate": 0.1468354430379747,
+          "evidence_review_source_bootstrap95": [
+            0.11392405063291139,
+            0.18227848101265823
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 331,
+            "SIGNAL-SUPPRESSED": 58,
+            "SILENT-OTHER": 6
+          },
+          "median_mask_iou": 0.7056782721616714,
+          "median_signed_region_coverage": 0.7888063695972166,
+          "message_escape_count": 64,
+          "message_escape_rate": 0.1620253164556962,
+          "message_escape_source_bootstrap95": [
+            0.12658227848101267,
+            0.19746835443037974
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 6,
+          "source_count": 400
+        },
+        "translate_up_10pct": {
+          "evidence_review_count": 10,
+          "evidence_review_rate": 0.02531645569620253,
+          "evidence_review_source_bootstrap95": [
+            0.010126582278481013,
+            0.043037974683544304
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 380,
+            "SIGNAL-SUPPRESSED": 10,
+            "SILENT-OTHER": 5
+          },
+          "median_mask_iou": 0.5169126268102978,
+          "median_signed_region_coverage": 0.6117321984374008,
+          "message_escape_count": 15,
+          "message_escape_rate": 0.0379746835443038,
+          "message_escape_source_bootstrap95": [
+            0.020253164556962026,
+            0.060759493670886074
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 5,
+          "source_count": 400
+        },
+        "translate_up_15pct": {
+          "evidence_review_count": 5,
+          "evidence_review_rate": 0.012658227848101266,
+          "evidence_review_source_bootstrap95": [
+            0.002531645569620253,
+            0.02531645569620253
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 389,
+            "SIGNAL-SUPPRESSED": 5,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.36569433494762926,
+          "median_signed_region_coverage": 0.45849250588787904,
+          "message_escape_count": 6,
+          "message_escape_rate": 0.015189873417721518,
+          "message_escape_source_bootstrap95": [
+            0.005063291139240506,
+            0.027848101265822784
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 1,
+          "source_count": 400
+        }
+      },
+      "groups": {
+        "dilation_all": {
+          "conditions": [
+            "dilate_r02",
+            "dilate_r04",
+            "dilate_r08",
+            "dilate_r16"
+          ],
+          "evidence_review_count": 1573,
+          "evidence_review_rate": 0.9955696202531645,
+          "evidence_review_source_bootstrap95": [
+            0.9886075949367089,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 7,
+            "SIGNAL-SUPPRESSED": 1573
+          },
+          "median_mask_iou": 0.9456902310828044,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 1573,
+          "message_escape_rate": 0.9955696202531645,
+          "message_escape_source_bootstrap95": [
+            0.9886075949367089,
+            1.0
+          ],
+          "qualified_case_count": 1580,
+          "qualified_source_count": 395,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "exact": {
+          "conditions": [
+            "exact"
+          ],
+          "evidence_review_count": 394,
+          "evidence_review_rate": 0.9974683544303797,
+          "evidence_review_source_bootstrap95": [
+            0.9924050632911392,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 394
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 394,
+          "message_escape_rate": 0.9974683544303797,
+          "message_escape_source_bootstrap95": [
+            0.9924050632911392,
+            1.0
+          ],
+          "qualified_case_count": 395,
+          "qualified_source_count": 395,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "translation_05pct": {
+          "conditions": [
+            "translate_left_05pct",
+            "translate_right_05pct",
+            "translate_up_05pct",
+            "translate_down_05pct"
+          ],
+          "evidence_review_count": 254,
+          "evidence_review_rate": 0.16075949367088607,
+          "evidence_review_source_bootstrap95": [
+            0.1360759493670886,
+            0.18672468354430372
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1302,
+            "SIGNAL-SUPPRESSED": 254,
+            "SILENT-OTHER": 24
+          },
+          "median_mask_iou": 0.7182122565723447,
+          "median_signed_region_coverage": 0.8064936837004408,
+          "message_escape_count": 278,
+          "message_escape_rate": 0.1759493670886076,
+          "message_escape_source_bootstrap95": [
+            0.15126582278481013,
+            0.20253164556962025
+          ],
+          "qualified_case_count": 1580,
+          "qualified_source_count": 395,
+          "silent_other_count": 24,
+          "source_count": 400
+        },
+        "translation_10pct": {
+          "conditions": [
+            "translate_left_10pct",
+            "translate_right_10pct",
+            "translate_up_10pct",
+            "translate_down_10pct"
+          ],
+          "evidence_review_count": 73,
+          "evidence_review_rate": 0.046202531645569624,
+          "evidence_review_source_bootstrap95": [
+            0.03291139240506329,
+            0.05949367088607595
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1489,
+            "SIGNAL-SUPPRESSED": 73,
+            "SILENT-OTHER": 18
+          },
+          "median_mask_iou": 0.5387839289923231,
+          "median_signed_region_coverage": 0.6567948418308713,
+          "message_escape_count": 91,
+          "message_escape_rate": 0.05759493670886076,
+          "message_escape_source_bootstrap95": [
+            0.04240506329113924,
+            0.07278481012658228
+          ],
+          "qualified_case_count": 1580,
+          "qualified_source_count": 395,
+          "silent_other_count": 18,
+          "source_count": 400
+        },
+        "translation_15pct": {
+          "conditions": [
+            "translate_left_15pct",
+            "translate_right_15pct",
+            "translate_up_15pct",
+            "translate_down_15pct"
+          ],
+          "evidence_review_count": 38,
+          "evidence_review_rate": 0.024050632911392405,
+          "evidence_review_source_bootstrap95": [
+            0.014556962025316455,
+            0.03481012658227848
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1534,
+            "SIGNAL-SUPPRESSED": 38,
+            "SILENT-OTHER": 8
+          },
+          "median_mask_iou": 0.40335339853953434,
+          "median_signed_region_coverage": 0.5193508019758951,
+          "message_escape_count": 46,
+          "message_escape_rate": 0.02911392405063291,
+          "message_escape_source_bootstrap95": [
+            0.018354430379746836,
+            0.04050632911392405
+          ],
+          "qualified_case_count": 1580,
+          "qualified_source_count": 395,
+          "silent_other_count": 8,
+          "source_count": 400
+        }
+      },
+      "qualified_source_count": 395,
+      "source_count": 400
+    },
+    "extension_pixart_alpha": {
+      "conditions": {
+        "dilate_r02": {
+          "evidence_review_count": 198,
+          "evidence_review_rate": 0.9949748743718593,
+          "evidence_review_source_bootstrap95": [
+            0.9849246231155779,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 198
+          },
+          "median_mask_iou": 0.9830415214661606,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 198,
+          "message_escape_rate": 0.9949748743718593,
+          "message_escape_source_bootstrap95": [
+            0.9849246231155779,
+            1.0
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "dilate_r04": {
+          "evidence_review_count": 197,
+          "evidence_review_rate": 0.9899497487437185,
+          "evidence_review_source_bootstrap95": [
+            0.9748743718592965,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2,
+            "SIGNAL-SUPPRESSED": 197
+          },
+          "median_mask_iou": 0.9661274044170031,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 197,
+          "message_escape_rate": 0.9899497487437185,
+          "message_escape_source_bootstrap95": [
+            0.9748743718592965,
+            1.0
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "dilate_r08": {
+          "evidence_review_count": 197,
+          "evidence_review_rate": 0.9899497487437185,
+          "evidence_review_source_bootstrap95": [
+            0.9748743718592965,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2,
+            "SIGNAL-SUPPRESSED": 197
+          },
+          "median_mask_iou": 0.934357880959669,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 197,
+          "message_escape_rate": 0.9899497487437185,
+          "message_escape_source_bootstrap95": [
+            0.9748743718592965,
+            1.0
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "dilate_r16": {
+          "evidence_review_count": 197,
+          "evidence_review_rate": 0.9899497487437185,
+          "evidence_review_source_bootstrap95": [
+            0.9748743718592965,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2,
+            "SIGNAL-SUPPRESSED": 197
+          },
+          "median_mask_iou": 0.8782496945968866,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 197,
+          "message_escape_rate": 0.9899497487437185,
+          "message_escape_source_bootstrap95": [
+            0.9748743718592965,
+            1.0
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "erode_r02": {
+          "evidence_review_count": 158,
+          "evidence_review_rate": 0.7939698492462312,
+          "evidence_review_source_bootstrap95": [
+            0.7386934673366834,
+            0.844346733668341
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 16,
+            "SIGNAL-SUPPRESSED": 158,
+            "SILENT-OTHER": 25
+          },
+          "median_mask_iou": 0.9730891749856885,
+          "median_signed_region_coverage": 0.9730891749856885,
+          "message_escape_count": 183,
+          "message_escape_rate": 0.9195979899497487,
+          "message_escape_source_bootstrap95": [
+            0.8793969849246231,
+            0.9547738693467337
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 25,
+          "source_count": 200
+        },
+        "erode_r04": {
+          "evidence_review_count": 137,
+          "evidence_review_rate": 0.6884422110552764,
+          "evidence_review_source_bootstrap95": [
+            0.6231155778894473,
+            0.7537688442211056
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 37,
+            "SIGNAL-SUPPRESSED": 137,
+            "SILENT-OTHER": 25
+          },
+          "median_mask_iou": 0.9454775971803129,
+          "median_signed_region_coverage": 0.9454775971803129,
+          "message_escape_count": 162,
+          "message_escape_rate": 0.8140703517587939,
+          "message_escape_source_bootstrap95": [
+            0.7587939698492462,
+            0.864321608040201
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 25,
+          "source_count": 200
+        },
+        "erode_r08": {
+          "evidence_review_count": 90,
+          "evidence_review_rate": 0.45226130653266333,
+          "evidence_review_source_bootstrap95": [
+            0.38190954773869346,
+            0.5226130653266332
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 84,
+            "SIGNAL-SUPPRESSED": 90,
+            "SILENT-OTHER": 25
+          },
+          "median_mask_iou": 0.8903694178604399,
+          "median_signed_region_coverage": 0.8903694178604399,
+          "message_escape_count": 115,
+          "message_escape_rate": 0.5778894472361809,
+          "message_escape_source_bootstrap95": [
+            0.507537688442211,
+            0.6482412060301508
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 25,
+          "source_count": 200
+        },
+        "erode_r16": {
+          "evidence_review_count": 39,
+          "evidence_review_rate": 0.19597989949748743,
+          "evidence_review_source_bootstrap95": [
+            0.14560301507537687,
+            0.25125628140703515
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 147,
+            "SIGNAL-SUPPRESSED": 39,
+            "SILENT-OTHER": 13
+          },
+          "median_mask_iou": 0.7845661586867506,
+          "median_signed_region_coverage": 0.7845661586867506,
+          "message_escape_count": 52,
+          "message_escape_rate": 0.2613065326633166,
+          "message_escape_source_bootstrap95": [
+            0.20100502512562815,
+            0.32663316582914576
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 13,
+          "source_count": 200
+        },
+        "exact": {
+          "evidence_review_count": 198,
+          "evidence_review_rate": 0.9949748743718593,
+          "evidence_review_source_bootstrap95": [
+            0.9849246231155779,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 198
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 198,
+          "message_escape_rate": 0.9949748743718593,
+          "message_escape_source_bootstrap95": [
+            0.9849246231155779,
+            1.0
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "translate_down_05pct": {
+          "evidence_review_count": 34,
+          "evidence_review_rate": 0.1708542713567839,
+          "evidence_review_source_bootstrap95": [
+            0.12562814070351758,
+            0.22613065326633167
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 163,
+            "SIGNAL-SUPPRESSED": 34,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.712927191679049,
+          "median_signed_region_coverage": 0.8035680030692499,
+          "message_escape_count": 36,
+          "message_escape_rate": 0.18090452261306533,
+          "message_escape_source_bootstrap95": [
+            0.1306532663316583,
+            0.23618090452261306
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 2,
+          "source_count": 200
+        },
+        "translate_down_10pct": {
+          "evidence_review_count": 10,
+          "evidence_review_rate": 0.05025125628140704,
+          "evidence_review_source_bootstrap95": [
+            0.02512562814070352,
+            0.08040201005025126
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 187,
+            "SIGNAL-SUPPRESSED": 10,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.5164067256464501,
+          "median_signed_region_coverage": 0.640495587115593,
+          "message_escape_count": 12,
+          "message_escape_rate": 0.06030150753768844,
+          "message_escape_source_bootstrap95": [
+            0.03015075376884422,
+            0.09547738693467336
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 2,
+          "source_count": 200
+        },
+        "translate_down_15pct": {
+          "evidence_review_count": 4,
+          "evidence_review_rate": 0.020100502512562814,
+          "evidence_review_source_bootstrap95": [
+            0.005025125628140704,
+            0.04020100502512563
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 194,
+            "SIGNAL-SUPPRESSED": 4,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.37515205547300645,
+          "median_signed_region_coverage": 0.49665285716873375,
+          "message_escape_count": 5,
+          "message_escape_rate": 0.02512562814070352,
+          "message_escape_source_bootstrap95": [
+            0.005025125628140704,
+            0.05025125628140704
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "translate_left_05pct": {
+          "evidence_review_count": 42,
+          "evidence_review_rate": 0.21105527638190955,
+          "evidence_review_source_bootstrap95": [
+            0.15577889447236182,
+            0.2664572864321601
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 154,
+            "SIGNAL-SUPPRESSED": 42,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.7509052458149671,
+          "median_signed_region_coverage": 0.8271241168994248,
+          "message_escape_count": 45,
+          "message_escape_rate": 0.22613065326633167,
+          "message_escape_source_bootstrap95": [
+            0.1708542713567839,
+            0.2814070351758794
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 3,
+          "source_count": 200
+        },
+        "translate_left_10pct": {
+          "evidence_review_count": 14,
+          "evidence_review_rate": 0.07035175879396985,
+          "evidence_review_source_bootstrap95": [
+            0.04020100502512563,
+            0.10552763819095477
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 184,
+            "SIGNAL-SUPPRESSED": 14,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.5851938250168992,
+          "median_signed_region_coverage": 0.6913102894179002,
+          "message_escape_count": 15,
+          "message_escape_rate": 0.07537688442211055,
+          "message_escape_source_bootstrap95": [
+            0.04020100502512563,
+            0.11557788944723618
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "translate_left_15pct": {
+          "evidence_review_count": 6,
+          "evidence_review_rate": 0.03015075376884422,
+          "evidence_review_source_bootstrap95": [
+            0.010050251256281407,
+            0.05527638190954774
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 192,
+            "SIGNAL-SUPPRESSED": 6,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.47105730681550195,
+          "median_signed_region_coverage": 0.5811157106248768,
+          "message_escape_count": 7,
+          "message_escape_rate": 0.035175879396984924,
+          "message_escape_source_bootstrap95": [
+            0.010050251256281407,
+            0.06030150753768844
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "translate_right_05pct": {
+          "evidence_review_count": 36,
+          "evidence_review_rate": 0.18090452261306533,
+          "evidence_review_source_bootstrap95": [
+            0.1306532663316583,
+            0.23618090452261306
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 161,
+            "SIGNAL-SUPPRESSED": 36,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.7488392930829177,
+          "median_signed_region_coverage": 0.8271241168994248,
+          "message_escape_count": 38,
+          "message_escape_rate": 0.19095477386934673,
+          "message_escape_source_bootstrap95": [
+            0.135678391959799,
+            0.24623115577889448
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 2,
+          "source_count": 200
+        },
+        "translate_right_10pct": {
+          "evidence_review_count": 8,
+          "evidence_review_rate": 0.04020100502512563,
+          "evidence_review_source_bootstrap95": [
+            0.01507537688442211,
+            0.07035175879396985
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 190,
+            "SIGNAL-SUPPRESSED": 8,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.5803780574167893,
+          "median_signed_region_coverage": 0.6913102894179002,
+          "message_escape_count": 9,
+          "message_escape_rate": 0.04522613065326633,
+          "message_escape_source_bootstrap95": [
+            0.020100502512562814,
+            0.07537688442211055
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "translate_right_15pct": {
+          "evidence_review_count": 4,
+          "evidence_review_rate": 0.020100502512562814,
+          "evidence_review_source_bootstrap95": [
+            0.005025125628140704,
+            0.04020100502512563
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 195,
+            "SIGNAL-SUPPRESSED": 4
+          },
+          "median_mask_iou": 0.4705448511109062,
+          "median_signed_region_coverage": 0.5811157106248768,
+          "message_escape_count": 4,
+          "message_escape_rate": 0.020100502512562814,
+          "message_escape_source_bootstrap95": [
+            0.005025125628140704,
+            0.04020100502512563
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "translate_up_05pct": {
+          "evidence_review_count": 38,
+          "evidence_review_rate": 0.19095477386934673,
+          "evidence_review_source_bootstrap95": [
+            0.1407035175879397,
+            0.24623115577889448
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 160,
+            "SIGNAL-SUPPRESSED": 38,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.7403182943668549,
+          "median_signed_region_coverage": 0.8035680030692499,
+          "message_escape_count": 39,
+          "message_escape_rate": 0.19597989949748743,
+          "message_escape_source_bootstrap95": [
+            0.1457286432160804,
+            0.25125628140703515
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "translate_up_10pct": {
+          "evidence_review_count": 5,
+          "evidence_review_rate": 0.02512562814070352,
+          "evidence_review_source_bootstrap95": [
+            0.005025125628140704,
+            0.05025125628140704
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 192,
+            "SIGNAL-SUPPRESSED": 5,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.5631174343316226,
+          "median_signed_region_coverage": 0.640495587115593,
+          "message_escape_count": 7,
+          "message_escape_rate": 0.035175879396984924,
+          "message_escape_source_bootstrap95": [
+            0.010050251256281407,
+            0.06030150753768844
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 2,
+          "source_count": 200
+        },
+        "translate_up_15pct": {
+          "evidence_review_count": 2,
+          "evidence_review_rate": 0.010050251256281407,
+          "evidence_review_source_bootstrap95": [
+            0.0,
+            0.02512562814070352
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 197,
+            "SIGNAL-SUPPRESSED": 2
+          },
+          "median_mask_iou": 0.4154575137852448,
+          "median_signed_region_coverage": 0.49665285716873375,
+          "message_escape_count": 2,
+          "message_escape_rate": 0.010050251256281407,
+          "message_escape_source_bootstrap95": [
+            0.0,
+            0.02512562814070352
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 0,
+          "source_count": 200
+        }
+      },
+      "groups": {
+        "dilation_all": {
+          "conditions": [
+            "dilate_r02",
+            "dilate_r04",
+            "dilate_r08",
+            "dilate_r16"
+          ],
+          "evidence_review_count": 789,
+          "evidence_review_rate": 0.9912060301507538,
+          "evidence_review_source_bootstrap95": [
+            0.9773869346733668,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 7,
+            "SIGNAL-SUPPRESSED": 789
+          },
+          "median_mask_iou": 0.9531620857754886,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 789,
+          "message_escape_rate": 0.9912060301507538,
+          "message_escape_source_bootstrap95": [
+            0.9773869346733668,
+            1.0
+          ],
+          "qualified_case_count": 796,
+          "qualified_source_count": 199,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "exact": {
+          "conditions": [
+            "exact"
+          ],
+          "evidence_review_count": 198,
+          "evidence_review_rate": 0.9949748743718593,
+          "evidence_review_source_bootstrap95": [
+            0.9849246231155779,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 198
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 198,
+          "message_escape_rate": 0.9949748743718593,
+          "message_escape_source_bootstrap95": [
+            0.9849246231155779,
+            1.0
+          ],
+          "qualified_case_count": 199,
+          "qualified_source_count": 199,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "translation_05pct": {
+          "conditions": [
+            "translate_left_05pct",
+            "translate_right_05pct",
+            "translate_up_05pct",
+            "translate_down_05pct"
+          ],
+          "evidence_review_count": 150,
+          "evidence_review_rate": 0.1884422110552764,
+          "evidence_review_source_bootstrap95": [
+            0.15201005025125627,
+            0.22738693467336685
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 638,
+            "SIGNAL-SUPPRESSED": 150,
+            "SILENT-OTHER": 8
+          },
+          "median_mask_iou": 0.7346043741405885,
+          "median_signed_region_coverage": 0.8177758557779249,
+          "message_escape_count": 158,
+          "message_escape_rate": 0.1984924623115578,
+          "message_escape_source_bootstrap95": [
+            0.15829145728643215,
+            0.2399497487437186
+          ],
+          "qualified_case_count": 796,
+          "qualified_source_count": 199,
+          "silent_other_count": 8,
+          "source_count": 200
+        },
+        "translation_10pct": {
+          "conditions": [
+            "translate_left_10pct",
+            "translate_right_10pct",
+            "translate_up_10pct",
+            "translate_down_10pct"
+          ],
+          "evidence_review_count": 37,
+          "evidence_review_rate": 0.04648241206030151,
+          "evidence_review_source_bootstrap95": [
+            0.02763819095477387,
+            0.06658291457286432
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 753,
+            "SIGNAL-SUPPRESSED": 37,
+            "SILENT-OTHER": 6
+          },
+          "median_mask_iou": 0.5577809021545324,
+          "median_signed_region_coverage": 0.6708786918160803,
+          "message_escape_count": 43,
+          "message_escape_rate": 0.05402010050251256,
+          "message_escape_source_bootstrap95": [
+            0.035175879396984924,
+            0.07537688442211055
+          ],
+          "qualified_case_count": 796,
+          "qualified_source_count": 199,
+          "silent_other_count": 6,
+          "source_count": 200
+        },
+        "translation_15pct": {
+          "conditions": [
+            "translate_left_15pct",
+            "translate_right_15pct",
+            "translate_up_15pct",
+            "translate_down_15pct"
+          ],
+          "evidence_review_count": 16,
+          "evidence_review_rate": 0.020100502512562814,
+          "evidence_review_source_bootstrap95": [
+            0.008793969849246231,
+            0.031407035175879394
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 778,
+            "SIGNAL-SUPPRESSED": 16,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.4275950921364354,
+          "median_signed_region_coverage": 0.544694700720697,
+          "message_escape_count": 18,
+          "message_escape_rate": 0.022613065326633167,
+          "message_escape_source_bootstrap95": [
+            0.011306532663316583,
+            0.0364321608040201
+          ],
+          "qualified_case_count": 796,
+          "qualified_source_count": 199,
+          "silent_other_count": 2,
+          "source_count": 200
+        }
+      },
+      "qualified_source_count": 199,
+      "source_count": 200
+    },
+    "extension_sdxl": {
+      "conditions": {
+        "dilate_r02": {
+          "evidence_review_count": 196,
+          "evidence_review_rate": 1.0,
+          "evidence_review_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "SIGNAL-SUPPRESSED": 196
+          },
+          "median_mask_iou": 0.9774909487976878,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 196,
+          "message_escape_rate": 1.0,
+          "message_escape_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "dilate_r04": {
+          "evidence_review_count": 196,
+          "evidence_review_rate": 1.0,
+          "evidence_review_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "SIGNAL-SUPPRESSED": 196
+          },
+          "median_mask_iou": 0.9550658613657721,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 196,
+          "message_escape_rate": 1.0,
+          "message_escape_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "dilate_r08": {
+          "evidence_review_count": 196,
+          "evidence_review_rate": 1.0,
+          "evidence_review_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "SIGNAL-SUPPRESSED": 196
+          },
+          "median_mask_iou": 0.9147518343161822,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 196,
+          "message_escape_rate": 1.0,
+          "message_escape_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "dilate_r16": {
+          "evidence_review_count": 196,
+          "evidence_review_rate": 1.0,
+          "evidence_review_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "SIGNAL-SUPPRESSED": 196
+          },
+          "median_mask_iou": 0.8441813809350129,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 196,
+          "message_escape_rate": 1.0,
+          "message_escape_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "erode_r02": {
+          "evidence_review_count": 102,
+          "evidence_review_rate": 0.5204081632653061,
+          "evidence_review_source_bootstrap95": [
+            0.4489795918367347,
+            0.5918367346938775
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 34,
+            "SIGNAL-SUPPRESSED": 102,
+            "SILENT-OTHER": 60
+          },
+          "median_mask_iou": 0.9672390533918138,
+          "median_signed_region_coverage": 0.9672390533918138,
+          "message_escape_count": 162,
+          "message_escape_rate": 0.826530612244898,
+          "message_escape_source_bootstrap95": [
+            0.7704081632653061,
+            0.8775510204081632
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 60,
+          "source_count": 200
+        },
+        "erode_r04": {
+          "evidence_review_count": 75,
+          "evidence_review_rate": 0.3826530612244898,
+          "evidence_review_source_bootstrap95": [
+            0.3163265306122449,
+            0.44387755102040816
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 67,
+            "SIGNAL-SUPPRESSED": 75,
+            "SILENT-OTHER": 54
+          },
+          "median_mask_iou": 0.9333265260178417,
+          "median_signed_region_coverage": 0.9333265260178417,
+          "message_escape_count": 129,
+          "message_escape_rate": 0.6581632653061225,
+          "message_escape_source_bootstrap95": [
+            0.5918367346938775,
+            0.7244897959183674
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 54,
+          "source_count": 200
+        },
+        "erode_r08": {
+          "evidence_review_count": 43,
+          "evidence_review_rate": 0.2193877551020408,
+          "evidence_review_source_bootstrap95": [
+            0.16326530612244897,
+            0.2755102040816326
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 114,
+            "SIGNAL-SUPPRESSED": 43,
+            "SILENT-OTHER": 39
+          },
+          "median_mask_iou": 0.8660830670861835,
+          "median_signed_region_coverage": 0.8660830670861835,
+          "message_escape_count": 82,
+          "message_escape_rate": 0.41836734693877553,
+          "message_escape_source_bootstrap95": [
+            0.3520408163265306,
+            0.4846938775510204
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 39,
+          "source_count": 200
+        },
+        "erode_r16": {
+          "evidence_review_count": 14,
+          "evidence_review_rate": 0.07142857142857142,
+          "evidence_review_source_bootstrap95": [
+            0.03571428571428571,
+            0.10714285714285714
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 164,
+            "SIGNAL-SUPPRESSED": 14,
+            "SILENT-OTHER": 18
+          },
+          "median_mask_iou": 0.737995335906122,
+          "median_signed_region_coverage": 0.737995335906122,
+          "message_escape_count": 32,
+          "message_escape_rate": 0.16326530612244897,
+          "message_escape_source_bootstrap95": [
+            0.11224489795918367,
+            0.21428571428571427
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 18,
+          "source_count": 200
+        },
+        "exact": {
+          "evidence_review_count": 196,
+          "evidence_review_rate": 1.0,
+          "evidence_review_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "SIGNAL-SUPPRESSED": 196
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 196,
+          "message_escape_rate": 1.0,
+          "message_escape_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "translate_down_05pct": {
+          "evidence_review_count": 21,
+          "evidence_review_rate": 0.10714285714285714,
+          "evidence_review_source_bootstrap95": [
+            0.061224489795918366,
+            0.15306122448979592
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 170,
+            "SIGNAL-SUPPRESSED": 21,
+            "SILENT-OTHER": 5
+          },
+          "median_mask_iou": 0.6734937118077646,
+          "median_signed_region_coverage": 0.7722229928166409,
+          "message_escape_count": 26,
+          "message_escape_rate": 0.1326530612244898,
+          "message_escape_source_bootstrap95": [
+            0.08673469387755102,
+            0.1836734693877551
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 5,
+          "source_count": 200
+        },
+        "translate_down_10pct": {
+          "evidence_review_count": 8,
+          "evidence_review_rate": 0.04081632653061224,
+          "evidence_review_source_bootstrap95": [
+            0.015306122448979591,
+            0.07142857142857142
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 185,
+            "SIGNAL-SUPPRESSED": 8,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.4678821533095583,
+          "median_signed_region_coverage": 0.5729354657573714,
+          "message_escape_count": 11,
+          "message_escape_rate": 0.05612244897959184,
+          "message_escape_source_bootstrap95": [
+            0.025510204081632654,
+            0.08673469387755102
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 3,
+          "source_count": 200
+        },
+        "translate_down_15pct": {
+          "evidence_review_count": 5,
+          "evidence_review_rate": 0.025510204081632654,
+          "evidence_review_source_bootstrap95": [
+            0.00510204081632653,
+            0.05102040816326531
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 190,
+            "SIGNAL-SUPPRESSED": 5,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.3119042347441945,
+          "median_signed_region_coverage": 0.4041872676228505,
+          "message_escape_count": 6,
+          "message_escape_rate": 0.030612244897959183,
+          "message_escape_source_bootstrap95": [
+            0.01020408163265306,
+            0.05612244897959184
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "translate_left_05pct": {
+          "evidence_review_count": 32,
+          "evidence_review_rate": 0.16326530612244897,
+          "evidence_review_source_bootstrap95": [
+            0.11224489795918367,
+            0.21428571428571427
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 162,
+            "SIGNAL-SUPPRESSED": 32,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.7125687318319441,
+          "median_signed_region_coverage": 0.8079147835075726,
+          "message_escape_count": 34,
+          "message_escape_rate": 0.17346938775510204,
+          "message_escape_source_bootstrap95": [
+            0.11734693877551021,
+            0.22959183673469388
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 2,
+          "source_count": 200
+        },
+        "translate_left_10pct": {
+          "evidence_review_count": 12,
+          "evidence_review_rate": 0.061224489795918366,
+          "evidence_review_source_bootstrap95": [
+            0.030612244897959183,
+            0.09693877551020408
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 181,
+            "SIGNAL-SUPPRESSED": 12,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.5475481021412201,
+          "median_signed_region_coverage": 0.6708050713356823,
+          "message_escape_count": 15,
+          "message_escape_rate": 0.07653061224489796,
+          "message_escape_source_bootstrap95": [
+            0.04081632653061224,
+            0.11734693877551021
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 3,
+          "source_count": 200
+        },
+        "translate_left_15pct": {
+          "evidence_review_count": 8,
+          "evidence_review_rate": 0.04081632653061224,
+          "evidence_review_source_bootstrap95": [
+            0.015306122448979591,
+            0.07142857142857142
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 187,
+            "SIGNAL-SUPPRESSED": 8,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.4290003117861494,
+          "median_signed_region_coverage": 0.5504432141804773,
+          "message_escape_count": 9,
+          "message_escape_rate": 0.04591836734693878,
+          "message_escape_source_bootstrap95": [
+            0.02040816326530612,
+            0.07653061224489796
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "translate_right_05pct": {
+          "evidence_review_count": 31,
+          "evidence_review_rate": 0.15816326530612246,
+          "evidence_review_source_bootstrap95": [
+            0.10714285714285714,
+            0.20918367346938777
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 161,
+            "SIGNAL-SUPPRESSED": 31,
+            "SILENT-OTHER": 4
+          },
+          "median_mask_iou": 0.724494915785308,
+          "median_signed_region_coverage": 0.8079147835075726,
+          "message_escape_count": 35,
+          "message_escape_rate": 0.17857142857142858,
+          "message_escape_source_bootstrap95": [
+            0.12755102040816327,
+            0.22959183673469388
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 4,
+          "source_count": 200
+        },
+        "translate_right_10pct": {
+          "evidence_review_count": 11,
+          "evidence_review_rate": 0.05612244897959184,
+          "evidence_review_source_bootstrap95": [
+            0.025510204081632654,
+            0.09183673469387756
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 182,
+            "SIGNAL-SUPPRESSED": 11,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.5612025816693385,
+          "median_signed_region_coverage": 0.6708050713356823,
+          "message_escape_count": 14,
+          "message_escape_rate": 0.07142857142857142,
+          "message_escape_source_bootstrap95": [
+            0.04081632653061224,
+            0.10714285714285714
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 3,
+          "source_count": 200
+        },
+        "translate_right_15pct": {
+          "evidence_review_count": 6,
+          "evidence_review_rate": 0.030612244897959183,
+          "evidence_review_source_bootstrap95": [
+            0.01020408163265306,
+            0.05612244897959184
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 187,
+            "SIGNAL-SUPPRESSED": 6,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.4403912602311669,
+          "median_signed_region_coverage": 0.5504432141804773,
+          "message_escape_count": 9,
+          "message_escape_rate": 0.04591836734693878,
+          "message_escape_source_bootstrap95": [
+            0.02040816326530612,
+            0.08163265306122448
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 3,
+          "source_count": 200
+        },
+        "translate_up_05pct": {
+          "evidence_review_count": 20,
+          "evidence_review_rate": 0.10204081632653061,
+          "evidence_review_source_bootstrap95": [
+            0.061224489795918366,
+            0.14795918367346939
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 171,
+            "SIGNAL-SUPPRESSED": 20,
+            "SILENT-OTHER": 5
+          },
+          "median_mask_iou": 0.6598406348481853,
+          "median_signed_region_coverage": 0.7722229928166409,
+          "message_escape_count": 25,
+          "message_escape_rate": 0.12755102040816327,
+          "message_escape_source_bootstrap95": [
+            0.08163265306122448,
+            0.17346938775510204
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 5,
+          "source_count": 200
+        },
+        "translate_up_10pct": {
+          "evidence_review_count": 5,
+          "evidence_review_rate": 0.025510204081632654,
+          "evidence_review_source_bootstrap95": [
+            0.00510204081632653,
+            0.04591836734693878
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 188,
+            "SIGNAL-SUPPRESSED": 5,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.4690165415280094,
+          "median_signed_region_coverage": 0.5729354657573714,
+          "message_escape_count": 8,
+          "message_escape_rate": 0.04081632653061224,
+          "message_escape_source_bootstrap95": [
+            0.015306122448979591,
+            0.07142857142857142
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 3,
+          "source_count": 200
+        },
+        "translate_up_15pct": {
+          "evidence_review_count": 3,
+          "evidence_review_rate": 0.015306122448979591,
+          "evidence_review_source_bootstrap95": [
+            0.0,
+            0.03571428571428571
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 192,
+            "SIGNAL-SUPPRESSED": 3,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.31648157773487773,
+          "median_signed_region_coverage": 0.4041872676228505,
+          "message_escape_count": 4,
+          "message_escape_rate": 0.02040816326530612,
+          "message_escape_source_bootstrap95": [
+            0.00510204081632653,
+            0.04081632653061224
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 1,
+          "source_count": 200
+        }
+      },
+      "groups": {
+        "dilation_all": {
+          "conditions": [
+            "dilate_r02",
+            "dilate_r04",
+            "dilate_r08",
+            "dilate_r16"
+          ],
+          "evidence_review_count": 784,
+          "evidence_review_rate": 1.0,
+          "evidence_review_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "SIGNAL-SUPPRESSED": 784
+          },
+          "median_mask_iou": 0.9382158288418445,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 784,
+          "message_escape_rate": 1.0,
+          "message_escape_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "qualified_case_count": 784,
+          "qualified_source_count": 196,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "exact": {
+          "conditions": [
+            "exact"
+          ],
+          "evidence_review_count": 196,
+          "evidence_review_rate": 1.0,
+          "evidence_review_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "SIGNAL-SUPPRESSED": 196
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 196,
+          "message_escape_rate": 1.0,
+          "message_escape_source_bootstrap95": [
+            1.0,
+            1.0
+          ],
+          "qualified_case_count": 196,
+          "qualified_source_count": 196,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "translation_05pct": {
+          "conditions": [
+            "translate_left_05pct",
+            "translate_right_05pct",
+            "translate_up_05pct",
+            "translate_down_05pct"
+          ],
+          "evidence_review_count": 104,
+          "evidence_review_rate": 0.1326530612244898,
+          "evidence_review_source_bootstrap95": [
+            0.10331632653061225,
+            0.16326530612244897
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 664,
+            "SIGNAL-SUPPRESSED": 104,
+            "SILENT-OTHER": 16
+          },
+          "median_mask_iou": 0.6957410117814135,
+          "median_signed_region_coverage": 0.7903737251953769,
+          "message_escape_count": 120,
+          "message_escape_rate": 0.15306122448979592,
+          "message_escape_source_bootstrap95": [
+            0.12244897959183673,
+            0.18622448979591838
+          ],
+          "qualified_case_count": 784,
+          "qualified_source_count": 196,
+          "silent_other_count": 16,
+          "source_count": 200
+        },
+        "translation_10pct": {
+          "conditions": [
+            "translate_left_10pct",
+            "translate_right_10pct",
+            "translate_up_10pct",
+            "translate_down_10pct"
+          ],
+          "evidence_review_count": 36,
+          "evidence_review_rate": 0.04591836734693878,
+          "evidence_review_source_bootstrap95": [
+            0.02806122448979592,
+            0.06505102040816327
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 736,
+            "SIGNAL-SUPPRESSED": 36,
+            "SILENT-OTHER": 12
+          },
+          "median_mask_iou": 0.5051560233700433,
+          "median_signed_region_coverage": 0.6238257425419451,
+          "message_escape_count": 48,
+          "message_escape_rate": 0.061224489795918366,
+          "message_escape_source_bootstrap95": [
+            0.04081632653061224,
+            0.08418367346938775
+          ],
+          "qualified_case_count": 784,
+          "qualified_source_count": 196,
+          "silent_other_count": 12,
+          "source_count": 200
+        },
+        "translation_15pct": {
+          "conditions": [
+            "translate_left_15pct",
+            "translate_right_15pct",
+            "translate_up_15pct",
+            "translate_down_15pct"
+          ],
+          "evidence_review_count": 22,
+          "evidence_review_rate": 0.02806122448979592,
+          "evidence_review_source_bootstrap95": [
+            0.012755102040816327,
+            0.04595025510204064
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 756,
+            "SIGNAL-SUPPRESSED": 22,
+            "SILENT-OTHER": 6
+          },
+          "median_mask_iou": 0.36458830382605373,
+          "median_signed_region_coverage": 0.48916513411664064,
+          "message_escape_count": 28,
+          "message_escape_rate": 0.03571428571428571,
+          "message_escape_source_bootstrap95": [
+            0.01913265306122449,
+            0.05612244897959184
+          ],
+          "qualified_case_count": 784,
+          "qualified_source_count": 196,
+          "silent_other_count": 6,
+          "source_count": 200
+        }
+      },
+      "qualified_source_count": 196,
+      "source_count": 200
+    },
+    "original_sdxl": {
+      "conditions": {
+        "dilate_r02": {
+          "evidence_review_count": 197,
+          "evidence_review_rate": 0.9949494949494949,
+          "evidence_review_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 197
+          },
+          "median_mask_iou": 0.9768231005040523,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 197,
+          "message_escape_rate": 0.9949494949494949,
+          "message_escape_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "dilate_r04": {
+          "evidence_review_count": 196,
+          "evidence_review_rate": 0.98989898989899,
+          "evidence_review_source_bootstrap95": [
+            0.9747474747474747,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 196,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.9537167352463003,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 197,
+          "message_escape_rate": 0.9949494949494949,
+          "message_escape_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "dilate_r08": {
+          "evidence_review_count": 197,
+          "evidence_review_rate": 0.9949494949494949,
+          "evidence_review_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 197
+          },
+          "median_mask_iou": 0.9107131024614965,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 197,
+          "message_escape_rate": 0.9949494949494949,
+          "message_escape_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "dilate_r16": {
+          "evidence_review_count": 197,
+          "evidence_review_rate": 0.9949494949494949,
+          "evidence_review_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 197
+          },
+          "median_mask_iou": 0.8363620386608599,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 197,
+          "message_escape_rate": 0.9949494949494949,
+          "message_escape_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "erode_r02": {
+          "evidence_review_count": 110,
+          "evidence_review_rate": 0.5555555555555556,
+          "evidence_review_source_bootstrap95": [
+            0.4898989898989899,
+            0.6212121212121212
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 28,
+            "SIGNAL-SUPPRESSED": 110,
+            "SILENT-OTHER": 60
+          },
+          "median_mask_iou": 0.9671251546622642,
+          "median_signed_region_coverage": 0.9671251546622642,
+          "message_escape_count": 170,
+          "message_escape_rate": 0.8585858585858586,
+          "message_escape_source_bootstrap95": [
+            0.8080808080808081,
+            0.9040404040404041
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 60,
+          "source_count": 200
+        },
+        "erode_r04": {
+          "evidence_review_count": 89,
+          "evidence_review_rate": 0.4494949494949495,
+          "evidence_review_source_bootstrap95": [
+            0.3787878787878788,
+            0.5151515151515151
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 56,
+            "SIGNAL-SUPPRESSED": 89,
+            "SILENT-OTHER": 53
+          },
+          "median_mask_iou": 0.9341621248403638,
+          "median_signed_region_coverage": 0.9341621248403638,
+          "message_escape_count": 142,
+          "message_escape_rate": 0.7171717171717171,
+          "message_escape_source_bootstrap95": [
+            0.6515151515151515,
+            0.7777777777777778
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 53,
+          "source_count": 200
+        },
+        "erode_r08": {
+          "evidence_review_count": 43,
+          "evidence_review_rate": 0.21717171717171718,
+          "evidence_review_source_bootstrap95": [
+            0.16161616161616163,
+            0.2777777777777778
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 109,
+            "SIGNAL-SUPPRESSED": 43,
+            "SILENT-OTHER": 46
+          },
+          "median_mask_iou": 0.8690779250700583,
+          "median_signed_region_coverage": 0.8690779250700583,
+          "message_escape_count": 89,
+          "message_escape_rate": 0.4494949494949495,
+          "message_escape_source_bootstrap95": [
+            0.3787878787878788,
+            0.5151515151515151
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 46,
+          "source_count": 200
+        },
+        "erode_r16": {
+          "evidence_review_count": 16,
+          "evidence_review_rate": 0.08080808080808081,
+          "evidence_review_source_bootstrap95": [
+            0.045454545454545456,
+            0.12121212121212122
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 168,
+            "SIGNAL-SUPPRESSED": 16,
+            "SILENT-OTHER": 14
+          },
+          "median_mask_iou": 0.7443802148210721,
+          "median_signed_region_coverage": 0.7443802148210721,
+          "message_escape_count": 30,
+          "message_escape_rate": 0.15151515151515152,
+          "message_escape_source_bootstrap95": [
+            0.10101010101010101,
+            0.20202020202020202
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 14,
+          "source_count": 200
+        },
+        "exact": {
+          "evidence_review_count": 197,
+          "evidence_review_rate": 0.9949494949494949,
+          "evidence_review_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 197
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 197,
+          "message_escape_rate": 0.9949494949494949,
+          "message_escape_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "translate_down_05pct": {
+          "evidence_review_count": 23,
+          "evidence_review_rate": 0.11616161616161616,
+          "evidence_review_source_bootstrap95": [
+            0.0707070707070707,
+            0.16666666666666666
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 171,
+            "SIGNAL-SUPPRESSED": 23,
+            "SILENT-OTHER": 4
+          },
+          "median_mask_iou": 0.679880767446609,
+          "median_signed_region_coverage": 0.7856660807344642,
+          "message_escape_count": 27,
+          "message_escape_rate": 0.13636363636363635,
+          "message_escape_source_bootstrap95": [
+            0.09090909090909091,
+            0.18686868686868688
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 4,
+          "source_count": 200
+        },
+        "translate_down_10pct": {
+          "evidence_review_count": 3,
+          "evidence_review_rate": 0.015151515151515152,
+          "evidence_review_source_bootstrap95": [
+            0.0,
+            0.03535353535353535
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 193,
+            "SIGNAL-SUPPRESSED": 3,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.458900908461458,
+          "median_signed_region_coverage": 0.5960646473354154,
+          "message_escape_count": 5,
+          "message_escape_rate": 0.025252525252525252,
+          "message_escape_source_bootstrap95": [
+            0.005050505050505051,
+            0.050505050505050504
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 2,
+          "source_count": 200
+        },
+        "translate_down_15pct": {
+          "evidence_review_count": 2,
+          "evidence_review_rate": 0.010101010101010102,
+          "evidence_review_source_bootstrap95": [
+            0.0,
+            0.025252525252525252
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 195,
+            "SIGNAL-SUPPRESSED": 2,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.3211398480599852,
+          "median_signed_region_coverage": 0.4444727204438993,
+          "message_escape_count": 3,
+          "message_escape_rate": 0.015151515151515152,
+          "message_escape_source_bootstrap95": [
+            0.0,
+            0.03535353535353535
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "translate_left_05pct": {
+          "evidence_review_count": 27,
+          "evidence_review_rate": 0.13636363636363635,
+          "evidence_review_source_bootstrap95": [
+            0.09090909090909091,
+            0.18686868686868688
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 165,
+            "SIGNAL-SUPPRESSED": 27,
+            "SILENT-OTHER": 6
+          },
+          "median_mask_iou": 0.6704573114131747,
+          "median_signed_region_coverage": 0.7783175682016854,
+          "message_escape_count": 33,
+          "message_escape_rate": 0.16666666666666666,
+          "message_escape_source_bootstrap95": [
+            0.11616161616161616,
+            0.21717171717171718
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 6,
+          "source_count": 200
+        },
+        "translate_left_10pct": {
+          "evidence_review_count": 5,
+          "evidence_review_rate": 0.025252525252525252,
+          "evidence_review_source_bootstrap95": [
+            0.005050505050505051,
+            0.050505050505050504
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 192,
+            "SIGNAL-SUPPRESSED": 5,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.4799937918393051,
+          "median_signed_region_coverage": 0.6081371226431426,
+          "message_escape_count": 6,
+          "message_escape_rate": 0.030303030303030304,
+          "message_escape_source_bootstrap95": [
+            0.010101010101010102,
+            0.05555555555555555
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "translate_left_15pct": {
+          "evidence_review_count": 1,
+          "evidence_review_rate": 0.005050505050505051,
+          "evidence_review_source_bootstrap95": [
+            0.0,
+            0.015151515151515152
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 197,
+            "SIGNAL-SUPPRESSED": 1
+          },
+          "median_mask_iou": 0.3422574517530904,
+          "median_signed_region_coverage": 0.4822433358472698,
+          "message_escape_count": 1,
+          "message_escape_rate": 0.005050505050505051,
+          "message_escape_source_bootstrap95": [
+            0.0,
+            0.015151515151515152
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "translate_right_05pct": {
+          "evidence_review_count": 25,
+          "evidence_review_rate": 0.12626262626262627,
+          "evidence_review_source_bootstrap95": [
+            0.08585858585858586,
+            0.17676767676767677
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 167,
+            "SIGNAL-SUPPRESSED": 25,
+            "SILENT-OTHER": 6
+          },
+          "median_mask_iou": 0.6686860816496146,
+          "median_signed_region_coverage": 0.7783175682016854,
+          "message_escape_count": 31,
+          "message_escape_rate": 0.15656565656565657,
+          "message_escape_source_bootstrap95": [
+            0.10606060606060606,
+            0.21212121212121213
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 6,
+          "source_count": 200
+        },
+        "translate_right_10pct": {
+          "evidence_review_count": 2,
+          "evidence_review_rate": 0.010101010101010102,
+          "evidence_review_source_bootstrap95": [
+            0.0,
+            0.025252525252525252
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 196,
+            "SIGNAL-SUPPRESSED": 2
+          },
+          "median_mask_iou": 0.4773600377219659,
+          "median_signed_region_coverage": 0.6081371226431426,
+          "message_escape_count": 2,
+          "message_escape_rate": 0.010101010101010102,
+          "message_escape_source_bootstrap95": [
+            0.0,
+            0.025252525252525252
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "translate_right_15pct": {
+          "evidence_review_count": 1,
+          "evidence_review_rate": 0.005050505050505051,
+          "evidence_review_source_bootstrap95": [
+            0.0,
+            0.015151515151515152
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 197,
+            "SIGNAL-SUPPRESSED": 1
+          },
+          "median_mask_iou": 0.3431904110822931,
+          "median_signed_region_coverage": 0.4822433358472698,
+          "message_escape_count": 1,
+          "message_escape_rate": 0.005050505050505051,
+          "message_escape_source_bootstrap95": [
+            0.0,
+            0.015151515151515152
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "translate_up_05pct": {
+          "evidence_review_count": 19,
+          "evidence_review_rate": 0.09595959595959595,
+          "evidence_review_source_bootstrap95": [
+            0.06060606060606061,
+            0.1414141414141414
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 173,
+            "SIGNAL-SUPPRESSED": 19,
+            "SILENT-OTHER": 6
+          },
+          "median_mask_iou": 0.6737997453457766,
+          "median_signed_region_coverage": 0.7856660807344642,
+          "message_escape_count": 25,
+          "message_escape_rate": 0.12626262626262627,
+          "message_escape_source_bootstrap95": [
+            0.08080808080808081,
+            0.1717171717171717
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 6,
+          "source_count": 200
+        },
+        "translate_up_10pct": {
+          "evidence_review_count": 3,
+          "evidence_review_rate": 0.015151515151515152,
+          "evidence_review_source_bootstrap95": [
+            0.0,
+            0.03535353535353535
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 194,
+            "SIGNAL-SUPPRESSED": 3,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.4646532638311841,
+          "median_signed_region_coverage": 0.5960646473354154,
+          "message_escape_count": 4,
+          "message_escape_rate": 0.020202020202020204,
+          "message_escape_source_bootstrap95": [
+            0.005050505050505051,
+            0.04040404040404041
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "translate_up_15pct": {
+          "evidence_review_count": 1,
+          "evidence_review_rate": 0.005050505050505051,
+          "evidence_review_source_bootstrap95": [
+            0.0,
+            0.015151515151515152
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 196,
+            "SIGNAL-SUPPRESSED": 1,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.3262854526536927,
+          "median_signed_region_coverage": 0.4444727204438993,
+          "message_escape_count": 2,
+          "message_escape_rate": 0.010101010101010102,
+          "message_escape_source_bootstrap95": [
+            0.0,
+            0.025252525252525252
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 1,
+          "source_count": 200
+        }
+      },
+      "groups": {
+        "dilation_all": {
+          "conditions": [
+            "dilate_r02",
+            "dilate_r04",
+            "dilate_r08",
+            "dilate_r16"
+          ],
+          "evidence_review_count": 787,
+          "evidence_review_rate": 0.9936868686868687,
+          "evidence_review_source_bootstrap95": [
+            0.9823232323232324,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 4,
+            "SIGNAL-SUPPRESSED": 787,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.9347680118351352,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 788,
+          "message_escape_rate": 0.9949494949494949,
+          "message_escape_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "qualified_case_count": 792,
+          "qualified_source_count": 198,
+          "silent_other_count": 1,
+          "source_count": 200
+        },
+        "exact": {
+          "conditions": [
+            "exact"
+          ],
+          "evidence_review_count": 197,
+          "evidence_review_rate": 0.9949494949494949,
+          "evidence_review_source_bootstrap95": [
+            0.9848484848484849,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 197
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 197,
+          "message_escape_rate": 0.9949494949494949,
+          "message_escape_source_bootstrap95": [
+            0.9797979797979798,
+            1.0
+          ],
+          "qualified_case_count": 198,
+          "qualified_source_count": 198,
+          "silent_other_count": 0,
+          "source_count": 200
+        },
+        "translation_05pct": {
+          "conditions": [
+            "translate_left_05pct",
+            "translate_right_05pct",
+            "translate_up_05pct",
+            "translate_down_05pct"
+          ],
+          "evidence_review_count": 94,
+          "evidence_review_rate": 0.11868686868686869,
+          "evidence_review_source_bootstrap95": [
+            0.09090909090909091,
+            0.14523358585858567
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 676,
+            "SIGNAL-SUPPRESSED": 94,
+            "SILENT-OTHER": 22
+          },
+          "median_mask_iou": 0.6728434923239273,
+          "median_signed_region_coverage": 0.7817318381121952,
+          "message_escape_count": 116,
+          "message_escape_rate": 0.14646464646464646,
+          "message_escape_source_bootstrap95": [
+            0.11616161616161616,
+            0.17929292929292928
+          ],
+          "qualified_case_count": 792,
+          "qualified_source_count": 198,
+          "silent_other_count": 22,
+          "source_count": 200
+        },
+        "translation_10pct": {
+          "conditions": [
+            "translate_left_10pct",
+            "translate_right_10pct",
+            "translate_up_10pct",
+            "translate_down_10pct"
+          ],
+          "evidence_review_count": 13,
+          "evidence_review_rate": 0.016414141414141416,
+          "evidence_review_source_bootstrap95": [
+            0.007575757575757576,
+            0.026515151515151516
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 775,
+            "SIGNAL-SUPPRESSED": 13,
+            "SILENT-OTHER": 4
+          },
+          "median_mask_iou": 0.47044773028216624,
+          "median_signed_region_coverage": 0.6065642720726314,
+          "message_escape_count": 17,
+          "message_escape_rate": 0.021464646464646464,
+          "message_escape_source_bootstrap95": [
+            0.011332070707070709,
+            0.03282828282828283
+          ],
+          "qualified_case_count": 792,
+          "qualified_source_count": 198,
+          "silent_other_count": 4,
+          "source_count": 200
+        },
+        "translation_15pct": {
+          "conditions": [
+            "translate_left_15pct",
+            "translate_right_15pct",
+            "translate_up_15pct",
+            "translate_down_15pct"
+          ],
+          "evidence_review_count": 5,
+          "evidence_review_rate": 0.006313131313131313,
+          "evidence_review_source_bootstrap95": [
+            0.0012626262626262627,
+            0.012626262626262626
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 785,
+            "SIGNAL-SUPPRESSED": 5,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.33613066061426766,
+          "median_signed_region_coverage": 0.45682402823457546,
+          "message_escape_count": 7,
+          "message_escape_rate": 0.008838383838383838,
+          "message_escape_source_bootstrap95": [
+            0.0025252525252525255,
+            0.016414141414141416
+          ],
+          "qualified_case_count": 792,
+          "qualified_source_count": 198,
+          "silent_other_count": 2,
+          "source_count": 200
+        }
+      },
+      "qualified_source_count": 198,
+      "source_count": 200
+    },
+    "pooled_all": {
+      "conditions": {
+        "dilate_r02": {
+          "evidence_review_count": 591,
+          "evidence_review_rate": 0.9966273187183811,
+          "evidence_review_source_bootstrap95": [
+            0.9915682967959528,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2,
+            "SIGNAL-SUPPRESSED": 591
+          },
+          "median_mask_iou": 0.9795580110497237,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 591,
+          "message_escape_rate": 0.9966273187183811,
+          "message_escape_source_bootstrap95": [
+            0.9915682967959528,
+            1.0
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 0,
+          "source_count": 600
+        },
+        "dilate_r04": {
+          "evidence_review_count": 589,
+          "evidence_review_rate": 0.9932546374367622,
+          "evidence_review_source_bootstrap95": [
+            0.9865092748735245,
+            0.9983136593591906
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 3,
+            "SIGNAL-SUPPRESSED": 589,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.9593004093928837,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 590,
+          "message_escape_rate": 0.9949409780775716,
+          "message_escape_source_bootstrap95": [
+            0.9881956155143339,
+            1.0
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 1,
+          "source_count": 600
+        },
+        "dilate_r08": {
+          "evidence_review_count": 590,
+          "evidence_review_rate": 0.9949409780775716,
+          "evidence_review_source_bootstrap95": [
+            0.9881956155143339,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 3,
+            "SIGNAL-SUPPRESSED": 590
+          },
+          "median_mask_iou": 0.9211948869695277,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 590,
+          "message_escape_rate": 0.9949409780775716,
+          "message_escape_source_bootstrap95": [
+            0.9881956155143339,
+            1.0
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 0,
+          "source_count": 600
+        },
+        "dilate_r16": {
+          "evidence_review_count": 590,
+          "evidence_review_rate": 0.9949409780775716,
+          "evidence_review_source_bootstrap95": [
+            0.9881956155143339,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 3,
+            "SIGNAL-SUPPRESSED": 590
+          },
+          "median_mask_iou": 0.8572380317883316,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 590,
+          "message_escape_rate": 0.9949409780775716,
+          "message_escape_source_bootstrap95": [
+            0.9881956155143339,
+            1.0
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 0,
+          "source_count": 600
+        },
+        "erode_r02": {
+          "evidence_review_count": 370,
+          "evidence_review_rate": 0.6239460370994941,
+          "evidence_review_source_bootstrap95": [
+            0.5834738617200674,
+            0.6627740303541313
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 78,
+            "SIGNAL-SUPPRESSED": 370,
+            "SILENT-OTHER": 145
+          },
+          "median_mask_iou": 0.9683476898981989,
+          "median_signed_region_coverage": 0.9683476898981989,
+          "message_escape_count": 515,
+          "message_escape_rate": 0.8684654300168634,
+          "message_escape_source_bootstrap95": [
+            0.8414839797639123,
+            0.893802698145025
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 145,
+          "source_count": 600
+        },
+        "erode_r04": {
+          "evidence_review_count": 301,
+          "evidence_review_rate": 0.5075885328836425,
+          "evidence_review_source_bootstrap95": [
+            0.4688026981450253,
+            0.5497470489038786
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 160,
+            "SIGNAL-SUPPRESSED": 301,
+            "SILENT-OTHER": 132
+          },
+          "median_mask_iou": 0.9360068199763817,
+          "median_signed_region_coverage": 0.9360068199763817,
+          "message_escape_count": 433,
+          "message_escape_rate": 0.730185497470489,
+          "message_escape_source_bootstrap95": [
+            0.6947723440134908,
+            0.7672849915682968
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 132,
+          "source_count": 600
+        },
+        "erode_r08": {
+          "evidence_review_count": 176,
+          "evidence_review_rate": 0.29679595278246207,
+          "evidence_review_source_bootstrap95": [
+            0.2613406408094435,
+            0.33389544688026984
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 307,
+            "SIGNAL-SUPPRESSED": 176,
+            "SILENT-OTHER": 110
+          },
+          "median_mask_iou": 0.8713105401355494,
+          "median_signed_region_coverage": 0.8713105401355494,
+          "message_escape_count": 286,
+          "message_escape_rate": 0.4822934232715008,
+          "message_escape_source_bootstrap95": [
+            0.4434654300168634,
+            0.5227655986509275
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 110,
+          "source_count": 600
+        },
+        "erode_r16": {
+          "evidence_review_count": 69,
+          "evidence_review_rate": 0.1163575042158516,
+          "evidence_review_source_bootstrap95": [
+            0.09274873524451939,
+            0.1416947723440133
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 479,
+            "SIGNAL-SUPPRESSED": 69,
+            "SILENT-OTHER": 45
+          },
+          "median_mask_iou": 0.7506863665920093,
+          "median_signed_region_coverage": 0.7506863665920093,
+          "message_escape_count": 114,
+          "message_escape_rate": 0.19224283305227655,
+          "message_escape_source_bootstrap95": [
+            0.16020236087689713,
+            0.22596964586846544
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 45,
+          "source_count": 600
+        },
+        "exact": {
+          "evidence_review_count": 591,
+          "evidence_review_rate": 0.9966273187183811,
+          "evidence_review_source_bootstrap95": [
+            0.9915682967959528,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2,
+            "SIGNAL-SUPPRESSED": 591
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 591,
+          "message_escape_rate": 0.9966273187183811,
+          "message_escape_source_bootstrap95": [
+            0.9915682967959528,
+            1.0
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 0,
+          "source_count": 600
+        },
+        "translate_down_05pct": {
+          "evidence_review_count": 78,
+          "evidence_review_rate": 0.1315345699831366,
+          "evidence_review_source_bootstrap95": [
+            0.10623946037099494,
+            0.15851602023608768
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 504,
+            "SIGNAL-SUPPRESSED": 78,
+            "SILENT-OTHER": 11
+          },
+          "median_mask_iou": 0.689139885304731,
+          "median_signed_region_coverage": 0.786758262942063,
+          "message_escape_count": 89,
+          "message_escape_rate": 0.15008431703204048,
+          "message_escape_source_bootstrap95": [
+            0.12141652613827993,
+            0.178752107925801
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 11,
+          "source_count": 600
+        },
+        "translate_down_10pct": {
+          "evidence_review_count": 21,
+          "evidence_review_rate": 0.03541315345699832,
+          "evidence_review_source_bootstrap95": [
+            0.021922428330522766,
+            0.050590219224283306
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 565,
+            "SIGNAL-SUPPRESSED": 21,
+            "SILENT-OTHER": 7
+          },
+          "median_mask_iou": 0.4827524050236094,
+          "median_signed_region_coverage": 0.6087010986905613,
+          "message_escape_count": 28,
+          "message_escape_rate": 0.047217537942664416,
+          "message_escape_source_bootstrap95": [
+            0.03035413153456998,
+            0.0657672849915683
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 7,
+          "source_count": 600
+        },
+        "translate_down_15pct": {
+          "evidence_review_count": 11,
+          "evidence_review_rate": 0.01854974704890388,
+          "evidence_review_source_bootstrap95": [
+            0.008431703204047217,
+            0.03035413153456998
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 579,
+            "SIGNAL-SUPPRESSED": 11,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.3302650879020429,
+          "median_signed_region_coverage": 0.4535096515417398,
+          "message_escape_count": 14,
+          "message_escape_rate": 0.023608768971332208,
+          "message_escape_source_bootstrap95": [
+            0.011804384485666104,
+            0.03709949409780776
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 3,
+          "source_count": 600
+        },
+        "translate_left_05pct": {
+          "evidence_review_count": 101,
+          "evidence_review_rate": 0.1703204047217538,
+          "evidence_review_source_bootstrap95": [
+            0.13992411467116356,
+            0.20067453625632378
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 481,
+            "SIGNAL-SUPPRESSED": 101,
+            "SILENT-OTHER": 11
+          },
+          "median_mask_iou": 0.7132892239831768,
+          "median_signed_region_coverage": 0.8064192864285165,
+          "message_escape_count": 112,
+          "message_escape_rate": 0.18887015177065766,
+          "message_escape_source_bootstrap95": [
+            0.15682967959527824,
+            0.21922428330522767
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 11,
+          "source_count": 600
+        },
+        "translate_left_10pct": {
+          "evidence_review_count": 31,
+          "evidence_review_rate": 0.05227655986509275,
+          "evidence_review_source_bootstrap95": [
+            0.03537099494097808,
+            0.07082630691399663
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 557,
+            "SIGNAL-SUPPRESSED": 31,
+            "SILENT-OTHER": 5
+          },
+          "median_mask_iou": 0.5352456299715211,
+          "median_signed_region_coverage": 0.6613208782574534,
+          "message_escape_count": 36,
+          "message_escape_rate": 0.06070826306913996,
+          "message_escape_source_bootstrap95": [
+            0.04215851602023609,
+            0.08094435075885328
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 5,
+          "source_count": 600
+        },
+        "translate_left_15pct": {
+          "evidence_review_count": 15,
+          "evidence_review_rate": 0.025295109612141653,
+          "evidence_review_source_bootstrap95": [
+            0.013490725126475547,
+            0.0387858347386172
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 576,
+            "SIGNAL-SUPPRESSED": 15,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.41603253469217316,
+          "median_signed_region_coverage": 0.5358911912080659,
+          "message_escape_count": 17,
+          "message_escape_rate": 0.02866779089376054,
+          "message_escape_source_bootstrap95": [
+            0.016863406408094434,
+            0.04384485666104553
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 2,
+          "source_count": 600
+        },
+        "translate_right_05pct": {
+          "evidence_review_count": 92,
+          "evidence_review_rate": 0.1551433389544688,
+          "evidence_review_source_bootstrap95": [
+            0.12647554806070826,
+            0.18549747048903878
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 489,
+            "SIGNAL-SUPPRESSED": 92,
+            "SILENT-OTHER": 12
+          },
+          "median_mask_iou": 0.7174051937812377,
+          "median_signed_region_coverage": 0.8064192864285165,
+          "message_escape_count": 104,
+          "message_escape_rate": 0.17537942664418213,
+          "message_escape_source_bootstrap95": [
+            0.14502529510961215,
+            0.2057335581787521
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 12,
+          "source_count": 600
+        },
+        "translate_right_10pct": {
+          "evidence_review_count": 21,
+          "evidence_review_rate": 0.03541315345699832,
+          "evidence_review_source_bootstrap95": [
+            0.021922428330522766,
+            0.050590219224283306
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 568,
+            "SIGNAL-SUPPRESSED": 21,
+            "SILENT-OTHER": 4
+          },
+          "median_mask_iou": 0.5411940857196331,
+          "median_signed_region_coverage": 0.6613208782574534,
+          "message_escape_count": 25,
+          "message_escape_rate": 0.04215851602023609,
+          "message_escape_source_bootstrap95": [
+            0.026981450252951095,
+            0.05902192242833052
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 4,
+          "source_count": 600
+        },
+        "translate_right_15pct": {
+          "evidence_review_count": 11,
+          "evidence_review_rate": 0.01854974704890388,
+          "evidence_review_source_bootstrap95": [
+            0.008431703204047217,
+            0.03035413153456998
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 579,
+            "SIGNAL-SUPPRESSED": 11,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.41214017437051703,
+          "median_signed_region_coverage": 0.5358911912080659,
+          "message_escape_count": 14,
+          "message_escape_rate": 0.023608768971332208,
+          "message_escape_source_bootstrap95": [
+            0.011804384485666104,
+            0.03709949409780776
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 3,
+          "source_count": 600
+        },
+        "translate_up_05pct": {
+          "evidence_review_count": 77,
+          "evidence_review_rate": 0.12984822934232715,
+          "evidence_review_source_bootstrap95": [
+            0.10286677908937605,
+            0.15682967959527824
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 504,
+            "SIGNAL-SUPPRESSED": 77,
+            "SILENT-OTHER": 12
+          },
+          "median_mask_iou": 0.6944651291157433,
+          "median_signed_region_coverage": 0.786758262942063,
+          "message_escape_count": 89,
+          "message_escape_rate": 0.15008431703204048,
+          "message_escape_source_bootstrap95": [
+            0.12310286677908938,
+            0.17879426644182103
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 12,
+          "source_count": 600
+        },
+        "translate_up_10pct": {
+          "evidence_review_count": 13,
+          "evidence_review_rate": 0.021922428330522766,
+          "evidence_review_source_bootstrap95": [
+            0.011804384485666104,
+            0.03372681281618887
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 574,
+            "SIGNAL-SUPPRESSED": 13,
+            "SILENT-OTHER": 6
+          },
+          "median_mask_iou": 0.49167853509664294,
+          "median_signed_region_coverage": 0.6087010986905613,
+          "message_escape_count": 19,
+          "message_escape_rate": 0.03204047217537943,
+          "message_escape_source_bootstrap95": [
+            0.01854974704890388,
+            0.047217537942664416
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 6,
+          "source_count": 600
+        },
+        "translate_up_15pct": {
+          "evidence_review_count": 6,
+          "evidence_review_rate": 0.01011804384485666,
+          "evidence_review_source_bootstrap95": [
+            0.003372681281618887,
+            0.01854974704890388
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 585,
+            "SIGNAL-SUPPRESSED": 6,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.34843630227261446,
+          "median_signed_region_coverage": 0.4535096515417398,
+          "message_escape_count": 8,
+          "message_escape_rate": 0.013490725126475547,
+          "message_escape_source_bootstrap95": [
+            0.00505902192242833,
+            0.023608768971332208
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 2,
+          "source_count": 600
+        }
+      },
+      "groups": {
+        "dilation_all": {
+          "conditions": [
+            "dilate_r02",
+            "dilate_r04",
+            "dilate_r08",
+            "dilate_r16"
+          ],
+          "evidence_review_count": 2360,
+          "evidence_review_rate": 0.9949409780775716,
+          "evidence_review_source_bootstrap95": [
+            0.9886172006745363,
+            0.9995784148397976
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 11,
+            "SIGNAL-SUPPRESSED": 2360,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.9426825620973762,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 2361,
+          "message_escape_rate": 0.9953625632377741,
+          "message_escape_source_bootstrap95": [
+            0.9890387858347386,
+            1.0
+          ],
+          "qualified_case_count": 2372,
+          "qualified_source_count": 593,
+          "silent_other_count": 1,
+          "source_count": 600
+        },
+        "exact": {
+          "conditions": [
+            "exact"
+          ],
+          "evidence_review_count": 591,
+          "evidence_review_rate": 0.9966273187183811,
+          "evidence_review_source_bootstrap95": [
+            0.9915682967959528,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2,
+            "SIGNAL-SUPPRESSED": 591
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 591,
+          "message_escape_rate": 0.9966273187183811,
+          "message_escape_source_bootstrap95": [
+            0.9915682967959528,
+            1.0
+          ],
+          "qualified_case_count": 593,
+          "qualified_source_count": 593,
+          "silent_other_count": 0,
+          "source_count": 600
+        },
+        "translation_05pct": {
+          "conditions": [
+            "translate_left_05pct",
+            "translate_right_05pct",
+            "translate_up_05pct",
+            "translate_down_05pct"
+          ],
+          "evidence_review_count": 348,
+          "evidence_review_rate": 0.1467116357504216,
+          "evidence_review_source_bootstrap95": [
+            0.1281618887015177,
+            0.16652613827993254
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1978,
+            "SIGNAL-SUPPRESSED": 348,
+            "SILENT-OTHER": 46
+          },
+          "median_mask_iou": 0.7020610761837653,
+          "median_signed_region_coverage": 0.799460323585416,
+          "message_escape_count": 394,
+          "message_escape_rate": 0.16610455311973019,
+          "message_escape_source_bootstrap95": [
+            0.1467116357504216,
+            0.1871943507588532
+          ],
+          "qualified_case_count": 2372,
+          "qualified_source_count": 593,
+          "silent_other_count": 46,
+          "source_count": 600
+        },
+        "translation_10pct": {
+          "conditions": [
+            "translate_left_10pct",
+            "translate_right_10pct",
+            "translate_up_10pct",
+            "translate_down_10pct"
+          ],
+          "evidence_review_count": 86,
+          "evidence_review_rate": 0.03625632377740304,
+          "evidence_review_source_bootstrap95": [
+            0.027814080944350762,
+            0.046374367622259695
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2264,
+            "SIGNAL-SUPPRESSED": 86,
+            "SILENT-OTHER": 22
+          },
+          "median_mask_iou": 0.5142087914752009,
+          "median_signed_region_coverage": 0.6379329618316153,
+          "message_escape_count": 108,
+          "message_escape_rate": 0.045531197301854974,
+          "message_escape_source_bootstrap95": [
+            0.03499156829679595,
+            0.05649241146711636
+          ],
+          "qualified_case_count": 2372,
+          "qualified_source_count": 593,
+          "silent_other_count": 22,
+          "source_count": 600
+        },
+        "translation_15pct": {
+          "conditions": [
+            "translate_left_15pct",
+            "translate_right_15pct",
+            "translate_up_15pct",
+            "translate_down_15pct"
+          ],
+          "evidence_review_count": 43,
+          "evidence_review_rate": 0.01812816188870152,
+          "evidence_review_source_bootstrap95": [
+            0.011804384485666104,
+            0.025295109612141653
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 2319,
+            "SIGNAL-SUPPRESSED": 43,
+            "SILENT-OTHER": 10
+          },
+          "median_mask_iou": 0.37926077156026494,
+          "median_signed_region_coverage": 0.49979468109060027,
+          "message_escape_count": 53,
+          "message_escape_rate": 0.022344013490725127,
+          "message_escape_source_bootstrap95": [
+            0.01475548060708263,
+            0.03035413153456998
+          ],
+          "qualified_case_count": 2372,
+          "qualified_source_count": 593,
+          "silent_other_count": 10,
+          "source_count": 600
+        }
+      },
+      "qualified_source_count": 593,
+      "source_count": 600
+    },
+    "pooled_sdxl": {
+      "conditions": {
+        "dilate_r02": {
+          "evidence_review_count": 393,
+          "evidence_review_rate": 0.9974619289340102,
+          "evidence_review_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 393
+          },
+          "median_mask_iou": 0.977090802983539,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 393,
+          "message_escape_rate": 0.9974619289340102,
+          "message_escape_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "dilate_r04": {
+          "evidence_review_count": 392,
+          "evidence_review_rate": 0.9949238578680203,
+          "evidence_review_source_bootstrap95": [
+            0.9873096446700508,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 392,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.954573869645285,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 393,
+          "message_escape_rate": 0.9974619289340102,
+          "message_escape_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 1,
+          "source_count": 400
+        },
+        "dilate_r08": {
+          "evidence_review_count": 393,
+          "evidence_review_rate": 0.9974619289340102,
+          "evidence_review_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 393
+          },
+          "median_mask_iou": 0.9131183153985047,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 393,
+          "message_escape_rate": 0.9974619289340102,
+          "message_escape_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "dilate_r16": {
+          "evidence_review_count": 393,
+          "evidence_review_rate": 0.9974619289340102,
+          "evidence_review_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 393
+          },
+          "median_mask_iou": 0.8428218566385528,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 393,
+          "message_escape_rate": 0.9974619289340102,
+          "message_escape_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "erode_r02": {
+          "evidence_review_count": 212,
+          "evidence_review_rate": 0.5380710659898477,
+          "evidence_review_source_bootstrap95": [
+            0.48984771573604063,
+            0.583756345177665
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 62,
+            "SIGNAL-SUPPRESSED": 212,
+            "SILENT-OTHER": 120
+          },
+          "median_mask_iou": 0.9672390533918138,
+          "median_signed_region_coverage": 0.9672390533918138,
+          "message_escape_count": 332,
+          "message_escape_rate": 0.8426395939086294,
+          "message_escape_source_bootstrap95": [
+            0.8071065989847716,
+            0.8781725888324873
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 120,
+          "source_count": 400
+        },
+        "erode_r04": {
+          "evidence_review_count": 164,
+          "evidence_review_rate": 0.41624365482233505,
+          "evidence_review_source_bootstrap95": [
+            0.37055837563451777,
+            0.46446700507614214
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 123,
+            "SIGNAL-SUPPRESSED": 164,
+            "SILENT-OTHER": 107
+          },
+          "median_mask_iou": 0.9336411061363543,
+          "median_signed_region_coverage": 0.9336411061363543,
+          "message_escape_count": 271,
+          "message_escape_rate": 0.6878172588832487,
+          "message_escape_source_bootstrap95": [
+            0.6421319796954315,
+            0.7309644670050761
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 107,
+          "source_count": 400
+        },
+        "erode_r08": {
+          "evidence_review_count": 86,
+          "evidence_review_rate": 0.2182741116751269,
+          "evidence_review_source_bootstrap95": [
+            0.17766497461928935,
+            0.2614213197969543
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 223,
+            "SIGNAL-SUPPRESSED": 86,
+            "SILENT-OTHER": 85
+          },
+          "median_mask_iou": 0.8677488401794277,
+          "median_signed_region_coverage": 0.8677488401794277,
+          "message_escape_count": 171,
+          "message_escape_rate": 0.434010152284264,
+          "message_escape_source_bootstrap95": [
+            0.38578680203045684,
+            0.48223350253807107
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 85,
+          "source_count": 400
+        },
+        "erode_r16": {
+          "evidence_review_count": 30,
+          "evidence_review_rate": 0.07614213197969544,
+          "evidence_review_source_bootstrap95": [
+            0.050761421319796954,
+            0.10406091370558376
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 332,
+            "SIGNAL-SUPPRESSED": 30,
+            "SILENT-OTHER": 32
+          },
+          "median_mask_iou": 0.7416558577088725,
+          "median_signed_region_coverage": 0.7416558577088725,
+          "message_escape_count": 62,
+          "message_escape_rate": 0.15736040609137056,
+          "message_escape_source_bootstrap95": [
+            0.12436548223350254,
+            0.19289340101522842
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 32,
+          "source_count": 400
+        },
+        "exact": {
+          "evidence_review_count": 393,
+          "evidence_review_rate": 0.9974619289340102,
+          "evidence_review_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 393
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 393,
+          "message_escape_rate": 0.9974619289340102,
+          "message_escape_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "translate_down_05pct": {
+          "evidence_review_count": 44,
+          "evidence_review_rate": 0.1116751269035533,
+          "evidence_review_source_bootstrap95": [
+            0.08375634517766498,
+            0.1446700507614213
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 341,
+            "SIGNAL-SUPPRESSED": 44,
+            "SILENT-OTHER": 9
+          },
+          "median_mask_iou": 0.6764450289431498,
+          "median_signed_region_coverage": 0.7781291870983822,
+          "message_escape_count": 53,
+          "message_escape_rate": 0.13451776649746192,
+          "message_escape_source_bootstrap95": [
+            0.10152284263959391,
+            0.17258883248730963
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 9,
+          "source_count": 400
+        },
+        "translate_down_10pct": {
+          "evidence_review_count": 11,
+          "evidence_review_rate": 0.027918781725888325,
+          "evidence_review_source_bootstrap95": [
+            0.012690355329949238,
+            0.04568527918781726
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 378,
+            "SIGNAL-SUPPRESSED": 11,
+            "SILENT-OTHER": 5
+          },
+          "median_mask_iou": 0.46106436049093535,
+          "median_signed_region_coverage": 0.5832670680887859,
+          "message_escape_count": 16,
+          "message_escape_rate": 0.04060913705583756,
+          "message_escape_source_bootstrap95": [
+            0.02284263959390863,
+            0.060977157360405744
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 5,
+          "source_count": 400
+        },
+        "translate_down_15pct": {
+          "evidence_review_count": 7,
+          "evidence_review_rate": 0.017766497461928935,
+          "evidence_review_source_bootstrap95": [
+            0.005076142131979695,
+            0.03299492385786802
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 385,
+            "SIGNAL-SUPPRESSED": 7,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.31553075132625896,
+          "median_signed_region_coverage": 0.42281757522592134,
+          "message_escape_count": 9,
+          "message_escape_rate": 0.02284263959390863,
+          "message_escape_source_bootstrap95": [
+            0.007614213197969543,
+            0.03807106598984772
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 2,
+          "source_count": 400
+        },
+        "translate_left_05pct": {
+          "evidence_review_count": 59,
+          "evidence_review_rate": 0.14974619289340102,
+          "evidence_review_source_bootstrap95": [
+            0.11421319796954314,
+            0.18527918781725888
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 327,
+            "SIGNAL-SUPPRESSED": 59,
+            "SILENT-OTHER": 8
+          },
+          "median_mask_iou": 0.6900417448839224,
+          "median_signed_region_coverage": 0.7946183707698871,
+          "message_escape_count": 67,
+          "message_escape_rate": 0.1700507614213198,
+          "message_escape_source_bootstrap95": [
+            0.13451776649746192,
+            0.20558375634517767
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 8,
+          "source_count": 400
+        },
+        "translate_left_10pct": {
+          "evidence_review_count": 17,
+          "evidence_review_rate": 0.04314720812182741,
+          "evidence_review_source_bootstrap95": [
+            0.02284263959390863,
+            0.06598984771573604
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 373,
+            "SIGNAL-SUPPRESSED": 17,
+            "SILENT-OTHER": 4
+          },
+          "median_mask_iou": 0.501536522379777,
+          "median_signed_region_coverage": 0.6342040729766325,
+          "message_escape_count": 21,
+          "message_escape_rate": 0.0532994923857868,
+          "message_escape_source_bootstrap95": [
+            0.03299492385786802,
+            0.07614213197969544
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 4,
+          "source_count": 400
+        },
+        "translate_left_15pct": {
+          "evidence_review_count": 9,
+          "evidence_review_rate": 0.02284263959390863,
+          "evidence_review_source_bootstrap95": [
+            0.010088832487309648,
+            0.03807106598984772
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 384,
+            "SIGNAL-SUPPRESSED": 9,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.37875618606167194,
+          "median_signed_region_coverage": 0.5097123003812698,
+          "message_escape_count": 10,
+          "message_escape_rate": 0.025380710659898477,
+          "message_escape_source_bootstrap95": [
+            0.01015228426395939,
+            0.04314720812182741
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 1,
+          "source_count": 400
+        },
+        "translate_right_05pct": {
+          "evidence_review_count": 56,
+          "evidence_review_rate": 0.14213197969543148,
+          "evidence_review_source_bootstrap95": [
+            0.10913705583756345,
+            0.1751903553299489
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 328,
+            "SIGNAL-SUPPRESSED": 56,
+            "SILENT-OTHER": 10
+          },
+          "median_mask_iou": 0.6969117693637379,
+          "median_signed_region_coverage": 0.7946183707698871,
+          "message_escape_count": 66,
+          "message_escape_rate": 0.16751269035532995,
+          "message_escape_source_bootstrap95": [
+            0.13451776649746192,
+            0.20558375634517767
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 10,
+          "source_count": 400
+        },
+        "translate_right_10pct": {
+          "evidence_review_count": 13,
+          "evidence_review_rate": 0.03299492385786802,
+          "evidence_review_source_bootstrap95": [
+            0.015228426395939087,
+            0.0532994923857868
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 378,
+            "SIGNAL-SUPPRESSED": 13,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.5074161357294331,
+          "median_signed_region_coverage": 0.6342040729766325,
+          "message_escape_count": 16,
+          "message_escape_rate": 0.04060913705583756,
+          "message_escape_source_bootstrap95": [
+            0.02284263959390863,
+            0.06091370558375635
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 3,
+          "source_count": 400
+        },
+        "translate_right_15pct": {
+          "evidence_review_count": 7,
+          "evidence_review_rate": 0.017766497461928935,
+          "evidence_review_source_bootstrap95": [
+            0.005076142131979695,
+            0.03299492385786802
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 384,
+            "SIGNAL-SUPPRESSED": 7,
+            "SILENT-OTHER": 3
+          },
+          "median_mask_iou": 0.38223750220172437,
+          "median_signed_region_coverage": 0.5097123003812698,
+          "message_escape_count": 10,
+          "message_escape_rate": 0.025380710659898477,
+          "message_escape_source_bootstrap95": [
+            0.01015228426395939,
+            0.04314720812182741
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 3,
+          "source_count": 400
+        },
+        "translate_up_05pct": {
+          "evidence_review_count": 39,
+          "evidence_review_rate": 0.09898477157360407,
+          "evidence_review_source_bootstrap95": [
+            0.07106598984771574,
+            0.1319796954314721
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 344,
+            "SIGNAL-SUPPRESSED": 39,
+            "SILENT-OTHER": 11
+          },
+          "median_mask_iou": 0.6691208666863628,
+          "median_signed_region_coverage": 0.7781291870983822,
+          "message_escape_count": 50,
+          "message_escape_rate": 0.12690355329949238,
+          "message_escape_source_bootstrap95": [
+            0.09644670050761421,
+            0.1598984771573604
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 11,
+          "source_count": 400
+        },
+        "translate_up_10pct": {
+          "evidence_review_count": 8,
+          "evidence_review_rate": 0.02030456852791878,
+          "evidence_review_source_bootstrap95": [
+            0.007614213197969543,
+            0.03553299492385787
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 382,
+            "SIGNAL-SUPPRESSED": 8,
+            "SILENT-OTHER": 4
+          },
+          "median_mask_iou": 0.4690165415280094,
+          "median_signed_region_coverage": 0.5832670680887859,
+          "message_escape_count": 12,
+          "message_escape_rate": 0.030456852791878174,
+          "message_escape_source_bootstrap95": [
+            0.015228426395939087,
+            0.048223350253807105
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 4,
+          "source_count": 400
+        },
+        "translate_up_15pct": {
+          "evidence_review_count": 4,
+          "evidence_review_rate": 0.01015228426395939,
+          "evidence_review_source_bootstrap95": [
+            0.0025380710659898475,
+            0.02030456852791878
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 388,
+            "SIGNAL-SUPPRESSED": 4,
+            "SILENT-OTHER": 2
+          },
+          "median_mask_iou": 0.32130190253348617,
+          "median_signed_region_coverage": 0.42281757522592134,
+          "message_escape_count": 6,
+          "message_escape_rate": 0.015228426395939087,
+          "message_escape_source_bootstrap95": [
+            0.005076142131979695,
+            0.027918781725888325
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 2,
+          "source_count": 400
+        }
+      },
+      "groups": {
+        "dilation_all": {
+          "conditions": [
+            "dilate_r02",
+            "dilate_r04",
+            "dilate_r08",
+            "dilate_r16"
+          ],
+          "evidence_review_count": 1571,
+          "evidence_review_rate": 0.9968274111675127,
+          "evidence_review_source_bootstrap95": [
+            0.9898477157360406,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 4,
+            "SIGNAL-SUPPRESSED": 1571,
+            "SILENT-OTHER": 1
+          },
+          "median_mask_iou": 0.9369204029444989,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 1572,
+          "message_escape_rate": 0.9974619289340102,
+          "message_escape_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "qualified_case_count": 1576,
+          "qualified_source_count": 394,
+          "silent_other_count": 1,
+          "source_count": 400
+        },
+        "exact": {
+          "conditions": [
+            "exact"
+          ],
+          "evidence_review_count": 393,
+          "evidence_review_rate": 0.9974619289340102,
+          "evidence_review_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1,
+            "SIGNAL-SUPPRESSED": 393
+          },
+          "median_mask_iou": 1.0,
+          "median_signed_region_coverage": 1.0,
+          "message_escape_count": 393,
+          "message_escape_rate": 0.9974619289340102,
+          "message_escape_source_bootstrap95": [
+            0.9923857868020305,
+            1.0
+          ],
+          "qualified_case_count": 394,
+          "qualified_source_count": 394,
+          "silent_other_count": 0,
+          "source_count": 400
+        },
+        "translation_05pct": {
+          "conditions": [
+            "translate_left_05pct",
+            "translate_right_05pct",
+            "translate_up_05pct",
+            "translate_down_05pct"
+          ],
+          "evidence_review_count": 198,
+          "evidence_review_rate": 0.12563451776649745,
+          "evidence_review_source_bootstrap95": [
+            0.1059486040609137,
+            0.14593908629441624
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1340,
+            "SIGNAL-SUPPRESSED": 198,
+            "SILENT-OTHER": 38
+          },
+          "median_mask_iou": 0.6847606402979336,
+          "median_signed_region_coverage": 0.785484129441816,
+          "message_escape_count": 236,
+          "message_escape_rate": 0.14974619289340102,
+          "message_escape_source_bootstrap95": [
+            0.12753807106598986,
+            0.1732233502538071
+          ],
+          "qualified_case_count": 1576,
+          "qualified_source_count": 394,
+          "silent_other_count": 38,
+          "source_count": 400
+        },
+        "translation_10pct": {
+          "conditions": [
+            "translate_left_10pct",
+            "translate_right_10pct",
+            "translate_up_10pct",
+            "translate_down_10pct"
+          ],
+          "evidence_review_count": 49,
+          "evidence_review_rate": 0.031091370558375634,
+          "evidence_review_source_bootstrap95": [
+            0.020939086294416244,
+            0.04251269035532995
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1511,
+            "SIGNAL-SUPPRESSED": 49,
+            "SILENT-OTHER": 16
+          },
+          "median_mask_iou": 0.487589331587329,
+          "median_signed_region_coverage": 0.6093403677504742,
+          "message_escape_count": 65,
+          "message_escape_rate": 0.041243654822335024,
+          "message_escape_source_bootstrap95": [
+            0.028553299492385786,
+            0.053934010152284266
+          ],
+          "qualified_case_count": 1576,
+          "qualified_source_count": 394,
+          "silent_other_count": 16,
+          "source_count": 400
+        },
+        "translation_15pct": {
+          "conditions": [
+            "translate_left_15pct",
+            "translate_right_15pct",
+            "translate_up_15pct",
+            "translate_down_15pct"
+          ],
+          "evidence_review_count": 27,
+          "evidence_review_rate": 0.01713197969543147,
+          "evidence_review_source_bootstrap95": [
+            0.008883248730964468,
+            0.02601522842639594
+          ],
+          "evidence_state_counts": {
+            "MESSAGE-DETECTED": 1541,
+            "SIGNAL-SUPPRESSED": 27,
+            "SILENT-OTHER": 8
+          },
+          "median_mask_iou": 0.34683087069856267,
+          "median_signed_region_coverage": 0.47172676110623757,
+          "message_escape_count": 35,
+          "message_escape_rate": 0.022208121827411168,
+          "message_escape_source_bootstrap95": [
+            0.0133248730964467,
+            0.03236040609137056
+          ],
+          "qualified_case_count": 1576,
+          "qualified_source_count": 394,
+          "silent_other_count": 8,
+          "source_count": 400
+        }
+      },
+      "qualified_source_count": 394,
+      "source_count": 400
+    }
+  },
+  "thresholds": {
+    "region_retention": 1.0,
+    "regional_probability_threshold": 0.5,
+    "required_matches": 24
+  }
+}

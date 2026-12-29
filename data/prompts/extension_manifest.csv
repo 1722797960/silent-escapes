@@ -1,0 +1,601 @@
+source_id,generator,split,generator_index,global_index,dataset_index,generation_seed,prompt,category,challenge,prompt_canonical_sha256
+v54_sdxl_0000,sdxl,calibration,0,0,47,540000,commonsense,Abstract,Basic,223b65fc8f3d845f2b01f18cfbcce8d900ad31d399f165bc7ea16cdd1932e73d
+v54_sdxl_0001,sdxl,calibration,1,1,710,540001,The collision of two black holes in the center of a galaxy.,Abstract,Imagination,967a2b69298b0f4c0e649a835b3f7276b3557bd210df449ba62184cea3e0fb8f
+v54_sdxl_0002,sdxl,calibration,2,2,874,540002,supercalifragilisticexpialidocious,Abstract,Linguistic Structures,c1111e162eb6d424f42b1b970b98780963ee494bac8ae1f3ad2ef42f426ab3cc
+v54_sdxl_0003,sdxl,calibration,3,3,66,540003,a baby penguin,Animals,Basic,5eab38126ecc1816f854cba08bbeb4ad01b39a896ad38f4a6e770074ee021b44
+v54_sdxl_0004,sdxl,calibration,4,4,343,540004,a white rabbit in blue jogging clothes doubled over in pain while a turtle wearing a red tank top dashes confidently through the finish line,Animals,Complex,5330b0812bc08c66be237d18c6861931d9610aadc5162e3cbaf5bbc79e30b542
+v54_sdxl_0005,sdxl,calibration,5,5,404,540005,A sloth in a go kart on a race track. The sloth is holding a banana in one hand. There is a banana peel on the track in the background.,Animals,Fine-grained Detail,202a31c132d9185ea7240ab85186b7ade3a43f5addffe9288d0a686620558d55
+v54_sdxl_0006,sdxl,calibration,6,6,745,540006,a kangaroo hopping in the air between two identical large statues of warrior rabbits,Animals,Imagination,56a13a2dfbc8706577227b0626d8483e363a898528d28f66ef8962008b811ff2
+v54_sdxl_0007,sdxl,calibration,7,7,869,540007,"A rabbit checks its watch, and so does a gecko.",Animals,Linguistic Structures,ed1f7921ff815b2742831799211d7f3821c6ea8c75e7985b32874f903bc8487a
+v54_sdxl_0008,sdxl,calibration,8,8,933,540008,a close-up of a blue dragonfly on a daffodil,Animals,Perspective,20ca8205d6f1f8402c998e276184b1b0c414e7318f41f89173cd9d290e1395d4
+v54_sdxl_0009,sdxl,calibration,9,9,1039,540009,three elephants standing on top of each other,Animals,Quantity,4d93ce3dbab0daad667454ca9ad72cd306c87bf2003afb879c07de2ecc432edf
+v54_sdxl_0010,sdxl,calibration,10,10,1151,540010,a tiger standing by some flowers,Animals,Simple Detail,6112f45346bd59548802fab4f93f44c0c089f93105318e12f4ec7a06abcbf239
+v54_sdxl_0011,sdxl,calibration,11,11,1356,540011,A photo of a teddy bear made of water.,Animals,Style & Format,2d08ef86b45f0b67532469aba4edb6ed78fbd06d6e68540c10a3f52a722b9b73
+v54_sdxl_0012,sdxl,calibration,12,12,1544,540012,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. child's crayon drawing,Animals,Writing & Symbols,d80eb2acf78f69020c10564c406ddcdd1e016164393aaebd063787e1d63e960a
+v54_sdxl_0013,sdxl,calibration,13,13,91,540013,a teapot,Artifacts,Basic,cb01db3dc7964b4c9dd83c64d82f56fccd34291577bdc7d62f96d66aebf05a85
+v54_sdxl_0014,sdxl,calibration,14,14,363,540014,"a white robot, a red robot and a black robot standing together",Artifacts,Complex,f092576d4dc9880ca5ae6ea9c18c15abbb696f08701fa615e22c2e75c5c6445f
+v54_sdxl_0015,sdxl,calibration,15,15,425,540015,purple lego dollhouse with a pool and a swing,Artifacts,Fine-grained Detail,4b038d261075048fb78106a49064ce50b9e6024a2d8e555eb94e5c9c2c755c1d
+v54_sdxl_0016,sdxl,calibration,16,16,803,540016,a toaster shaking hands with a microwave,Artifacts,Imagination,83ea1575e70b55a14cfe01dec3c1fc8dda07ba82ec10bad2d6c98642f24b6a1c
+v54_sdxl_0017,sdxl,calibration,17,17,891,540017,a bench without any cats on it,Artifacts,Linguistic Structures,57671daf66289a5164622ab834b3ae908927df7666848deee9658fcadef31622
+v54_sdxl_0018,sdxl,calibration,18,18,953,540018,view of a clock tower from below,Artifacts,Perspective,d8d2ec0d99b775678da17ce6eccd4ce716d0d3d37d2e32d4d0e6e6fd7dd1037e
+v54_sdxl_0019,sdxl,calibration,19,19,1054,540019,four wine bottles,Artifacts,Quantity,5a35d23232eeb2f08ab2702a133c666b0c6fda7830aa0836a715241af657e85d
+v54_sdxl_0020,sdxl,calibration,20,20,1192,540020,a massive statue in a temple,Artifacts,Simple Detail,084ae05487fd87bc52fc01dfeccce29ccd827896ac93a2bbfeac1c7cd50b7dcb
+v54_sdxl_0021,sdxl,calibration,21,21,1439,540021,an armchair in the shape of an avocado,Artifacts,Style & Format,12f3689040b22942359b663389663e568905ae37463af2aa87680d01aa9cb8e3
+v54_sdxl_0022,sdxl,calibration,22,22,1600,540022,the saying 'do unto others as they would do unto you' written on a white background,Artifacts,Writing & Symbols,7cfa67ab58ab2eb9b93a9746ebe257be00ad8209b1495aad4f7e80ec892dc502
+v54_sdxl_0023,sdxl,calibration,23,23,283,540023,A richly textured oil painting of a young badger delicately sniffing a yellow rose next to a tree trunk. A small waterfall can be seen in the background.,Arts,Complex,2fef4b43695576ca150ebae9018fecf2d50dc172c9a5728236cec2b16a79bd5f
+v54_sdxl_0024,sdxl,calibration,24,24,1399,540024,"an old raccoon wearing a top hat and holding an apple, oil painting in the style of van gogh",Arts,Style & Format,d07aa342f31102d225ca223915266a4bc04c8039261c13e2c742f46cd2ed0c60
+v54_sdxl_0025,sdxl,calibration,25,25,141,540025,a cocktail,Food & Beverage,Basic,d591fce4651787d49dbb4d8b7f962a962c366c948db431fdcd90d7561458e03d
+v54_sdxl_0026,sdxl,calibration,26,26,589,540026,a bottle of light beer with a lemon slice wedged in the rim,Food & Beverage,Fine-grained Detail,b37e46364ab58553e9daced8dbc0d1934777178ff07d3a13be08c455b143e9cb
+v54_sdxl_0027,sdxl,calibration,27,27,712,540027,"A group of farm animals (cows, sheep, and pigs) made out of cheese and ham, on a wooden board. There is a dog in the background eyeing the board hungrily.",Food & Beverage,Imagination,bcd6a1c7639a75ea1e0519dcb853ba43a127767dfd4592075ca463f8b14abe4f
+v54_sdxl_0028,sdxl,calibration,28,28,1148,540028,a photo of the food of china,Food & Beverage,Simple Detail,771355f4a16370894cf1632a1ee4614352ca16f77d9ee5fec92bf8deb57f2e8b
+v54_sdxl_0029,sdxl,calibration,29,29,254,540029,a painting of black and white,Illustrations,Basic,acf4960050c38d16076d9f005ce832037393f9479edd744af9fd09614834c8ac
+v54_sdxl_0030,sdxl,calibration,30,30,279,540030,"A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like macaroons. All of the macaroons are wearing cowboy hats.",Illustrations,Complex,a67004318d46f97b8e77eaa1efdff6da1723554e680a4ceee6fe8089630b624b
+v54_sdxl_0031,sdxl,calibration,31,31,984,540031,concentric squares fading from yellow on the outside to deep orange on the inside,Illustrations,Properties & Positioning,edd8a489b9dba9670f8bdae6c0938ca20e887518786fb6d06589325709f8c37f
+v54_sdxl_0032,sdxl,calibration,32,32,1304,540032,a painting of black and white checkerboard,Illustrations,Simple Detail,9435c1c02e493fc020594a84b552785ad32c70a9e749a7a38c7424bd41d2ef13
+v54_sdxl_0033,sdxl,calibration,33,33,1491,540033,a diagram of a suburban house,Illustrations,Style & Format,45cc05c52d95b1212c690df24594beab77226ca8f4c9daa73792625098d002fd
+v54_sdxl_0034,sdxl,calibration,34,34,1578,540034,graffiti spelling BE KIND on white subway tile,Illustrations,Writing & Symbols,6ace0560322b57ef15f0978e502a86d25ed045343f1f8467c4ca16f9d897cb7b
+v54_sdxl_0035,sdxl,calibration,35,35,165,540035,waterfall,Outdoor Scenes,Basic,3cb562c897155ca6e376e1df492d7bd0c09a09a7fd20a632b6ea1092837d1952
+v54_sdxl_0036,sdxl,calibration,36,36,620,540036,a chemtrail passing between two clouds,Outdoor Scenes,Fine-grained Detail,b0d6bbf133af21da6b9f3d8d26b227f54f7d934d4cd2f72963912413301777fe
+v54_sdxl_0037,sdxl,calibration,37,37,720,540037,A large city fountain that has milk instead of water. Several cats are leaning into the fountain.,Outdoor Scenes,Imagination,17c0af7999d2a7f23bc4376b1246bf679a9d78ad39a890bcbfcc480d08b675fe
+v54_sdxl_0038,sdxl,calibration,38,38,932,540038,Jupiter rises on the horizon.,Outdoor Scenes,Perspective,a33cb858af06f39cef84e510790584543f2c749fcaa900af0e488111e3ad062e
+v54_sdxl_0039,sdxl,calibration,39,39,1079,540039,a tennis court with three yellow cones on it,Outdoor Scenes,Quantity,a1802ce6e545bc271a7af0e123d6452ce678a4dd6d74efa6640f1073d66b2b26
+v54_sdxl_0040,sdxl,calibration,40,40,1120,540040,A picture of a very tall stop sign,Outdoor Scenes,Simple Detail,fdff4d9efb02f45ebd814f8c714aff1d96a1a278aa3cbac8e1db9a52572c240f
+v54_sdxl_0041,sdxl,calibration,41,41,1482,540041,a cloud in the shape of a elephant,Outdoor Scenes,Style & Format,7069897dfe46196d75c7e152c5be3f943fddb084f274470d9830cbae6c69ce93
+v54_sdxl_0042,sdxl,calibration,42,42,1626,540042,the word 'START' written in chalk on a sidewalk,Outdoor Scenes,Writing & Symbols,5fff788ac3334015461c7a365d0ce6b357a84d144aba8185fa30ad5b65f63357
+v54_sdxl_0043,sdxl,calibration,43,43,261,540043,a man,People,Basic,87e45dcde1a748c130dff849bdb2645435e342c27057ce56af99c3dc33da99bf
+v54_sdxl_0044,sdxl,calibration,44,44,384,540044,a man eating a glazed donut and a woman eating a chocolate cake,People,Complex,131282c74800a8120ff1eb87099e34a449467b36d63287e63a9e9df4b8ef3754
+v54_sdxl_0045,sdxl,calibration,45,45,680,540045,the Beatles crossing Abbey road,People,Fine-grained Detail,ce26f1461deffa6aa8028bf9c438329bcfe433c233cdd7b26347906e8ce37d62
+v54_sdxl_0046,sdxl,calibration,46,46,752,540046,Salvador Dalí with a robotic half face,People,Imagination,4103a3896d5cd6e1e800a23c854cea2779e58ac3cedc7f9f7bb7fea0676effbd
+v54_sdxl_0047,sdxl,calibration,47,47,882,540047,We painted the wall with cracks.,People,Linguistic Structures,b3d5916e84fa2d336dc5e65ea61c2ec509ef9d1ecc0d7128a563e4ccd26aa235
+v54_sdxl_0048,sdxl,calibration,48,48,977,540048,a three quarters view of a man getting into a car,People,Perspective,4d486d310964acf26f4141b7a19f9f0721eee7055a8e95689390f09487f0cc14
+v54_sdxl_0049,sdxl,calibration,49,49,1092,540049,a parade with cars and people waving,People,Quantity,c0cc714dd67dddd8d42a56a08f90a4340f564fa597c0a0edb34f2fde75dcded8
+v54_sdxl_0050,sdxl,calibration,50,50,1324,540050,a man chasing a cat,People,Simple Detail,31e3ac5d59a7f11242a3c15540ab6fc3bb03649bc49b26777766fbf5b661762c
+v54_sdxl_0051,sdxl,calibration,51,51,1437,540051,a photograph of a bust of homer,People,Style & Format,8bb158912ede376bd902c9ec8649e3016aa3d11cf0bf12d83089c0dd42611960
+v54_sdxl_0052,sdxl,calibration,52,52,147,540052,a banana,Produce & Plants,Basic,22c8586101346a587f22a4fa336f60d9d7ff3c342dbab48c125ce4852ba42410
+v54_sdxl_0053,sdxl,calibration,53,53,804,540053,blue apples on a tree with yellow leaves,Produce & Plants,Imagination,1ac1beaeaa5ab76d2ea5d3559191e6ce9f44b7fe20431e941fcca7ec6d5c1a4c
+v54_sdxl_0054,sdxl,calibration,54,54,1211,540054,an avocado on a table,Produce & Plants,Simple Detail,e55ea0af0c1490258c08610474bda4dbf73ac6903fd9ae759ca1586ebdf62e82
+v54_sdxl_0055,sdxl,calibration,55,55,203,540055,a rowboat,Vehicles,Basic,eca88a8f26dc58e1e4cf9bcfcdca3cfe55706a57c58dcc746fbfd0a6819c4163
+v54_sdxl_0056,sdxl,calibration,56,56,370,540056,a pickup truck with a horse on its left and two dogs on its right,Vehicles,Complex,1eda7e63900e56af9d41094f7e8a6dccab7ec80542e4f8585d22eb58bdafe731
+v54_sdxl_0057,sdxl,calibration,57,57,603,540057,a pickup truck under street lights at night,Vehicles,Fine-grained Detail,f2929212bc52c0addc4665555d823b1abf2d0d8cd6f3f1a9909f4be03fc5bcf6
+v54_sdxl_0058,sdxl,calibration,58,58,779,540058,a red train is coming down the beach,Vehicles,Imagination,cbc8c917e3f6f3164d318e88a27355dcf3bce42aa522b070b8ec7cfdb21ea992
+v54_sdxl_0059,sdxl,calibration,59,59,909,540059,Three-quarters front view of a blue 1977 Corvette coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,fc4d19df426ac5b55d87209a227cd5c1d6f38bbf225f005ff83db8c275e05350
+v54_sdxl_0060,sdxl,calibration,60,60,1119,540060,A red bus is driving on the road,Vehicles,Simple Detail,b75529d55a4d5055ce86c8610cbac50813c93a380d5e8b141a24d65ac6f26a1b
+v54_sdxl_0061,sdxl,calibration,61,61,1431,540061,a crayon drawing of a space elevator,Vehicles,Style & Format,c29736b377429aa5829148909f166415ffc505f657ddbc9ddf8a0d2e7af6e7f8
+v54_sdxl_0062,sdxl,calibration,62,62,68,540062,a photo of san francisco's golden gate bridge,World Knowledge,Basic,002c679fe2f308272aee2ab8fa74486a782f40808c925d972188a5cd58faf90c
+v54_sdxl_0063,sdxl,calibration,63,63,316,540063,The Millennium Wheel next to the Statue of Liberty. The Sagrada Familia church is also visible.,World Knowledge,Complex,7f36272a8da3cd66ae6503e8230a0e0bb72f55344998a6ccfa8a45effba62f85
+v54_sdxl_0064,sdxl,calibration,64,64,449,540064,a whale breaching in front of the Sydney Opera House,World Knowledge,Fine-grained Detail,d76f9ca13e1337843b50cae68aff988df798c59f2b22e78c092ee8895d6fac29
+v54_sdxl_0065,sdxl,calibration,65,65,824,540065,a spaceship landing on the Great Wall,World Knowledge,Imagination,9bf0bb713f5208f2addec323fdfdc279e70158b93b0282ddd752bdc564dae2f7
+v54_sdxl_0066,sdxl,calibration,66,66,925,540066,"A smiling sloth is wearing a leather jacket, a cowboy hat, a kilt and a bowtie. The sloth is holding a quarterstaff and a big book. The sloth is standing on grass a few feet in front of a shiny VW van with flowers painted on it. wide-angle lens from below.",World Knowledge,Perspective,c1d3f01cdcda2950b2d9997a81e802e3ee959d518c8d3c23e346b00407b21320
+v54_sdxl_0067,sdxl,calibration,67,67,1142,540067,a boat in the canals of venice,World Knowledge,Simple Detail,3a3facb0be2e58954adf57316c489456180471e0ad8f9d2c72116a0648dd4e28
+v54_sdxl_0068,sdxl,calibration,68,68,1343,540068,Downtown NYC at sunrise. detailed ink wash.,World Knowledge,Style & Format,98de8eb9e2e2a0deb1bf5399bb54d92857df7ebbe38bb6a7e424fc552c9463b3
+v54_sdxl_0069,sdxl,calibration,69,69,1572,540069,"Anime illustration of a kangaroo holding a sign that says ""Starry Night"", in front of the Sydney Opera House sitting next to the Eiffel Tower under a blue night sky of roiling energy, exploding yellow stars, and radiating swirls of blu",World Knowledge,Writing & Symbols,70723e075fa019c6698963a4607d3a360394f858f57513b8504a74bd9c360221
+v54_sdxl_0070,sdxl,calibration,70,70,25,540070,anger,Abstract,Basic,d4cc56aa47e0b5c789d492c0b1363ec44b73cd41adfdaa02860ed36d523ebf4c
+v54_sdxl_0071,sdxl,calibration,71,71,875,540071,Incomprehensibilities,Abstract,Linguistic Structures,8fd17c4781e58aaab1ff697e9f09e7fddd92b8127bb9b7c52cec0b783a94fe18
+v54_sdxl_0072,sdxl,calibration,72,72,136,540072,a squirrel,Animals,Basic,f8a2b11883e6163d295c4ab33c46ebe443efffad35fa5780408f2a26659ebd65
+v54_sdxl_0073,sdxl,calibration,73,73,313,540073,A donkey is playing tug-of-war against an octopus. The donkey holds the rope in its mouth. A cat is jumping over the rope.,Animals,Complex,849686f8c098c9196bcbf9b481fd67e18a96d086f2033a7e88a748a97f04b512
+v54_sdxl_0074,sdxl,calibration,74,74,541,540074,a tiny dragon landing on a knight's shield,Animals,Fine-grained Detail,6127f5bb87c5fb0cecbf02764faafced4049fb33888d27ac8450b1df0f97c3c1
+v54_sdxl_0075,sdxl,calibration,75,75,733,540075,A photo of llama wearing sunglasses standing on the deck of a spaceship with the Earth in the background.,Animals,Imagination,123466f84be5dc329041b9d944c22db4ab306e7a5851dcbf17c27598243212ca
+v54_sdxl_0076,sdxl,calibration,76,76,903,540076,a bat landing on a baseball bat,Animals,Linguistic Structures,57b6bd724083464bfc5dde060440fe148009abb26db589d1d1d0535e131ac92e
+v54_sdxl_0077,sdxl,calibration,77,77,922,540077,"A close-up of two mantis wearing karate uniforms and fighting, jumping over a waterfall.",Animals,Perspective,c4d072c5c9b2a58c15e9d97a235a8e973860317737a0870258eee5d86c9a4d8a
+v54_sdxl_0078,sdxl,calibration,78,78,1037,540078,two cats,Animals,Quantity,b0b4cf68949f41e33a3e3275a09e29660e737af5259b261218a63410015e412d
+v54_sdxl_0079,sdxl,calibration,79,79,1144,540079,a panda eating bamboo,Animals,Simple Detail,bf56b9f43344ad9e4daa6a02f748db2c65d264414a4d226f21df4670103a1d44
+v54_sdxl_0080,sdxl,calibration,80,80,1378,540080,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Oil on canvas.,Animals,Style & Format,11aa0fb4affa120ad666b8843451c7a9f140e29a8c462c25782a81936632bd96
+v54_sdxl_0081,sdxl,calibration,81,81,1549,540081,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. oil painting,Animals,Writing & Symbols,96abb89eebe9e7556f7b9de09253a093d19c740fb462644dbedcbcfb6bd8df27
+v54_sdxl_0082,sdxl,calibration,82,82,106,540082,a towel,Artifacts,Basic,b99f2a4d3849ceacf7835615378904b9cdcad6510f2c1349c296e6f6bc2ead72
+v54_sdxl_0083,sdxl,calibration,83,83,345,540083,a photograph of a fiddle next to a basketball on a ping pong table,Artifacts,Complex,02cbe86ee3ad30f907af601e062b582eb2b7adc07c20ab3072685e83694aaef3
+v54_sdxl_0084,sdxl,calibration,84,84,445,540084,a collection of glasses is sitting on a table,Artifacts,Fine-grained Detail,91eae1a925492e5d0b3e7c181beb7c3fe6ce13b02b792c624c2c6bdff6be9bbc
+v54_sdxl_0085,sdxl,calibration,85,85,831,540085,a piano tumbling down a hill,Artifacts,Imagination,416121325e2cb632f812a22ddfa0b6fe2606d82831dc28c3b7afaaf0aa76a73a
+v54_sdxl_0086,sdxl,calibration,86,86,851,540086,a shoe rack without any pairs of shoes on it,Artifacts,Linguistic Structures,2071f26d7981ab8040dadbe20f0648fb8ecb93ddd6e23758149688ef321074b3
+v54_sdxl_0087,sdxl,calibration,87,87,951,540087,the back of a violin,Artifacts,Perspective,eac45db5b5fbbbdce8cc797d03ecf53038874c5e5c0308e25c517a99c63efb7c
+v54_sdxl_0088,sdxl,calibration,88,88,1069,540088,a bookshelf with ten books stacked vertically,Artifacts,Quantity,f8e1cadc6ed70986f6df6580e02dcad2f1afe9f4edf4ef54813144a826b6e780
+v54_sdxl_0089,sdxl,calibration,89,89,1165,540089,a white towel,Artifacts,Simple Detail,4cf08154d87e5de0e756a2c546d2d8209df2847ab9da10012a50a448254235cd
+v54_sdxl_0090,sdxl,calibration,90,90,1434,540090,a green clock in the shape of a pentagon,Artifacts,Style & Format,519d10a0b9335616543e56b62ba711bba50fbe58e1d24d75663ee685bde3b78b
+v54_sdxl_0091,sdxl,calibration,91,91,1601,540091,a t-shirt with Carpe Diem written on it,Artifacts,Writing & Symbols,9692c4174c1f97aae1ca69d6f31ab436c3c2cbb88d5e3185575eb1e74f14769e
+v54_sdxl_0092,sdxl,calibration,92,92,296,540092,"A raccoon wearing formal clothes, wearing a tophat and holding a cane. The raccoon is holding a garbage bag. Oil painting in the style of traditional Chinese painting.",Arts,Complex,24b93899c41023ce9582f59bc6bca63ec28e983fab9f6db0447748295225d69d
+v54_sdxl_0093,sdxl,calibration,93,93,1460,540093,a drawing of a peaceful lakeside landscape,Arts,Style & Format,8c58e62d3dde3cbee753de2f87422ce3e3f8971538e71a83f9451b11feb6f5f0
+v54_sdxl_0094,sdxl,calibration,94,94,179,540094,a roast turkey,Food & Beverage,Basic,2886aff66ada8419f5fdc1350f59393c13aa8b6313ce64eae970be65448082f4
+v54_sdxl_0095,sdxl,calibration,95,95,487,540095,a margarita next to a napkin,Food & Beverage,Fine-grained Detail,1e5d5e85bfadd9c6b853f2103ac0cf678514b7378ddbb5ac62d9de6ab76e2f1c
+v54_sdxl_0096,sdxl,calibration,96,96,734,540096,A high resolution photo of a large bowl of ramen. There are several origami boats in the ramen of different colors.,Food & Beverage,Imagination,f7911dbbbbb2d8525bc7ccda4fe39e78ab4b74edf1e37c299e485949cdc7e71c
+v54_sdxl_0097,sdxl,calibration,97,97,1161,540097,orange jello,Food & Beverage,Simple Detail,d0c9668f29bcd2c06f885af1bc7b1a109089638dd718ff6b94979beb2a5f9e1a
+v54_sdxl_0098,sdxl,calibration,98,98,38,540098,parallel lines,Illustrations,Basic,53e71362f1afca3c8031e4749e426e5d21a9998cef7d86fd2971e7317c8141e6
+v54_sdxl_0099,sdxl,calibration,99,99,1005,540099,a green pyramid in front of a blue box,Illustrations,Properties & Positioning,0818af3c1e12fb7b6e7ac7fa07877b84b9b5984dcf8a53f6843c45c2a9f797b6
+v54_sdxl_0100,sdxl,locked_test,100,100,12,540100,earth,Abstract,Basic,7b74b418a352d67108173c20c1b16b4b726bad8606be65711ff924dbf9a40670
+v54_sdxl_0101,sdxl,locked_test,101,101,180,540101,a turkey,Animals,Basic,6d378d3d33e278c2a73b8403387c798b959c9f2d5975a0f1189cc2b9110dd220
+v54_sdxl_0102,sdxl,locked_test,102,102,352,540102,a giraffe wearing a white bathing suit and carefully stepping to the edge of a diving board and preparing to dive,Animals,Complex,6dc3b60afe8c1f2079d166db0639e6de950cd7a2629d845793b20474321ee0df
+v54_sdxl_0103,sdxl,locked_test,103,103,530,540103,a Styracosaurus displaying its horns,Animals,Fine-grained Detail,dd42de135eb36998f14843f82f74c619744387b150c0c35d65456788e2740906
+v54_sdxl_0104,sdxl,locked_test,104,104,751,540104,Dogs sitting around a poker table with beer bottles and chips. Their hands are holding cards.,Animals,Imagination,feb1d528b97185b837d107b369a6a4678a8381360c10c61f69d3aba17f2f7e6a
+v54_sdxl_0105,sdxl,locked_test,105,105,889,540105,"The dog chased the cat, which ran up a tree. It waited at the bottom.",Animals,Linguistic Structures,e575bd474d52edc660e5cc0313554a0216146c2931bc4dbc618688aa83e0df64
+v54_sdxl_0106,sdxl,locked_test,106,106,958,540106,a close-up of an ostrich's face,Animals,Perspective,94cf8bac887d09f921980f89fa7ff315089c42bc039a51ef30f585ba692d5f7b
+v54_sdxl_0107,sdxl,locked_test,107,107,1018,540107,a basketball game between a team of four cats and a team of three dogs,Animals,Quantity,0229db91f3941dab219aa3f51a78f509ff67b43229e54f5c161cef4937e902b5
+v54_sdxl_0108,sdxl,locked_test,108,108,1183,540108,a cat reading a comic book,Animals,Simple Detail,4549b99c3d22b53bf1867dcf42132f9029c4cef3433b2a68269a304297184ba8
+v54_sdxl_0109,sdxl,locked_test,109,109,1452,540109,a cartoon of an angry shark,Animals,Style & Format,5cfbbd4f887ec43a5906ea780adfb01385b63812fc447b6cba23103409e7b324
+v54_sdxl_0110,sdxl,locked_test,110,110,1579,540110,"a grumpy porcupine handing a check for $10,000 to a smiling peacock",Animals,Writing & Symbols,cd2f371b4c375dc3a855ee75b7f01d9802b9fc92ce6c6eb237ac216619dea4e2
+v54_sdxl_0111,sdxl,locked_test,111,111,208,540111,a chest,Artifacts,Basic,6120cf2860609576ed117a0098f513597a4e3a1c00f455acd793db88d78c26ad
+v54_sdxl_0112,sdxl,locked_test,112,112,509,540112,a toy car in front of a teddy bear,Artifacts,Fine-grained Detail,c35e0a032bc932386f009b8fb7d1353d7f07371867e37a6a52b7a46d73cfe632
+v54_sdxl_0113,sdxl,locked_test,113,113,707,540113,A photo of a light bulb in outer space traveling the galaxy with a sailing boat inside the light bulb.,Artifacts,Imagination,a0a29be1589a8af3d45444086324c69e5f34243c87c3fdb4a63a413d6fc04996
+v54_sdxl_0114,sdxl,locked_test,114,114,850,540114,a bookshelf without any books on it,Artifacts,Linguistic Structures,e79f1b3d8be6a7bb1b48f08a211238f1fd8c2dc237b00d716a74773ebee2ce6f
+v54_sdxl_0115,sdxl,locked_test,115,115,1058,540115,a pile of cash on a wooden table,Artifacts,Quantity,4dd08be2f39271bb7e22ee3d881bf1213101eb0b6898472abbab9812a67ff838
+v54_sdxl_0116,sdxl,locked_test,116,116,1147,540116,a photo of a phone from the 20s,Artifacts,Simple Detail,d1865c8c137a2ff01231bcd72d26cb39cfa025834e89958a7681fd0b7bf427dc
+v54_sdxl_0117,sdxl,locked_test,117,117,1492,540117,a stop sign with a blue background,Artifacts,Style & Format,e68ad770dd3276295f813eee4d1774aac8daf88f2e09929e3c1a5614f9ad74b6
+v54_sdxl_0118,sdxl,locked_test,118,118,1565,540118,"Two cups of coffee, one with latte art of the words ""LOVE"" written in one. The other has latte art of the words ""PEACE"" written in the other.",Artifacts,Writing & Symbols,2bb0d7158140f1379e786afb45cdaaac83406447e11f498892bf0c4c6063cce8
+v54_sdxl_0119,sdxl,locked_test,119,119,1455,540119,a drawing of a house on a mountain,Arts,Style & Format,402a5ef7d63b2225952f932cb0039148184ea7f777548b17613a377ea2a0987f
+v54_sdxl_0120,sdxl,locked_test,120,120,88,540120,food,Food & Beverage,Basic,c1f026582fe6e8cb620d0c85a72fe421ddded756662a8ec00ed4c297ad10676b
+v54_sdxl_0121,sdxl,locked_test,121,121,442,540121,A bowl of Pho served with bean sprouts on top,Food & Beverage,Fine-grained Detail,7b97e31aa1c566112cbfee349e8ce9dcc7200a93a974a5efc2d09bb1400ce66d
+v54_sdxl_0122,sdxl,locked_test,122,122,727,540122,"A castle made of tortilla chips, in a river made of salsa. There are tiny burritos walking around the castle",Food & Beverage,Imagination,123eb8feeac927b334bcfa3d5f99b8c04984cd41baa08f35a448d09235e9b555
+v54_sdxl_0123,sdxl,locked_test,123,123,1113,540123,A bowl of Chicken Pho,Food & Beverage,Simple Detail,6aac2070aefd34e30b32ee94b7e55e4c4163af01f8a3c52e06703fcf72d006b3
+v54_sdxl_0124,sdxl,locked_test,124,124,122,540124,a yellow box,Illustrations,Basic,74d216518e0beb93011b7f2c232f701c549541b3913a78da95c8909e15865499
+v54_sdxl_0125,sdxl,locked_test,125,125,996,540125,three small yellow boxes on a large blue box,Illustrations,Properties & Positioning,c2e8697a9b4216ab15467f926205e3194e31e125a61cb284a4b1dca5d599f987
+v54_sdxl_0126,sdxl,locked_test,126,126,1225,540126,the cover of a book about gardening,Illustrations,Simple Detail,638c93b33adf8525972b36c3ae4002721739a09f421ec7907dce5a15411658c1
+v54_sdxl_0127,sdxl,locked_test,127,127,1417,540127,Icon of a red heart,Illustrations,Style & Format,beb4067eb343b2bea4ea86455d0e9365b93d1023b40ffa248b4764ccb3bbcb24
+v54_sdxl_0128,sdxl,locked_test,128,128,1587,540128,a flag with a dinosaur on it,Illustrations,Writing & Symbols,15394bddb1f31f04769e56939969333dbfbc0b36f126a8f78ca7465d653ac8e5
+v54_sdxl_0129,sdxl,locked_test,129,129,197,540129,a volcano,Outdoor Scenes,Basic,6872efd32f6f4ca2dd02412a9905be227228a29cbc1af9c00e80f7f333caa923
+v54_sdxl_0130,sdxl,locked_test,130,130,548,540130,scraps of paper drifting in the wind,Outdoor Scenes,Fine-grained Detail,65f8d635e00072c15655e331ba805e386268d67439625283de7b84a95b75c716
+v54_sdxl_0131,sdxl,locked_test,131,131,815,540131,a half moon in the day sky,Outdoor Scenes,Imagination,3bd435086ded3bbfee62def93225a36b22cbd404bfc1b8ca4b78f4297b84a2b3
+v54_sdxl_0132,sdxl,locked_test,132,132,963,540132,trees seen through a car window on a rainy day,Outdoor Scenes,Perspective,0076bca1badb728b0a894844a56c88c178170ea83da8e30e9631e5b766528fb0
+v54_sdxl_0133,sdxl,locked_test,133,133,1118,540133,The sunset on the beach is wonderful,Outdoor Scenes,Simple Detail,b73dea98723529339303ef5d4af4f0ea2a4ccd9df58bdc7cc056f11165948c17
+v54_sdxl_0134,sdxl,locked_test,134,134,1612,540134,a store front with 'Grassy Meadow' written on it,Outdoor Scenes,Writing & Symbols,d41cb4f52517dfb1c6fdb80433ab21c9083ac359d40a88dd5d948eb295d844aa
+v54_sdxl_0135,sdxl,locked_test,135,135,269,540135,a portrait of an old man,People,Basic,ea2b6fd9fe8fd31fa20f98a7c5e232510ee9df0dccbfd9001d0017006e1c80ba
+v54_sdxl_0136,sdxl,locked_test,136,136,374,540136,a black dog jumping up to hug a woman wearing a red sweater,People,Complex,97f7cf26bca05d46c2d08e26d080ce93714ff51f4a7193f1bb96f2158de6ef23
+v54_sdxl_0137,sdxl,locked_test,137,137,684,540137,a young girl wearing a tiara and frilly dress,People,Fine-grained Detail,aedd982008e9d0bd0741f3634df62b00d8a07172ee8930f16a2b5da12a6478b7
+v54_sdxl_0138,sdxl,locked_test,138,138,844,540138,a man riding a cat,People,Imagination,6ebb2210f088413aad9bef74bd1d4fbf707ff6484f5e687ae932b26a4b7cb79e
+v54_sdxl_0139,sdxl,locked_test,139,139,885,540139,The man who whistles tunes pianos.,People,Linguistic Structures,4721254c3efb650b037f42e0d8ef7731baf1b0abe1a918b601a867a4208ef408
+v54_sdxl_0140,sdxl,locked_test,140,140,1100,540140,two runners crossing the finish line together,People,Quantity,c3852846c553ca1a6738644699f32d176a59d9a10afe146667b36ba6c5d1fe0d
+v54_sdxl_0141,sdxl,locked_test,141,141,1322,540141,a woman looking at a house,People,Simple Detail,0147ba2adb8de03e88714afd00a5c5dd2dd6f353271b16669bd44f29b320e952
+v54_sdxl_0142,sdxl,locked_test,142,142,1531,540142,a comic about a family on a road trip,People,Style & Format,5357f7a44fb864e2d54a6d3af4dae935c0d63109cc857790a85a7f70bee7233b
+v54_sdxl_0143,sdxl,locked_test,143,143,114,540143,lily pads,Produce & Plants,Basic,9336e1043e1ff383e21d47f5724a45b38dc14555ded79bae517a9d1c8476acd0
+v54_sdxl_0144,sdxl,locked_test,144,144,806,540144,square red apples on a tree with circular green leaves,Produce & Plants,Imagination,1906257c5db3adcfc9b54a75ced6501284ab77ac5f5837cd8f15c7d0c1d1f4ee
+v54_sdxl_0145,sdxl,locked_test,145,145,1251,540145,a butterfly kite stuck high in a tree,Produce & Plants,Simple Detail,bfd5c66fa4f32f59e6e1e452c1258c4d45fe0ca1bbecf43aac40aee8f8e737ce
+v54_sdxl_0146,sdxl,locked_test,146,146,108,540146,a car,Vehicles,Basic,45aa82a214b52f19d081acc479149191b1d8cf83a6776c6f3371b82c138322b3
+v54_sdxl_0147,sdxl,locked_test,147,147,285,540147,A photograph of the inside of a subway train. There are frogs sitting on the seats. One of them is reading a newspaper. The window shows the river in the background.,Vehicles,Complex,9eb58dfd7603f319af97c938551aaa761c83e840f373f6be9f858d183f784486
+v54_sdxl_0148,sdxl,locked_test,148,148,473,540148,a submarine floating past a shark,Vehicles,Fine-grained Detail,72b6e6cc85f747e7a5417892192345d7435d49af504d9ec6212dbcf1bec0116a
+v54_sdxl_0149,sdxl,locked_test,149,149,740,540149,a bike rack with some bike locks attached to it but no bicycles,Vehicles,Imagination,8974e70ea861dd0eacd55119f597aeb7e0f94d943d9151cc9b39e092c6651e7d
+v54_sdxl_0150,sdxl,locked_test,150,150,938,540150,a photo of the back of a covered wagon. a polar bear is sticking it's head out of the wagon.,Vehicles,Perspective,99791a0c7eea12b05011e96095293206d52f4d0d7d0fe2b8f118e2efdc570d65
+v54_sdxl_0151,sdxl,locked_test,151,151,1170,540151,a friendly car in the city,Vehicles,Simple Detail,a277afa151bd02c27460924ed1e4e7e554fd8841dbbd5afa2e0d0e15c4f2ecce
+v54_sdxl_0152,sdxl,locked_test,152,152,157,540152,the city of London,World Knowledge,Basic,7192d0fdb82532f51cae851bb1e891350d3843260691bffb0d677f26e334e717
+v54_sdxl_0153,sdxl,locked_test,153,153,351,540153,a cat licking a large felt ball with a drawing of the Eiffel Tower on it,World Knowledge,Complex,ab6f54eeab2c361d4c1e63f31d0281e6017dd3c76d0625d8fbe3b56ce661ce3d
+v54_sdxl_0154,sdxl,locked_test,154,154,398,540154,A map of the United States made out sushi. It is on a table next to a glass of red wine.,World Knowledge,Fine-grained Detail,99e2a2b6471561c1ae708e2aa11e174b7e70cc4c3f876936a274d55fde0ffdb4
+v54_sdxl_0155,sdxl,locked_test,155,155,834,540155,a spaceship hovering over The Alamo,World Knowledge,Imagination,39bea3422aee39b3590106453f697eccd07d4737894d743b7db7bfd2e4d5153a
+v54_sdxl_0156,sdxl,locked_test,156,156,928,540156,"Aerial view of downtown Manhattan, but with Millennium Wheel next to the Statue of Liberty. The Great Pyramid is on a sandy island near the buildings.",World Knowledge,Perspective,80a8940d66b766a498f7df311d380174c8b0c9ab9c3b8bd2a79cb76639b1acea
+v54_sdxl_0157,sdxl,locked_test,157,157,1283,540157,the Kremlin at night,World Knowledge,Simple Detail,e1393a1f81ab1c399729adcafb6153aca2a6e10369544aadeff9e5af326f7eb7
+v54_sdxl_0158,sdxl,locked_test,158,158,1487,540158,An oil painting of the Statue of Liberty,World Knowledge,Style & Format,938c0c307cbe11ec980f8db2754acf9d5f6668b2a878e37eed54f7c0dfb9fc1d
+v54_sdxl_0159,sdxl,locked_test,159,159,31,540159,42,Abstract,Basic,73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049
+v54_sdxl_0160,sdxl,locked_test,160,160,62,540160,a snail,Animals,Basic,81b45309e15a35d080e6a8c6b8a38073277be7b4fddd4142e8c5ca374a0150f2
+v54_sdxl_0161,sdxl,locked_test,161,161,337,540161,A black dog sitting on a wooden chair. A white cat with black ears is standing up with its paws on the chair.,Animals,Complex,ea05ec82723d64b716d912e01cf009299a050ae3f7914682520ab80d11401194
+v54_sdxl_0162,sdxl,locked_test,162,162,395,540162,A punk rock platstumppus in a studded leather jacket shouting into a microphone while standing on a stump,Animals,Fine-grained Detail,dbb7b0725965c5c431c042e1c0335fed1549277632e642bc03e02adf5ca7f2af
+v54_sdxl_0163,sdxl,locked_test,163,163,796,540163,a zebra with blue stripes,Animals,Imagination,b25573d69debf9218bdcc859f7619a4fea311a5075e69cf0e04d991bf35fd975
+v54_sdxl_0164,sdxl,locked_test,164,164,854,540164,A bird gives an apple to a squirrel,Animals,Linguistic Structures,ef6d244180403974e0aed82ecd60c6998d4aa355f8865d193bf675b11ecf8919
+v54_sdxl_0165,sdxl,locked_test,165,165,921,540165,"A close-up of two chameleons wearing karate uniforms and fighting, jumping over a waterfall.",Animals,Perspective,4cdb5e1759335997a0529ea2363911f8da479543553814275396fc3bfb31942f
+v54_sdxl_0166,sdxl,locked_test,166,166,1032,540166,three black cats standing next to two orange cats,Animals,Quantity,ce263e5b97c5ff0a0f3afddb1118a7f329f72fe817612c3793c9c9089b496edc
+v54_sdxl_0167,sdxl,locked_test,167,167,1228,540167,a marine iguana crossing the street,Animals,Simple Detail,4b2c4692178dd30910574322213828e7ec290ec89ae577f73597649a6e373cb9
+v54_sdxl_0168,sdxl,locked_test,168,168,1355,540168,A photo of a panda made of water.,Animals,Style & Format,5eb8e8ebaf0d0d24a9025fe6b55650a5c50556fb60e0cab477f0aa5324b209a1
+v54_sdxl_0169,sdxl,locked_test,169,169,1551,540169,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. woodcut,Animals,Writing & Symbols,a9feb5b2f52ec1425754d31c027fa1cecefb71b5faf55b966b05cac2bb86cedf
+v54_sdxl_0170,sdxl,locked_test,170,170,92,540170,an illustration of a teapot,Artifacts,Basic,57c3d4ad5dd13c75706685a57544fc357ac9b0c06827ac5ee16e7480bf99f97f
+v54_sdxl_0171,sdxl,locked_test,171,171,448,540171,"an ornate, high-backed mahogany chair with a red cushion",Artifacts,Fine-grained Detail,5f7e021a195f0b81a511cab8bd57ce9438c0d1b35c7b470c8f493495c3a40511
+v54_sdxl_0172,sdxl,locked_test,172,172,719,540172,a massive robot with a coffee cup head. it is standing in the street with one foot smashing a car.,Artifacts,Imagination,b78a39d7d4877870eeec5654555c32cf1f908485a699cfa3418872683be4b16a
+v54_sdxl_0173,sdxl,locked_test,173,173,852,540173,a closet without clothes,Artifacts,Linguistic Structures,db4ef7b7b96d62a8f629cefd979b4952ae129dab774e6ad98924bdd59a559ce7
+v54_sdxl_0174,sdxl,locked_test,174,174,1067,540174,a pile of toy cars,Artifacts,Quantity,3abfe30cfcdb709a7376e3d036d9ef0aac97882a06ca04fd883d7b7b9b83aa04
+v54_sdxl_0175,sdxl,locked_test,175,175,1269,540175,a black t-shirt,Artifacts,Simple Detail,62801d3e472aef2055c02289dba33068a39f4d03b6ff80123b16b28a983105d2
+v54_sdxl_0176,sdxl,locked_test,176,176,1352,540176,A old phonograph made of cardboard.,Artifacts,Style & Format,5e508ebf699854cc9d89243676d56ed61add4d6f73b253d012bba261278d7ef3
+v54_sdxl_0177,sdxl,locked_test,177,177,1617,540177,a book with the words 'Don't Panic!' written on it,Artifacts,Writing & Symbols,483fcd104854e07585f9d28d4ee291068a9c2b6cda8cf5e5ef2fcfeefacab42f
+v54_sdxl_0178,sdxl,locked_test,178,178,1429,540178,a painting of a fox in the style of starry night,Arts,Style & Format,ca8c392d084e690aa8585690f0b0d0c0c0764b42699280b3f3f6670805137d71
+v54_sdxl_0179,sdxl,locked_test,179,179,69,540179,A picture of some food in the plate,Food & Beverage,Basic,d94d31c059d1a72baf44ddd0677080f65fa54aab483ec129d5d8013a5405a296
+v54_sdxl_0180,sdxl,locked_test,180,180,514,540180,a wine bottle with a red ribbon wrapped around it,Food & Beverage,Fine-grained Detail,a4ac936d1130e477ece9b6c4b6b01595498461e7ef97783128067cf3cbd7f113
+v54_sdxl_0181,sdxl,locked_test,181,181,1115,540181,a lovestruck cup of boba,Food & Beverage,Simple Detail,d1fa5a563803f503360c59c58057ece2cc5524db349e7e5d4aa3bd3931929055
+v54_sdxl_0182,sdxl,locked_test,182,182,132,540182,a logo,Illustrations,Basic,debe7e55e398958e5bb73e3534d991e842949fcb5630c1ade3735bbc700642f8
+v54_sdxl_0183,sdxl,locked_test,183,183,981,540183,a pen-and-ink crosshatched drawing of a sphere with dark square on it,Illustrations,Properties & Positioning,67ba7773d9bc1f6738615a4306e1ec993f05f56e36d3841188c0a8cbbcd8c3b6
+v54_sdxl_0184,sdxl,locked_test,184,184,1303,540184,a painting of black and white vertical stripes,Illustrations,Simple Detail,e4a359c9c409b024b46b268c0ba4f5f9bb747e023b7759ea651c452a3d7ba852
+v54_sdxl_0185,sdxl,locked_test,185,185,1506,540185,graffiti of a rocket ship on a brick wall,Illustrations,Style & Format,fc7a97dea50b2344a3a35e5d7ceb4a6462efb8d52cecf0a6b7dba767930dcaa3
+v54_sdxl_0186,sdxl,locked_test,186,186,1623,540186,the word 'START' written on a street surface,Illustrations,Writing & Symbols,20cb5fdb5a1b1b9c88616b7a1e197a82c80caee32824aec2d27164216c3220f6
+v54_sdxl_0187,sdxl,locked_test,187,187,215,540187,the planet Jupiter,Outdoor Scenes,Basic,ab95be0b5d66f862d1914606504243f8c669af6bd91d95c9c4dd8f11aed80df0
+v54_sdxl_0188,sdxl,locked_test,188,188,564,540188,a beach with a cruise ship passing by,Outdoor Scenes,Fine-grained Detail,5212e0edaf6f5d6050b0554caf582eac60035bfe1e4acaf3584eaa724de1a125
+v54_sdxl_0189,sdxl,locked_test,189,189,817,540189,a tornado with a house carried along at its top,Outdoor Scenes,Imagination,d843f8330556698240aa9e7b5e1460a1f40ae5089c8ca8e9bc07d0cb35dd2e4b
+v54_sdxl_0190,sdxl,locked_test,190,190,956,540190,an aerial photo of a sandy island in the ocean,Outdoor Scenes,Perspective,744389ceaec6ec07fd543d2024671bff1b263ab00848c66a6627595fbbde83fd
+v54_sdxl_0191,sdxl,locked_test,191,191,1126,540191,Sunset over the sea,Outdoor Scenes,Simple Detail,65655cace88968d2c224609f95c3cb29738ed43d82fe401e9b6b2fe623bae5af
+v54_sdxl_0192,sdxl,locked_test,192,192,1581,540192,a store front that has the word ‘openai’ written on it.,Outdoor Scenes,Writing & Symbols,7708b57faac49ea8ebe57b578fcf5a63f7eb06e846bee56c3ba1114a542a380f
+v54_sdxl_0193,sdxl,locked_test,193,193,259,540193,a team,People,Basic,28a7d54d15acfd44101660fdde3bebe554bf9c9c7d6ada52f87477ff6687839b
+v54_sdxl_0194,sdxl,locked_test,194,194,377,540194,a girl with curly black hair jumping off a boulder,People,Complex,891f8f9b054bc5bbe14967d0be2d5de16fee221f49c0a8c9b307b3e5415f2ee8
+v54_sdxl_0195,sdxl,locked_test,195,195,696,540195,a scientist accepting an award,People,Fine-grained Detail,d8a207b6662e818003ad3a04e1d8c4b4fa3ecdf3f873f2ea87eef860ab3d5797
+v54_sdxl_0196,sdxl,locked_test,196,196,842,540196,a man with puppet that looks like a king,People,Imagination,f1f70754d8e0cd0ee9ab79ff19f842db2d3b616780631013969b26b73e1427d9
+v54_sdxl_0197,sdxl,locked_test,197,197,847,540197,a concert without any fans,People,Linguistic Structures,6e85225b5db0ef9f8bfd2c8359465bb20f5857cefc1d4ce5dc801365a7a1f47c
+v54_sdxl_0198,sdxl,locked_test,198,198,1097,540198,a family of four walking at the beach with waves covering their feet,People,Quantity,57bd906f4fa7cef626edc1db89acb36d102af5a26e746119f5315ed7bd079df8
+v54_sdxl_0199,sdxl,locked_test,199,199,1310,540199,a smiling man,People,Simple Detail,ab4bf697c75c60a18c5ecb8991c617f8afbe7db9cdcc6ef407c3727656f23efb
+v54_sdxl_0200,sdxl,locked_test,200,200,1406,540200,vibrant portrait painting of Salvador Dalí with a robotic half face,People,Style & Format,a62d3f6470243f54c55b262056b01bf19c7a8661ed201c94c0edf0ba02e06a5d
+v54_sdxl_0201,sdxl,locked_test,201,201,1149,540201,a baby daikon radish,Produce & Plants,Simple Detail,b7df38be5b5bb6b838995a5a100ebcf4f4a916b860783d6f8eac3762950cfd4c
+v54_sdxl_0202,sdxl,locked_test,202,202,253,540202,a motorcycle,Vehicles,Basic,63fa7a7e02803fecc379872062d47e5cc8f24aacd10194c1782a1285ee76ffe3
+v54_sdxl_0203,sdxl,locked_test,203,203,578,540203,a car with tires that have yellow rims,Vehicles,Fine-grained Detail,e9e23f324cc447b00e2c8216f180ce18816faf7b0d22d5bc67f03675c369c3a4
+v54_sdxl_0204,sdxl,locked_test,204,204,777,540204,a friendly car,Vehicles,Imagination,918edfd08757f0258b7265ad25dc596e7f1cdddad3b2896577b89ec1656d2fda
+v54_sdxl_0205,sdxl,locked_test,205,205,936,540205,three quarters view of a rusty old red pickup truck with white doors and a smashed windshield,Vehicles,Perspective,97108f7bb257a60e70f12e0bcef6e446ff0af6a9a6dd1f873491f44120ca602d
+v54_sdxl_0206,sdxl,locked_test,206,206,1302,540206,a red sport bike,Vehicles,Simple Detail,3c034a855cc9ac79923991426302b51e2c66b3c762d0dfa21923dcf890b5305b
+v54_sdxl_0207,sdxl,locked_test,207,207,46,540207,U.S. 101,World Knowledge,Basic,f4f17224dc9cd0f8eda6e3295d61d377314be34729fe54275d9d18a1d41b879c
+v54_sdxl_0208,sdxl,locked_test,208,208,326,540208,"A close-up high-contrast photo of Sydney Opera House sitting next to Eiffel tower, under a blue night sky of roiling energy, exploding yellow stars, and radiating swirls of blue",World Knowledge,Complex,239b577aa51abadca7c3bbbf628098fa049cf6c2e6f42e2081ccab4a4476f4b8
+v54_sdxl_0209,sdxl,locked_test,209,209,496,540209,the Eiffel Tower in a desert,World Knowledge,Fine-grained Detail,d60e2a6219489d0a400ef4f4ed2a3412b253f20c21ec388d4e4783da97f2221f
+v54_sdxl_0210,sdxl,locked_test,210,210,836,540210,a dragon perched on top of the Great Pyramid,World Knowledge,Imagination,c53aadaebfba45ecfc5ccc85c5efbbcae2a5f7d98b46966486f9ed6b38a14a78
+v54_sdxl_0211,sdxl,locked_test,211,211,945,540211,an overhead view of the Empire State Building,World Knowledge,Perspective,c8fdcfecb54e557a734f384fc3215657277b2c87de0959ae9671ed9229ecc3fd
+v54_sdxl_0212,sdxl,locked_test,212,212,1106,540212,A shiny VW van parked on grass.,World Knowledge,Simple Detail,10f4706d87d903f5a16a5a49553e18f3ec5bf4a401bab0a94ffe487145ddf776
+v54_sdxl_0213,sdxl,locked_test,213,213,1488,540213,An abstract painting of the Statue of Liberty,World Knowledge,Style & Format,071ff29ecae41e8557c11bad9edb993e65d732d029f547920b64ae4b72262b51
+v54_sdxl_0214,sdxl,locked_test,214,214,15,540214,inertia,Abstract,Basic,4a49c3b2035a18687310ef08f535a8bb337f5c9faf2ee52cb30f2c544be77f1a
+v54_sdxl_0215,sdxl,locked_test,215,215,186,540215,a Styracosaurus,Animals,Basic,89fb6492bace9d6072850f0cb15593f664fce335d36808a4b62071a46cc356cc
+v54_sdxl_0216,sdxl,locked_test,216,216,366,540216,a monarch butterfly hatching from its chrysalis,Animals,Complex,0c773c87e2430fafdb372f6533c93d90ead6fbead618830989e51a4494947be1
+v54_sdxl_0217,sdxl,locked_test,217,217,504,540217,a dragon breathing fire on a castle,Animals,Fine-grained Detail,a6b598bfeb9333f89736db7fa312e7abbbc7b6088c22f82f9b6583f02b27b335
+v54_sdxl_0218,sdxl,locked_test,218,218,739,540218,a horse corral with tigers standing in each stall,Animals,Imagination,4febc0e4f921303357a0fed4eefa6113370fe8ff3525134cf77e1e0843a09e1a
+v54_sdxl_0219,sdxl,locked_test,219,219,879,540219,a black dog sitting between a bush and a pair of green pants standing up with nobody inside them,Animals,Linguistic Structures,9c906e99f2ec7d65adcfe6c245c66a23abb67d15aa3f77291aeff96b999835d4
+v54_sdxl_0220,sdxl,locked_test,220,220,908,540220,Zoomed out view of a giraffe and a zebra in the middle of a field covered with colorful flowers,Animals,Perspective,d2b5663eb2770ca8d816364e271ace062229bf981bf8626a8c19ad12cd41c8a7
+v54_sdxl_0221,sdxl,locked_test,221,221,1034,540221,four owls standing on a telephone wire,Animals,Quantity,0318079847ab40f17c6d07a3df385e9f2029671d0cd1727f3615210566276e16
+v54_sdxl_0222,sdxl,locked_test,222,222,1185,540222,a horse reading a newspaper,Animals,Simple Detail,25a5c9bc52eedf502f115e9e7e22d10f9666b988b3355dc1858c92e1118fb72e
+v54_sdxl_0223,sdxl,locked_test,223,223,1381,540223,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Woodcut.,Animals,Style & Format,f7c3c6f1a56c82222662e9de43293054340884b5d01671c160df0654b20e8b5e
+v54_sdxl_0224,sdxl,locked_test,224,224,1577,540224,a dog wearing a baseball cap backwards and writing BONEZ on a chalkboard,Animals,Writing & Symbols,3a3756f65dc2b1341819ef9253e8232a5fe6d2146f439987243947d6ca158307
+v54_sdxl_0225,sdxl,locked_test,225,225,57,540225,a propaganda poster,Artifacts,Basic,2112f186afda8d5355e082ea6378afd10c76b25e25affcb932b70edcc2995ee5
+v54_sdxl_0226,sdxl,locked_test,226,226,618,540226,a pair of headphones dangling from a tree branch,Artifacts,Fine-grained Detail,6bbc10f5b7576830aed1dbc06fcd3f7700aaaab6164d554aa152ff61d98cc2f6
+v54_sdxl_0227,sdxl,locked_test,227,227,706,540227,A television made of water that displays an image of a cityscape at night.,Artifacts,Imagination,4b83b6154e8aa69613093477227c5bbcd700f41a1b495b4354198e007b6da740
+v54_sdxl_0228,sdxl,locked_test,228,228,862,540228,The trophy doesn't fit into the brown suitcase because it's too large,Artifacts,Linguistic Structures,d36cb03e2732371982c6fedd98c5d7d64fa480d5761e5a62133a10feea6819fe
+v54_sdxl_0229,sdxl,locked_test,229,229,1023,540229,two baseballs next to three tennis balls,Artifacts,Quantity,ead47ed85bcdb874f7a7f4e37d86397ae3bd8f481c0f99895f1b539dc54b2195
+v54_sdxl_0230,sdxl,locked_test,230,230,1163,540230,a blue t-shirt,Artifacts,Simple Detail,d0e18c30cc83d20106a3289f9ae6419c2992bda974ec4797cbff21d058c65752
+v54_sdxl_0231,sdxl,locked_test,231,231,1517,540231,a still life painting of a pair of shoes,Artifacts,Style & Format,4b7069ad17572987838482e088ffea9ec423d24b5f21fbf8fe30be0cc2c99a1b
+v54_sdxl_0232,sdxl,locked_test,232,232,1610,540232,a t-shirt with 'Archaelogy Rocks!' written on it,Artifacts,Writing & Symbols,e483672de16ac1a6294b9d099637ca14501a29a9707581dafc089e9bf0058279
+v54_sdxl_0233,sdxl,locked_test,233,233,1469,540233,an oil painting of a tree and a building,Arts,Style & Format,9de4155e4e746ab22841ec51941f637f0dc6f0cf6b1dd8566fb46ae08050d415
+v54_sdxl_0234,sdxl,locked_test,234,234,513,540234,a wine bottle with a lit candle stuck in its spout,Food & Beverage,Fine-grained Detail,714b2fcf3a55c0f3f6b729592b1377272e0646d3f860754cf4f18d702dac66e9
+v54_sdxl_0235,sdxl,locked_test,235,235,1207,540235,an old-fashioned cocktail,Food & Beverage,Simple Detail,d969d5b23d0c539f3b8e639a5df87b017a510124fe7365096db214a784a5ab87
+v54_sdxl_0236,sdxl,locked_test,236,236,41,540236,congruent triangles,Illustrations,Basic,088bfcbf235b2565c46d3074ea2cebf6a8fd4b1de88bef29b967b7f5094f9415
+v54_sdxl_0237,sdxl,locked_test,237,237,1009,540237,a red swirl above a black dashed line.,Illustrations,Properties & Positioning,4a52f8e92dbed65d6bbc87e6eb40c2fa17955d7602e4d67a80837c91c41c97ca
+v54_sdxl_0238,sdxl,locked_test,238,238,1129,540238,A heart made of chocolate,Illustrations,Simple Detail,c5186e744a2cee683708c38b51f4848ce6e887592618950c63b1bd15f153fe9d
+v54_sdxl_0239,sdxl,locked_test,239,239,1415,540239,a professional high quality emoji of a lovestruck cup of boba,Illustrations,Style & Format,bd8cc28a841694167867e3705e040aeed1f1d033a305cdda5bbd900449a641ca
+v54_sdxl_0240,sdxl,locked_test,240,240,1568,540240,"The saying ""BE EXCELLENT TO EACH OTHER"" written on a red brick wall with a graffiti image of a green alien wearing a tuxedo. A yellow fire hydrant is on a sidewalk in the foreground.",Illustrations,Writing & Symbols,dfdd80d5bde557b4545a9daea57c83e394785d94df80c33599c94882852a4d9c
+v54_sdxl_0241,sdxl,locked_test,241,241,89,540241,a store front,Outdoor Scenes,Basic,71d6584b509037e5fed60980cf8dfb614813bba5ebd0e8b46462afce25e166a8
+v54_sdxl_0242,sdxl,locked_test,242,242,450,540242,a white country home with a wrap-around porch,Outdoor Scenes,Fine-grained Detail,a14155bc8207ae41cc48b2ed4c14b7a707436ecb5054d4c175184a83ec6660ae
+v54_sdxl_0243,sdxl,locked_test,243,243,816,540243,the moon with a smiling face,Outdoor Scenes,Imagination,ad45a61c9f4a6d4cfad887a86b77a956d9ef682dade73cb24daceb921a36c5f7
+v54_sdxl_0244,sdxl,locked_test,244,244,962,540244,tall buildings seen through a window with rain on it,Outdoor Scenes,Perspective,ea803aed89d62ce6f027ad694d446fb905deeac5fc15d656d45b9d5da2d59b65
+v54_sdxl_0245,sdxl,locked_test,245,245,1176,540245,a small house on a mountain top,Outdoor Scenes,Simple Detail,ecc1df125471611fccdc5db6f54efb27c52f7a9d11e7fe1fe89031f372261b22
+v54_sdxl_0246,sdxl,locked_test,246,246,1541,540246,"the saying ""BE EXCELLENT TO EACH OTHER"" on a rough wall with a graffiti image of a green alien wearing a tuxedo.",Outdoor Scenes,Writing & Symbols,d727629ea1acbf042464b440399574404e6a630c35c13db88f55b789ecb782b9
+v54_sdxl_0247,sdxl,locked_test,247,247,264,540247,a person,People,Basic,df381eb4bb572dafc91d47e4206ea60d1b1b41a8d2ca09fe53f3365fb0447eb7
+v54_sdxl_0248,sdxl,locked_test,248,248,330,540248,"a portrait of a statue of a pharaoh wearing steampunk glasses, white t-shirt and leather jacket. dslr photograph.",People,Complex,e50fb8fc1cc57a902b823cfb9aec4f677053c9428435951f7ea5f9240b0e5ead
+v54_sdxl_0249,sdxl,locked_test,249,249,692,540249,a fairy flying over a girl's shoulder,People,Fine-grained Detail,3674c005ed933111c215d396f91da992dd08d8d9262ffe3f09f24d422ebf0b5c
+v54_sdxl_0250,sdxl,locked_test,250,250,840,540250,a child and a penguin sitting on the moon,People,Imagination,9084d9aa61fee32dc0bb29cab7b64bd2c875d0a0e575467efed3b0c3320e8d6a
+v54_sdxl_0251,sdxl,locked_test,251,251,866,540251,A man gives a woman a laptop and a boy a book.,People,Linguistic Structures,b139f2a3ea9b9a5dd1724df4cbdca284efc964086cb5051aef3690d3d63477dd
+v54_sdxl_0252,sdxl,locked_test,252,252,1087,540252,children,People,Quantity,10910087de24bfcabe854fda62b5023a61fe531705043b9979fdf00f12c4c0ec
+v54_sdxl_0253,sdxl,locked_test,253,253,1330,540253,a woman running on a trail,People,Simple Detail,8c1327ae328c30ddfe1776d294a8ffb3a3cde1e0b856d30b840e2cd538cf4283
+v54_sdxl_0254,sdxl,locked_test,254,254,1524,540254,a painting of a man standing on a street corner,People,Style & Format,eb51c9821fc632bfa99495a58b2e0c19669d7ee8fd7654b18075014a7e9d5bb5
+v54_sdxl_0255,sdxl,locked_test,255,255,1286,540255,a plant with small flowers with purple petals,Produce & Plants,Simple Detail,63a8cac7daa6c2bcc57455fa159f35e1925d5fcfeed09337c01d394b8c844328
+v54_sdxl_0256,sdxl,locked_test,256,256,79,540256,a boat,Vehicles,Basic,1cb78dba07d74a7bd0991ee37f386d08bf1b464436976c68ecc4367b8746ac90
+v54_sdxl_0257,sdxl,locked_test,257,257,598,540257,a blue pickup truck with a rhinoceros in its flatbed,Vehicles,Fine-grained Detail,04219cccfbb12913f1463f691b8520a623beeb0e190c8b16e8a1243fe2678f7d
+v54_sdxl_0258,sdxl,locked_test,258,258,773,540258,a train going to the moon,Vehicles,Imagination,b4d4b3f1bca189d22e21ac92e29b0ae9518b93dd671d21dc0dd5cd2bf189b9f0
+v54_sdxl_0259,sdxl,locked_test,259,259,911,540259,Three-quarters front view of a blue 1977 Porsche 911 coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,8f72f5d704135552ad84042d53c8d94c8dad561d040d1efece8190ac706db42f
+v54_sdxl_0260,sdxl,locked_test,260,260,1123,540260,A green train is coming down the tracks,Vehicles,Simple Detail,2064de2cae2eca753137a376ddba37e312da040e8fd40cebbf7fda39b5a95625
+v54_sdxl_0261,sdxl,locked_test,261,261,58,540261,The Oriental Pearl,World Knowledge,Basic,2e04717dab23293690129c3873a8f178eb7c5bca458ae0bcc33244dcb87fa114
+v54_sdxl_0262,sdxl,locked_test,262,262,284,540262,A portrait of a metal statue of a pharaoh wearing steampunk glasses and a leather jacket over a white t-shirt that has a drawing of a space shuttle on it.,World Knowledge,Complex,91f01a56eacd7b196aae613e1d342be9746cb4b5fe31ec811ada7080da09719c
+v54_sdxl_0263,sdxl,locked_test,263,263,475,540263,the United States flag next to the flag of Texas,World Knowledge,Fine-grained Detail,eae36de170af4818db7e93c4c5879728097eaa3b091baba20d1b74a79cc3cb9d
+v54_sdxl_0264,sdxl,locked_test,264,264,826,540264,a herd of buffalo stampeding at the Kremlin,World Knowledge,Imagination,59a09a54c328b4a3baf42dc4bb995e6b51bb21c791472e2be02ec07b3d87a841
+v54_sdxl_0265,sdxl,locked_test,265,265,929,540265,Ground view of the Great Pyramids and Sphinx on the moon's surface. The back of an astronaut is in the foreground. The planet Earth looms in the sky.,World Knowledge,Perspective,2a6697e2e50a540c2083fe9601ea9190d199f921d23ab55aaec42b69ce6fbf78
+v54_sdxl_0266,sdxl,locked_test,266,266,1190,540266,an Egyptian statue,World Knowledge,Simple Detail,9c9cd793d310e50ecdc6b40cc04b13e7b842fb50a314ff5f1136b42bd9066ab2
+v54_sdxl_0267,sdxl,locked_test,267,267,1370,540267,A funny Rube Goldberg machine made out of paper,World Knowledge,Style & Format,53a18a7d36099e30cc95272198d8629b28b136348de81d3786e2c9ddfdf915ba
+v54_sdxl_0268,sdxl,locked_test,268,268,28,540268,love,Abstract,Basic,686f746a95b6f836d7d70567c302c3f9ebb5ee0def3d1220ee9d4e9f34f5e131
+v54_sdxl_0269,sdxl,locked_test,269,269,65,540269,a capybara,Animals,Basic,1d614c71f2913b195eab4f665573bdc67e8e180070485ae78b6dfe793a6c51b7
+v54_sdxl_0270,sdxl,locked_test,270,270,312,540270,A penguin wearing aviator goggles and flying confidently next to a bemused eagle.,Animals,Complex,8d25286dc94be273dfe36ab27aad80b46712cc7f72246847b2bcf1c49663e46c
+v54_sdxl_0271,sdxl,locked_test,271,271,540,540271,a mouse sitting next to a computer mouse,Animals,Fine-grained Detail,05491ffa0aea901c276b0d25cd61092393f1df387a52b700fc5ab881f2874927
+v54_sdxl_0272,sdxl,locked_test,272,272,718,540272,A rhino beetle this size of a tank grapples a real life passenger airplane on the tarmac,Animals,Imagination,a39fddb23a433db2d392cfa37b88fecdd77b53432425694bf6e4cd60da1e6db4
+v54_sdxl_0273,sdxl,locked_test,273,273,871,540273,A cat that has black fur bats a red Christmas ornament that has silver sparkles.,Animals,Linguistic Structures,9fb226273e28e12a53a458de52578f0e2c35ee7b9738378a3f9a38856bed1e51
+v54_sdxl_0274,sdxl,locked_test,274,274,935,540274,side view of a brown horse wearing a saddle. the number 55 is stamped in white on its rear flank.,Animals,Perspective,a8ddf941acabcfd1d4d6073e8c478738bdc80bf3bb559b8b6de1e9f26444469b
+v54_sdxl_0275,sdxl,locked_test,275,275,1017,540275,a group of not more than five meerkats standing with the sun setting behind them,Animals,Quantity,090531ddc28e536400bd8551b4f6cad592aeed57abb2a606f2ae41510d971623
+v54_sdxl_0276,sdxl,locked_test,276,276,1196,540276,a squirrel in a field,Animals,Simple Detail,7d0da821910d712586dca20887a2b0a552c55e0d98d521a134f070dff31135ea
+v54_sdxl_0277,sdxl,locked_test,277,277,1420,540277,Face of an orange frog in cartoon style,Animals,Style & Format,9a864c8e3813190e328f6d0a21f8cc5e7c78c4c49501b89be2affc40c2d4b0aa
+v54_sdxl_0278,sdxl,locked_test,278,278,1546,540278,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. color ink-and-wash drawing,Animals,Writing & Symbols,f94b5bd7efdd2d4e3dc1f1984accbd44ec5002fa7255c6af973213bd6e857697
+v54_sdxl_0279,sdxl,locked_test,279,279,146,540279,a coffee maker,Artifacts,Basic,b6c0d10bac6a7ff4e7727d98fa934ae7295ad8ba9d46d0cb181d0bc30e6f0c57
+v54_sdxl_0280,sdxl,locked_test,280,280,524,540280,black hi-top sneakers with the Nike swoosh,Artifacts,Fine-grained Detail,30916cd873d88e63b00946c3ae644b7a8b3c3c5f56158f0778f69e256f7ba7f5
+v54_sdxl_0281,sdxl,locked_test,281,281,833,540281,a tuba made of flower petals,Artifacts,Imagination,e56582fc20e303df9f1612d5785030a7d517ad41c75c8a65413204f30c85e19d
+v54_sdxl_0282,sdxl,locked_test,282,282,877,540282,a large stone pedestal without a statue of a horse on it,Artifacts,Linguistic Structures,ac656e8b66531e7c23e246e60cdf728924b95b903999b1b30e6c6e234cb2e0b5
+v54_sdxl_0283,sdxl,locked_test,283,283,1047,540283,bottles,Artifacts,Quantity,c0db820c9e321538524d909076911606e3dc3c8517b7ba45546297fdbc0de2d3
+v54_sdxl_0284,sdxl,locked_test,284,284,1231,540284,a black baseball hat,Artifacts,Simple Detail,3fde13c4346fa257fbb499cbf778d2a4005df6bd36afe4ce2dac777885b3585b
+v54_sdxl_0285,sdxl,locked_test,285,285,1496,540285,a coloring book page of a horse next to a stream,Artifacts,Style & Format,3b1cc45641a106b666f93a12b2a08b6c28dbd0b37b163d57ea79bf15bec25384
+v54_sdxl_0286,sdxl,locked_test,286,286,1595,540286,the word 'mardefly' on a coffee mug,Artifacts,Writing & Symbols,e4b278197528257181ea8d27b1212c14ef3ff3ae9563398fa87bb268e5d77b6c
+v54_sdxl_0287,sdxl,locked_test,287,287,1364,540287,"trying to find my way in a big confusing world, abstract oil painting",Arts,Style & Format,61625a599e86c46544e9a6dd0765a2c70a44f782fa9abcd558777bf4d259bd62
+v54_sdxl_0288,sdxl,locked_test,288,288,588,540288,a glass of orange juice with an orange peel stuck on the rim,Food & Beverage,Fine-grained Detail,8c05cd35e98f2f70dae487f5d5d86d5a26431ffde956c9415e8956e2e87ca831
+v54_sdxl_0289,sdxl,locked_test,289,289,1114,540289,A bowl of Beef Pho,Food & Beverage,Simple Detail,48cee89e7d03ac9dfb6443ba33448334b6776330bb7838eb2465fa80ad093666
+v54_sdxl_0290,sdxl,locked_test,290,290,124,540290,a sphere,Illustrations,Basic,102fc6799e0a56785fdf31fbc923e346389003deebe82c05bc00cabd08f4fde7
+v54_sdxl_0291,sdxl,locked_test,291,291,1007,540291,a metallic blue sphere to the left of a brown cardboard box,Illustrations,Properties & Positioning,bde922b7302dd7df5e899112be2790aa2419738f595d111051009d8f7f20822d
+v54_sdxl_0292,sdxl,locked_test,292,292,1131,540292,A heart made of wood,Illustrations,Simple Detail,17e63c1ae92add65a44c0270683708d4f1d776a436091a54649cce2d27c3e476
+v54_sdxl_0293,sdxl,locked_test,293,293,1499,540293,a sketch of a train,Illustrations,Style & Format,af4bab8a88dd129895a5e61d3df5f6394375b0d25b4a08c981ec7d922cac158b
+v54_sdxl_0294,sdxl,locked_test,294,294,1590,540294,"a flag with three vertical stripes that are blue, white and red",Illustrations,Writing & Symbols,ad36cc95f54efaf1a01340d1d070ef23a446166269e062b3032232638138ce63
+v54_sdxl_0295,sdxl,locked_test,295,295,77,540295,a fall landscape,Outdoor Scenes,Basic,37264b9c11ab49e0796f02c928013de77b01e6b53453eeb8086136d8048aefc9
+v54_sdxl_0296,sdxl,locked_test,296,296,569,540296,a full moon rising above a mountain at night,Outdoor Scenes,Fine-grained Detail,4f9235c3eda173acb489bcabd11a3c42965b56ccc152b5f735fd6dfefa4bcf60
+v54_sdxl_0297,sdxl,locked_test,297,297,966,540297,the eye of the planet Jupiter,Outdoor Scenes,Perspective,5576f1311ea6482a1bdd79616ae9b26a7f56bbb92d2a0e3c2520ee259cb371cc
+v54_sdxl_0298,sdxl,locked_test,298,298,1158,540298,beautiful fireworks in the sky,Outdoor Scenes,Simple Detail,1ff086a61effba14303b930d2e08a03eff3f6e98c735edabaae3f9ec12f9b505
+v54_sdxl_0299,sdxl,locked_test,299,299,1629,540299,a wooden post with a blue '5' painted on top,Outdoor Scenes,Writing & Symbols,165dc1110901e329bf18b77dfeb0c4afd5470ad833f3abec6e848621935f4a70
+v54_pixart_alpha_0000,pixart_alpha,calibration,0,300,4,540300,protein,Abstract,Basic,ec871480d85b1756d8afd04cdc76ac6edf875f1d8a4192f74193a362dc7ec180
+v54_pixart_alpha_0001,pixart_alpha,calibration,1,301,74,540301,a corgi,Animals,Basic,c766329dde04ee11cc9636051b3897ec7fbda380220f8e1ad46c3f0f46f23e7a
+v54_pixart_alpha_0002,pixart_alpha,calibration,2,302,321,540302,"A wombat sits in a yellow beach chair, while sipping a martini that is on his laptop keyboard. The wombat is wearing a white panama hat and a floral Hawaiian shirt. Out-of-focus palm trees in the background.",Animals,Complex,e7b6d1b7c051adbc25433899e877f81e9b3dff9ebca9531859875c509e516d1e
+v54_pixart_alpha_0003,pixart_alpha,calibration,3,303,522,540303,a chimpanzee wearing a bowtie and playing a piano,Animals,Fine-grained Detail,9b170068ed93e7671f7705b56b5f2c8d6d0c1ebd8a4b3c4ca1b8c7807bdcde57
+v54_pixart_alpha_0004,pixart_alpha,calibration,4,304,715,540304,A giant cobra snake made from pancakes,Animals,Imagination,d1365dc193525f74c0d798f3edb931b45470f809da9afdfea872607492db0093
+v54_pixart_alpha_0005,pixart_alpha,calibration,5,305,878,540305,a brown mouse laughing at a gray cat because a 16 ton weight is about to fall on its head,Animals,Linguistic Structures,77d21266085768f7cbbc5c280c89c9fc5173382e4f6dc3bf7b36b01cc89ddd16
+v54_pixart_alpha_0006,pixart_alpha,calibration,6,306,944,540306,an extreme close-up view of a capybara sitting in a field,Animals,Perspective,0138beb5c3cbf306550a7e554269991ae53067e0bfb2ff2deac791a0cdd3b6d6
+v54_pixart_alpha_0007,pixart_alpha,calibration,7,307,1035,540307,an owl family,Animals,Quantity,fff4e9e8010c74a1f55768c6b433a43bfbf1afd0453c84671ba22630e2daa944
+v54_pixart_alpha_0008,pixart_alpha,calibration,8,308,1105,540308,a smiling sloth,Animals,Simple Detail,f1bea8ea638f35d9089a1ae1738c66791f8302ed5be8ef4c132a546f70882c9e
+v54_pixart_alpha_0009,pixart_alpha,calibration,9,309,1377,540309,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Marble statue.,Animals,Style & Format,2105ba263c9d23e6c01a6b63e34d0c6aed56b60ac5c045ef5c8770905fe28259
+v54_pixart_alpha_0010,pixart_alpha,calibration,10,310,1574,540310,"A high contrast portrait photo of a fluffy hamster wearing an orange beanie and sunglasses holding a sign that says ""Let's PAINT!""",Animals,Writing & Symbols,d4cb3139de042aa29f0bfa6ab316d3375d544875690e452aa60cb2c3d0cc7ef9
+v54_pixart_alpha_0011,pixart_alpha,calibration,11,311,56,540311,an espresso machine,Artifacts,Basic,7bca5f539f0827eb600dbc33f3c7900dcb1646e3026926599985010dc230d85c
+v54_pixart_alpha_0012,pixart_alpha,calibration,12,312,617,540312,a pair of headphones on a statue of a horse,Artifacts,Fine-grained Detail,a4d430ac97fc469a1cef6f3c6ffa80d852755a93aa60881ddadfa14d898dc694
+v54_pixart_alpha_0013,pixart_alpha,calibration,13,313,789,540313,a sword slicing through pouring milk,Artifacts,Imagination,667597dce5e0e36123848f41b1e981c0ea704518f76ba537339b09f3199d5253
+v54_pixart_alpha_0014,pixart_alpha,calibration,14,314,861,540314,The trophy doesn't fit into the brown suitcase because it's too small,Artifacts,Linguistic Structures,1618663b27e417b91037987f2d93a3b8b739fdd006f002c9b6ab6cd674bcd28a
+v54_pixart_alpha_0015,pixart_alpha,calibration,15,315,1045,540315,four teacups surounding a kettle,Artifacts,Quantity,fc0895f315091addbabc900676570811fe9f7b84cbc567cb6638c4afc45d5342
+v54_pixart_alpha_0016,pixart_alpha,calibration,16,316,1110,540316,a teddy bear on a skateboard,Artifacts,Simple Detail,4425862b72291729b5b718c5c16585f692ccbeac688c84b3943961f1d6dac107
+v54_pixart_alpha_0017,pixart_alpha,calibration,17,317,1351,540317,A spaceship made of cardboard.,Artifacts,Style & Format,196a48bee9f731d146760e08b3f6a8800f42c04a0be7a90323783ae01ad814db
+v54_pixart_alpha_0018,pixart_alpha,calibration,18,318,1614,540318,a laptop screen showing an internet search,Artifacts,Writing & Symbols,546e92332417111a95f5425c709377e3f94a8626941d27dcd8004c48d15e78dc
+v54_pixart_alpha_0019,pixart_alpha,calibration,19,319,1470,540319,"an abstract painting of three triangles in blue, red and white",Arts,Style & Format,8f870921456b19aefcd27d46ebe9c97d3f08fe1b6c29ff6ccb7c323147a17360
+v54_pixart_alpha_0020,pixart_alpha,calibration,20,320,485,540320,an old-fashioned cocktail next to a napkin,Food & Beverage,Fine-grained Detail,439543d03937887f0b9dddfe16922b57efe99044ec0b43deafe10a30bf8578b5
+v54_pixart_alpha_0021,pixart_alpha,calibration,21,321,1206,540321,a bloody mary cocktail,Food & Beverage,Simple Detail,ea7286d97bd3ef9453dd4ddafdbc6403b57e5fd0f8101580255f00abec1032df
+v54_pixart_alpha_0022,pixart_alpha,calibration,22,322,170,540322,a book cover,Illustrations,Basic,324488e0b83bc176fc53f68dc5df33828bdeb6b8a799ede8c5e9a49220a3b8de
+v54_pixart_alpha_0023,pixart_alpha,calibration,23,323,992,540323,a red sphere on top of a yellow box,Illustrations,Properties & Positioning,d31292c2abd649aa7deafd6501832fd8271a9011c98bc40fcaf18f2c60e3f4fb
+v54_pixart_alpha_0024,pixart_alpha,calibration,24,324,1490,540324,a diagram of the human digestive system,Illustrations,Style & Format,014c8c28b7e86d088300cd520ba9e713351dc9c4e9bf43b3e334386bf72feddc
+v54_pixart_alpha_0025,pixart_alpha,calibration,25,325,1625,540325,the word 'START' written above the word 'SMILING',Illustrations,Writing & Symbols,96448275bf172adfddbf859fdbc32194ae58a37df7ee33522bf740b56cf4ca5c
+v54_pixart_alpha_0026,pixart_alpha,calibration,26,326,192,540326,a stone path,Outdoor Scenes,Basic,372cee84734f501d5b7dd005eb8d11867c8bc4a7cea2cc36a505e92c786026d9
+v54_pixart_alpha_0027,pixart_alpha,calibration,27,327,545,540327,a mountain stream with salmon leaping out of it,Outdoor Scenes,Fine-grained Detail,881a4798a241fb1615828760619ee2ab787327574a35453d1c7045a76f1d8d4e
+v54_pixart_alpha_0028,pixart_alpha,calibration,28,328,964,540328,a view of the Earth from the moon,Outdoor Scenes,Perspective,87fc70ca01a6cc209920f377b9d77802adcef6a8ce08c257925d1712fd22ef97
+v54_pixart_alpha_0029,pixart_alpha,calibration,29,329,1128,540329,Sunset over the skyline of a city,Outdoor Scenes,Simple Detail,a93cd9679fc0dc65063aa78d304600aab87cceaf52e8442b2a9cc64029908c2f
+v54_pixart_alpha_0030,pixart_alpha,calibration,30,330,270,540330,a portrait of young girl,People,Basic,cc96668a44fd702e0f2fb046a430bc8dddb69c1da19f9fc589ece6f923503f72
+v54_pixart_alpha_0031,pixart_alpha,calibration,31,331,376,540331,a boy sitting on the shoulders of a woman who is wearing an elegant dress,People,Complex,45418740bd7ddc9a65263726c4761eb6f5fcba1ee5d85f47f60e90e5da5a51f1
+v54_pixart_alpha_0032,pixart_alpha,calibration,32,332,671,540332,a man reading a book with a prism on its cover,People,Fine-grained Detail,219852b3801b2894399e0e409ba0e70b8ef0cf322cebccde7b0481ae40126a56
+v54_pixart_alpha_0033,pixart_alpha,calibration,33,333,744,540333,a politician wearing a soccer jersey and holding a volleyball while giving a speech on a stage,People,Imagination,91e8b30728aa57c5f82a1163e8abcef5a18e8b823d8cd4accf8f4f3a36b5d294
+v54_pixart_alpha_0034,pixart_alpha,calibration,34,334,849,540334,a classroom without any students,People,Linguistic Structures,0c2f8879558093902b222096cddd96647fc4e2e6ea157ee3daffb02adfe94b17
+v54_pixart_alpha_0035,pixart_alpha,calibration,35,335,1091,540335,a crowd of people watching fireworks,People,Quantity,5565a160d954745fbfa67987ae5035bce1887fc606708e705299c240928194cc
+v54_pixart_alpha_0036,pixart_alpha,calibration,36,336,1318,540336,a man heading a soccer ball,People,Simple Detail,2bedba05f7bd53432a865e413162e18c1fadedfe0092e93e556e216b81fe6e02
+v54_pixart_alpha_0037,pixart_alpha,calibration,37,337,1401,540337,"close-up portrait of a smiling businesswoman holding a cell phone, oil painting in the style of Rembrandt",People,Style & Format,3bb651d2b2392ba417e2b67c8966b5108ae1a2293d6817a82229311d9e9b2f46
+v54_pixart_alpha_0038,pixart_alpha,calibration,38,338,1288,540338,a flower with large yellow petals,Produce & Plants,Simple Detail,96d385626e4a037d42212274213f4eb4e4b6a445d177acceae73aee9042ee3ed
+v54_pixart_alpha_0039,pixart_alpha,calibration,39,339,98,540339,a train,Vehicles,Basic,2ab532eb98b3e8c3712e5a3b803d26478d395740f2d6a3ac10f688e7cef3ea80
+v54_pixart_alpha_0040,pixart_alpha,calibration,40,340,639,540340,a motorcycle in front of an rhinoceros,Vehicles,Fine-grained Detail,fd4fd0048f97877803a1b7074dbd11f5a3aa362c94a29b3ae66295165f308b8d
+v54_pixart_alpha_0041,pixart_alpha,calibration,41,341,774,540341,a subway train in an empty station,Vehicles,Imagination,d3480de6d823afd6faa261bf2cbfb557bc1f01416a45adf04557a9ab033c6bc4
+v54_pixart_alpha_0042,pixart_alpha,calibration,42,342,916,540342,Three-quarters front view of a yellow 2017 Ford F-150 coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,1ce63fc2e7ffb99d64fd5d8bcedb4dfbaed123729832fe72bf8c4a9c92eed07b
+v54_pixart_alpha_0043,pixart_alpha,calibration,43,343,1270,540343,a small airplane,Vehicles,Simple Detail,a28cec281224a0bf2db1ef3b06252890927d39c61e1c7ee8860d252ff0e4da4d
+v54_pixart_alpha_0044,pixart_alpha,calibration,44,344,226,540344,a kachina doll,World Knowledge,Basic,c6428fec8bade703ddd0aab2c35bdd1cfff5fe57b096697aede5555a87e6d4e3
+v54_pixart_alpha_0045,pixart_alpha,calibration,45,345,318,540345,"A photograph of a portrait of a statue of a pharaoh wearing steampunk glasses, white t-shirt and leather jacket.",World Knowledge,Complex,6931081e6eb1692790974cb2b1523d37947398d952216c68042be333378229df
+v54_pixart_alpha_0046,pixart_alpha,calibration,46,346,415,540346,A photo of a Ming Dynasty vase on a leather topped table.,World Knowledge,Fine-grained Detail,c4a3a5556b04a7cd38eff8dd7294400f6721f0ae950740fe21d01f740dcfa0b2
+v54_pixart_alpha_0047,pixart_alpha,calibration,47,347,795,540347,The Statue of Liberty with the face of an owl,World Knowledge,Imagination,152a62410740c843cca2502b78738fbbddec8069885b9f7128585d23e363502e
+v54_pixart_alpha_0048,pixart_alpha,calibration,48,348,926,540348,"A smiling sloth wearing a leather jacket, bowtie, kilt and cowboy hat. The sloth is holding a quarterstaff and a big book. The sloth is standing on grass a few feet in front of a rusty old VW van with flowers painted on it. wide-angle lens from below.",World Knowledge,Perspective,311313d2e28c9d6590a48355b307c10b760dba381a9597289be1218983c7882d
+v54_pixart_alpha_0049,pixart_alpha,calibration,49,349,1284,540349,a hot air balloon floating by the Kremlin,World Knowledge,Simple Detail,c6f9a46d0862d1d3637826d925430e8309db0d8feda5d8a8a468de00515b1abc
+v54_pixart_alpha_0050,pixart_alpha,calibration,50,350,1513,540350,an abstract painting of the lights at Times Square,World Knowledge,Style & Format,029920ef0302edbdd1ace993e38b30e7e5a078d0b20b258e20df64eccd33d30c
+v54_pixart_alpha_0051,pixart_alpha,calibration,51,351,51,540351,inspiration,Abstract,Basic,be2c9ce17278c9311853dd3769e394cde004258b23e1ed82a9a18c0fe8302319
+v54_pixart_alpha_0052,pixart_alpha,calibration,52,352,63,540352,brain coral,Animals,Basic,9e3db926ae1ee427150fa1a08e5e303f2c72348903dc4fa53282e6d973d46b4a
+v54_pixart_alpha_0053,pixart_alpha,calibration,53,353,322,540353,"A high-contrast photo of a panda riding a horse. The panda is wearing a wizard hat and is reading a book. The horse is standing on a street against a gray concrete wall. Colorful flowers and the word ""PEACE"" are painted on the wall. Green grass grows from cracks in the street.",Animals,Complex,5e952366b4ddc66895d2f1801dd91115a4bc7a768c3d0ea87e810a572fefaf17
+v54_pixart_alpha_0054,pixart_alpha,calibration,54,354,468,540354,an owl standing on a wire,Animals,Fine-grained Detail,cba58f34d5b7fe7d2376471bc7821f5af370a916b746722b95c2175a47797b11
+v54_pixart_alpha_0055,pixart_alpha,calibration,55,355,787,540355,a cat with four eyes,Animals,Imagination,75895ccd1cf2c251881f006a101c59b8be35a9815b9c43a7dd3fa65c97840ed2
+v54_pixart_alpha_0056,pixart_alpha,calibration,56,356,855,540356,A squirrel gives an apple to a bird,Animals,Linguistic Structures,a77747703fd9a41b7d422b8f94e86ba3633dd5d5187314d98e6012ed486108b5
+v54_pixart_alpha_0057,pixart_alpha,calibration,57,357,959,540357,the eyes of an owl,Animals,Perspective,25fc84fc05e409efe90cce1676399dd7791cc71c2b02fac9b7d7dca86c0a0935
+v54_pixart_alpha_0058,pixart_alpha,calibration,58,358,1015,540358,Four cats surrounding a dog,Animals,Quantity,565ed015f6f811ebe2d8ef0d43914f87cf01f9d7a29c88fe1916c502087793a7
+v54_pixart_alpha_0059,pixart_alpha,calibration,59,359,1249,540359,the silhouette of an elephant,Animals,Simple Detail,ad9f5a69883be4b8d678f85660853b29434910cf2624093ee6bb727d674afe43
+v54_pixart_alpha_0060,pixart_alpha,calibration,60,360,1408,540360,"panda mad scientist mixing sparkling chemicals, high-contrast painting",Animals,Style & Format,d6086f12092950cd5573b7ece78725d7a45001850592a837e53f1c1932cd6d7c
+v54_pixart_alpha_0061,pixart_alpha,calibration,61,361,1543,540361,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. charcoal sketch,Animals,Writing & Symbols,f94ecf47f960d2c9382fcfca2757888687f063de4942f2033152a0d1418b271c
+v54_pixart_alpha_0062,pixart_alpha,calibration,62,362,86,540362,a clock,Artifacts,Basic,f583a793a95fd25c63584df768a1b9e275f0d978293ffd93587c446b867ca31b
+v54_pixart_alpha_0063,pixart_alpha,calibration,63,363,547,540363,a stone bust next to an egg and an eggplant,Artifacts,Fine-grained Detail,af872eb9bae54b81bf7501fb53a5022eedbb3d18dcbddc6d07427dddcaededc6
+v54_pixart_alpha_0064,pixart_alpha,calibration,64,364,793,540364,a TV on a horse,Artifacts,Imagination,e855d7866e3d4d2723f838c4415f05e22b79e3a044d000a2885db8e5c422682e
+v54_pixart_alpha_0065,pixart_alpha,calibration,65,365,859,540365,The large ball crashed right through the table because it was made of styrofoam,Artifacts,Linguistic Structures,58ad35c44062c0171116e943a847b5a1e1efa085405789a5ecec1a117c9cb3de
+v54_pixart_alpha_0066,pixart_alpha,calibration,66,366,1027,540366,a collection of glasses,Artifacts,Quantity,a00c3a484a6fbb0fe8e964fad859600195dcac67f102a9bdcf82da764d469f1d
+v54_pixart_alpha_0067,pixart_alpha,calibration,67,367,1274,540367,a golden doorknocker on a red door,Artifacts,Simple Detail,59d08592622ada4dc853b758955a221bf44411efe6b5eae444498f4a1bb46985
+v54_pixart_alpha_0068,pixart_alpha,calibration,68,368,1407,540368,"an espresso machine that makes coffee from human souls, high-contrast painting",Artifacts,Style & Format,90edd1b903361e1273d89e9baa22a7b295bef369443e8dd4c7fa421697c83b97
+v54_pixart_alpha_0069,pixart_alpha,calibration,69,369,1586,540369,a bowl with a cartoon dinosaur on it,Artifacts,Writing & Symbols,32605e2b0acc143fa121a473813486b0213410792a436fa77d4cad7f39e8e78e
+v54_pixart_alpha_0070,pixart_alpha,calibration,70,370,1495,540370,a drawing of a space shuttle in the style of da Vinci,Arts,Style & Format,f173ab16e4b2d550e2985a8929608a00b42364ef758836cec51e46ee5d5ff69e
+v54_pixart_alpha_0071,pixart_alpha,calibration,71,371,512,540371,a half empty bottle of red wine,Food & Beverage,Fine-grained Detail,0802c636ba49c4813e17c3b8bc70785b84f955aaff3c743672033f8c372a190c
+v54_pixart_alpha_0072,pixart_alpha,calibration,72,372,1236,540372,slices of mango on a piece of toast,Food & Beverage,Simple Detail,e02e807a9b18176ec876ab694432f3001cbce336e99b9065f6a71ac7e738ddba
+v54_pixart_alpha_0073,pixart_alpha,calibration,73,373,133,540373,a circular logo,Illustrations,Basic,60847dc7588b787fec9810cddfd341b464199549c9673380f3f6fe9c92e5cdde
+v54_pixart_alpha_0074,pixart_alpha,calibration,74,374,1000,540374,a white background with a large blue square,Illustrations,Properties & Positioning,df84799b95fc4450faddf4bbf6bcace71ae78c2347d12c7c3e02cebccbc5f03a
+v54_pixart_alpha_0075,pixart_alpha,calibration,75,375,1512,540375,a drawing of a pint of beer on a brick wall,Illustrations,Style & Format,e85e5a1db54c5abc381423f36a59b6f317372dedede8a169cd7ba33a3324308c
+v54_pixart_alpha_0076,pixart_alpha,calibration,76,376,1620,540376,the words 'KEEP OFF THE GRASS' on a black sticker,Illustrations,Writing & Symbols,3fcdad6be412f7324609f9eaa61edaf251ee44dd3a64c55732a9692ff97ef9aa
+v54_pixart_alpha_0077,pixart_alpha,calibration,77,377,213,540377,the Earth,Outdoor Scenes,Basic,c9d6bf26dc84641f13a76663d42f7ee491d1f931f521f15bad5ee382467a3765
+v54_pixart_alpha_0078,pixart_alpha,calibration,78,378,539,540378,a wooden deck overlooking a mountain valley,Outdoor Scenes,Fine-grained Detail,9139eb391715dceeb57d49ce2910ddaddbacdc79d6046d2e71c43de97db2626d
+v54_pixart_alpha_0079,pixart_alpha,calibration,79,379,930,540379,Saturn rises on the horizon.,Outdoor Scenes,Perspective,578d8d84f02d61974a1cd44e3c62f52d74912a065728d6262952238a30a68199
+v54_pixart_alpha_0080,pixart_alpha,calibration,80,380,1266,540380,a beach with apartment buildings next to it,Outdoor Scenes,Simple Detail,98c4a4ecb5e1eab9ef499a215697a19b285b5b92026c5a93f5ec34ed06be8b20
+v54_pixart_alpha_0081,pixart_alpha,calibration,81,381,53,540381,Salvador Dalí,People,Basic,7c99cd9bb0467fbb152864440f9da67d36dd41760351e81c8bc2c69ce209b6aa
+v54_pixart_alpha_0082,pixart_alpha,calibration,82,382,381,540382,a man pouring milk into a coffee cup to make a latte with a beatiful design,People,Complex,645b0d9dc84560fe53f50a146e10d774214ed28443083a92e137b612d5d103fa
+v54_pixart_alpha_0083,pixart_alpha,calibration,83,383,686,540383,a judge delivering a sentence to the defendant,People,Fine-grained Detail,113270f1ce02d04320a2793dcabc4e2f7d01e15d48859a0e5017cbe91271d565
+v54_pixart_alpha_0084,pixart_alpha,calibration,84,384,737,540384,A photo of an astronaut riding a horse in the forest.,People,Imagination,395ac60c5266179a1a68c334e47c8e4f2ee3246da9523302943ed7ef33863220
+v54_pixart_alpha_0085,pixart_alpha,calibration,85,385,863,540385,The coach smiled at the player tossed the frisbee,People,Linguistic Structures,a122a0e2017ab9b30385aebd1266ae98af99cf1a1cce815cff240cc29e54c894
+v54_pixart_alpha_0086,pixart_alpha,calibration,86,386,1096,540386,a family of four posing on the moon,People,Quantity,00b758868241e7f7e2b92b2b37613406369e0860b15ebf0299d485be3e9c82ff
+v54_pixart_alpha_0087,pixart_alpha,calibration,87,387,1306,540387,a team playing baseball,People,Simple Detail,5a1931504e255b84a7554377bb30dbe896ad9294cf2cf1986492d75a1f32cfe7
+v54_pixart_alpha_0088,pixart_alpha,calibration,88,388,1534,540388,the mona lisa,People,Style & Format,88d6e8d44615dd72f767ad59c7b3f5147d2a8b6ae9a3d07ac95f6d3d22614d89
+v54_pixart_alpha_0089,pixart_alpha,calibration,89,389,42,540389,a hot air balloon,Vehicles,Basic,846cc4423863159a6531365731494481ff5ced88d73b1b73103592f4d8f7c646
+v54_pixart_alpha_0090,pixart_alpha,calibration,90,390,576,540390,an airplane flying into a cloud that looks like monster,Vehicles,Fine-grained Detail,6e72612b5f0f71284a4265f4188956d47dc779f4282a609d0099cb584c8f1d0c
+v54_pixart_alpha_0091,pixart_alpha,calibration,91,391,827,540391,a pickup truck missing its wheels,Vehicles,Imagination,01ab09c3e739d3b126f45377300722b0a7c75b9c70629cfe6b643f4531e88b24
+v54_pixart_alpha_0092,pixart_alpha,calibration,92,392,914,540392,Three-quarters front view of a red 1997 Porsche 911 coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,cb146504ebbf91696e63dbe582a3e4e0d614644642ec53d8306f5ddc6ba2065d
+v54_pixart_alpha_0093,pixart_alpha,calibration,93,393,1160,540393,a subway train coming out of a tunnel,Vehicles,Simple Detail,3723513cf280ba80a57e70e488921b4ba57100f62d345b45744f097d03f79934
+v54_pixart_alpha_0094,pixart_alpha,calibration,94,394,256,540394,the Parthenon,World Knowledge,Basic,d50a13e6a1174a59d98494fcc1ffe634ddc4cfffd624e019342033d2a72900a6
+v54_pixart_alpha_0095,pixart_alpha,calibration,95,395,311,540395,A close-up photo of a wombat wearing a red backpack and raising both arms in the air. Mount Rushmore is in the background.,World Knowledge,Complex,21c6955d6a9875f45f886c22c7ba7a34efd2342b85f03ee1fcfd21376923d908
+v54_pixart_alpha_0096,pixart_alpha,calibration,96,396,441,540396,A Vietnam map showing Ha Long Bay,World Knowledge,Fine-grained Detail,013461755f8891a5357146c45f00eca060218c29411bd426d8223bca42744df9
+v54_pixart_alpha_0097,pixart_alpha,calibration,97,397,800,540397,the statue of Liberty next to the Washington Monument,World Knowledge,Imagination,dce83d1750b602d3081beb0eab2ac53e232d9bf4635657b8f6cefcaa4b8a741b
+v54_pixart_alpha_0098,pixart_alpha,calibration,98,398,1145,540398,a fog rolling into new york,World Knowledge,Simple Detail,74b488e8655f5a514a25cc8f6e25ceed43b8dd6dfb0b893ea6b82663689d8bd9
+v54_pixart_alpha_0099,pixart_alpha,calibration,99,399,1385,540399,A photo of an Athenian vase with a painting of pandas playing tennis in the style of Egyptian hieroglyphics,World Knowledge,Style & Format,1d632b42824f47bf10873ceee1d77f26c797f17d6b936fd862007a7e34ed2b41
+v54_pixart_alpha_0100,pixart_alpha,locked_test,100,400,50,540400,insight,Abstract,Basic,e43ba08557cbb4f19ed7684fe3cdbf5426fa2c145b8baced5e4fcec410c4e46c
+v54_pixart_alpha_0101,pixart_alpha,locked_test,101,401,73,540401,a hedgehog,Animals,Basic,86c789a519f4853ea247a16da94bbb7bf840b7d417dc616407566f96416937f3
+v54_pixart_alpha_0102,pixart_alpha,locked_test,102,402,304,540402,a poodle wearing a baseball cap holding a dictionary in hand and writing bonez on a chalkboard,Animals,Complex,0fe83727a923489541f4b7c179eec5361e5ea2476b408627560cb46120530844
+v54_pixart_alpha_0103,pixart_alpha,locked_test,103,403,413,540403,a cream colored labradoodle next to a white cat with black-tipped ears,Animals,Fine-grained Detail,3af22b53576cc6875dfde4e76531591e22239836288462b1fe583dea4be6862a
+v54_pixart_alpha_0104,pixart_alpha,locked_test,104,404,811,540404,a nerdy bear wearing glasses and a bowtie,Animals,Imagination,32ed28e5082c980c0052c0311df621d098e31f082b6769171cdec239fa2f51b1
+v54_pixart_alpha_0105,pixart_alpha,locked_test,105,405,899,540405,a fish without eyes,Animals,Linguistic Structures,8975400c666a458fb937e3ba71f41afe133af73f08b3ac1bdd50dfe88ab261e3
+v54_pixart_alpha_0106,pixart_alpha,locked_test,106,406,960,540406,a close-up of the eyes of an owl,Animals,Perspective,7e4c38bd342c1ef9579aac6c5b1a30403ac5873685285970a5fac4c248ec8f8a
+v54_pixart_alpha_0107,pixart_alpha,locked_test,107,407,1197,540407,a tiger in a field,Animals,Simple Detail,b87df0673ee63916f813c3fe1291e6f089fd6d3ea44bd0465575a6c2cc77fbb7
+v54_pixart_alpha_0108,pixart_alpha,locked_test,108,408,1357,540408,A photo of a crocodile made of water.,Animals,Style & Format,13166f1aabf7b98ba929a969845049f6628b278860d5ebebfb4fa70c4368c63b
+v54_pixart_alpha_0109,pixart_alpha,locked_test,109,409,1575,540409,"a cartoon of a dog saying ""I see what you did there""",Animals,Writing & Symbols,ea1bf48158264679e41df59a0bc7f223db950bd356f09bb074fa076ae4f7d46c
+v54_pixart_alpha_0110,pixart_alpha,locked_test,110,410,161,540410,a sign,Artifacts,Basic,e926c6ef0019ed48dc60cc38eaec812778ba541959bfb4757897e1ce4b7db64b
+v54_pixart_alpha_0111,pixart_alpha,locked_test,111,411,613,540411,a yellow diamond-shaped sign with a puma silhouette,Artifacts,Fine-grained Detail,25d81846a72c17d526898b66acf2d2d42637d1dd2fa46d6bf478ab0f7ade6bf8
+v54_pixart_alpha_0112,pixart_alpha,locked_test,112,412,794,540412,a Christmas tree on a toy train,Artifacts,Imagination,38861f9c429440e5d6c66eb8f7ed3a3c6293b7b09e8a372a26ad21602a9eedad
+v54_pixart_alpha_0113,pixart_alpha,locked_test,113,413,860,540413,The large ball crashed right through the table because it was made of steel,Artifacts,Linguistic Structures,8ba8e1a597cff81de1cd15106f2e6085d655d5383142feb1db721ded17d81311
+v54_pixart_alpha_0114,pixart_alpha,locked_test,114,414,1030,540414,five chairs,Artifacts,Quantity,2f3e4e02ead0d4380ac2c88a8219dc73345fee69dce6704493e3ebbbe14257cc
+v54_pixart_alpha_0115,pixart_alpha,locked_test,115,415,1146,540415,a green clock,Artifacts,Simple Detail,638f8e22738cead6fb6de55ac181800113f1207b35fe03a3b462c88e148df9e2
+v54_pixart_alpha_0116,pixart_alpha,locked_test,116,416,1435,540416,a painting of a phone from the 20s,Artifacts,Style & Format,ae73a3037d3834fcc1fba400a5431fdc794492d420a3e2643335fd85db7a6c1a
+v54_pixart_alpha_0117,pixart_alpha,locked_test,117,417,1556,540417,A sign that says Deep Learning,Artifacts,Writing & Symbols,bce36cdd683523bbbd6b6de23737bc38a8f2366eacf773bcf1b939cf8aa4c5f0
+v54_pixart_alpha_0118,pixart_alpha,locked_test,118,418,1467,540418,an abstract painting of a tree and a building,Arts,Style & Format,f04324192bb0895354450b345a4fe6190190df2a077b7d35c0b81ad0483faba0
+v54_pixart_alpha_0119,pixart_alpha,locked_test,119,419,416,540419,"A table full of food. There is a plate of chicken rice, a bowl of bak chor mee, and a bowl of laksa.",Food & Beverage,Fine-grained Detail,870069c2f81b032f4372dbedd038e5860a2a131dc6d2363cee25771725e731b3
+v54_pixart_alpha_0120,pixart_alpha,locked_test,120,420,1280,540420,a half-full pitcher of stout,Food & Beverage,Simple Detail,54a1ce9166759802d23e980e805314f0dcbd1fe5a02db521ef44f891ae23cc8d
+v54_pixart_alpha_0121,pixart_alpha,locked_test,121,421,126,540421,a large blue box,Illustrations,Basic,a5de3278f3a4d640612baaa308cd793eeeb36f95d5f7724191cfd7dbeb3f07be
+v54_pixart_alpha_0122,pixart_alpha,locked_test,122,422,983,540422,a blue wooden pyramid on top of a red plastic box,Illustrations,Properties & Positioning,bdcf603980ee8922e0674dd7536541f3f0b041d08d7d269c58d397ec4dca7c3d
+v54_pixart_alpha_0123,pixart_alpha,locked_test,123,423,1418,540423,A cartoon house with red roof,Illustrations,Style & Format,8be1d200faac551f61ef3895ebc25e10cb0c735d79bc2d55e1a8fd9bd6c369e6
+v54_pixart_alpha_0124,pixart_alpha,locked_test,124,424,1599,540424,the cover of a book called 'Backpropaganda' by I.C. Gradients,Illustrations,Writing & Symbols,87fe2b53b7f5c56e7e5d6884f99bc8ef41161b21016d786cbf80928069ef72b7
+v54_pixart_alpha_0125,pixart_alpha,locked_test,125,425,150,540425,a mountain,Outdoor Scenes,Basic,0005b2665003d5f21210572d61457df48690143b1f5055107e957e748090ee1a
+v54_pixart_alpha_0126,pixart_alpha,locked_test,126,426,634,540426,a windmill farm next to a country road,Outdoor Scenes,Fine-grained Detail,b71f560e4e21845bbeb1e348429755bf8b2dc23edef98889f0589317d2651204
+v54_pixart_alpha_0127,pixart_alpha,locked_test,127,427,1180,540427,a peaceful lakeside landscape,Outdoor Scenes,Simple Detail,96eacb8eb52a6f56ca00de035b7d8faa7606567f089e6a1f06ac52d7cd1f17b6
+v54_pixart_alpha_0128,pixart_alpha,locked_test,128,428,263,540428,a girl,People,Basic,efa86c58a139481b2c55119120a0a520447f64e72d3e0d9b18dee5bfdf9cc7fc
+v54_pixart_alpha_0129,pixart_alpha,locked_test,129,429,338,540429,a Saint Bernard standing up with its paws in the air. A young girl is seated on the dog's shoulders.,People,Complex,c7ca573b3b364d1f1019fb09f37293d11b7552f44cdc58f0bdebabb4c4cac239
+v54_pixart_alpha_0130,pixart_alpha,locked_test,130,430,659,540430,a man wearing sunglasses and business suit,People,Fine-grained Detail,b659bd4fc11970c9a42ea3d46c6360a8b1b78b46f661079aa9b4e40c08e1e461
+v54_pixart_alpha_0131,pixart_alpha,locked_test,131,431,843,540431,a person with arms like a tree branch,People,Imagination,32177dbd0de995f85bfe1a60bd2d3e3238f3a4d5873bdc4df12d2bb3a1e3caed
+v54_pixart_alpha_0132,pixart_alpha,locked_test,132,432,1093,540432,a family of four posing in front of a house,People,Quantity,1b6fd17a13b78bf9f088c44144e20f740607d919fab608121e4c5f776ac38871
+v54_pixart_alpha_0133,pixart_alpha,locked_test,133,433,1327,540433,an angry man,People,Simple Detail,bf9ca6f2d6cc1bdf1b6981d5e6fafa4beb393d1e145c682ec140ae169dafe04d
+v54_pixart_alpha_0134,pixart_alpha,locked_test,134,434,1538,540434,a thumbnail image of a person skiing,People,Style & Format,bef7640c1ca3f3a2eab26995f769a48051109ee857ffe12e1e6087c31a8a310f
+v54_pixart_alpha_0135,pixart_alpha,locked_test,135,435,166,540435,a pirate ship,Vehicles,Basic,4ee17ae0157075fa13972a9103494f2037381e83a0be6a7c287f60d5ca1681c0
+v54_pixart_alpha_0136,pixart_alpha,locked_test,136,436,553,540436,a pick-up truck rolling over a grassy field,Vehicles,Fine-grained Detail,02fa6f0a1c42561cd106c4cdb4d3287832c1f8d5f26b99ef08f16a792208d462
+v54_pixart_alpha_0137,pixart_alpha,locked_test,137,437,835,540437,a motorcycle hanging on a garage wall,Vehicles,Imagination,827ea14959d803f6cef75399f9d7a6ffd5e95faf0bddabb7c9e2fddb94b751bd
+v54_pixart_alpha_0138,pixart_alpha,locked_test,138,438,913,540438,Three-quarters front view of a red 1997 Ford F-150 coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,60ad2d943a413d8aff7488eae89d1dce3c89eef32237b7762464b66bcf2f96af
+v54_pixart_alpha_0139,pixart_alpha,locked_test,139,439,1240,540439,a taxi driving in the countryside,Vehicles,Simple Detail,65e6cd699c18f47161a2ea4f8974cd171db46e57907659b050794617e8973099
+v54_pixart_alpha_0140,pixart_alpha,locked_test,140,440,214,540440,the International Space Station,World Knowledge,Basic,e4ad19dcd4fce83c746e941d597bb863e2b88835c7abcf58c651a934d4e530c1
+v54_pixart_alpha_0141,pixart_alpha,locked_test,141,441,327,540441,"the Sydney Opera House with the Eiffel tower sitting on the right, and Mount Everest rising above",World Knowledge,Complex,3686b2a6524bc93009d9bc6629e0f4ae39a0f8bb160c3e0ecff34b9489c5e6bb
+v54_pixart_alpha_0142,pixart_alpha,locked_test,142,442,399,540442,A blue Porsche 356 parked in front of a yellow brick wall,World Knowledge,Fine-grained Detail,fa415b8466ab2357b931209938d3706d71a2a15eb8a7267dc0c1a75f7d8bb94d
+v54_pixart_alpha_0143,pixart_alpha,locked_test,143,443,838,540443,the Parthenon in front of the Great Pyramid,World Knowledge,Imagination,8b68d5ab5522cd0e2c86db0a206a92ec3d5e9f96e87bb32a66cd062363985720
+v54_pixart_alpha_0144,pixart_alpha,locked_test,144,444,1268,540444,a massive statue of Hanuman,World Knowledge,Simple Detail,0ae3697dc74e15afea04f8338095659417c6874eddd69621e07ead95f7067de9
+v54_pixart_alpha_0145,pixart_alpha,locked_test,145,445,1350,540445,Taj Mahal with its reflection. detailed charcoal sketch.,World Knowledge,Style & Format,83b00eaf09401e3b588bdae354c9a804e9dfb566ef74d69717e28ea2b9926059
+v54_pixart_alpha_0146,pixart_alpha,locked_test,146,446,18,540446,gravity,Abstract,Basic,d4e3fc7b0477747da28f05c27af9f1ab8e70cd60f729a2813f410fd39eb466ac
+v54_pixart_alpha_0147,pixart_alpha,locked_test,147,447,110,540447,an eagle,Animals,Basic,8003bf4652f88082b200bb93472a21adb41897c42edbed5e5e03db550a96d16e
+v54_pixart_alpha_0148,pixart_alpha,locked_test,148,448,272,540448,"A dignified beaver wearing glasses, a vest, and colorful neck tie. He stands next to a tall stack of books in a library.",Animals,Complex,2923f75ec7dfd4e9c493ccbfff7027c901cd41ac916e8b812a2858c19c7459be
+v54_pixart_alpha_0149,pixart_alpha,locked_test,149,449,394,540449,A punk rock frog in a studded leather jacket shouting into a microphone while standing on a boulder,Animals,Fine-grained Detail,e4354e3b47c5f8064bb46089ed463b44336df31695eb07d7351205a6b1ef219a
+v54_pixart_alpha_0150,pixart_alpha,locked_test,150,450,730,540450,A high resolution photo of a chicken working out in a gym.,Animals,Imagination,076646df3c574c63a19e6205ddbbb7fd0071c54ce38e0fc9dbc70582848931d2
+v54_pixart_alpha_0151,pixart_alpha,locked_test,151,451,867,540451,A robot gives a wombat an orange and a lemur a banana.,Animals,Linguistic Structures,5eff93cf20cdf7d30af162a855c871e1a9a3c92e42d2b378136ed6c62e5a74f1
+v54_pixart_alpha_0152,pixart_alpha,locked_test,152,452,918,540452,"A photo of a frog reading the newspaper named ""Toaday"" written on it. There is a frog printed on the newspaper too.",Animals,Perspective,d8d1fc939800285064ffb5bd110f7435c80202b3134d57b87e86adba9096204c
+v54_pixart_alpha_0153,pixart_alpha,locked_test,153,453,1138,540453,a cat jumping in the air,Animals,Simple Detail,44001bd27df62cb04031e8b56f19fb776b58ef6c511a6e3a9b9e5c12c8a47a81
+v54_pixart_alpha_0154,pixart_alpha,locked_test,154,454,1443,540454,a cartoon of a cow jumping over the moon,Animals,Style & Format,9276743f5c18d29cdf4f29a611c400908e660261cbc9d650af2db31ec30dff7c
+v54_pixart_alpha_0155,pixart_alpha,locked_test,155,455,1550,540455,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. photograph,Animals,Writing & Symbols,59a3909f87b1cdfb60a3938a7e5f924315d04ff97fb9d742b702826a48f150d7
+v54_pixart_alpha_0156,pixart_alpha,locked_test,156,456,130,540456,a sword,Artifacts,Basic,afbd0486cb225f24d18e87a2610ff1f4e12073392555484192b4d153bf127bfc
+v54_pixart_alpha_0157,pixart_alpha,locked_test,157,457,526,540457,a bamboo ladder propped up against an oak tree,Artifacts,Fine-grained Detail,6d3a412709f927efccbfde21b998d0851170b4bc266ca78de3326df1852d8bb1
+v54_pixart_alpha_0158,pixart_alpha,locked_test,158,458,790,540458,a coffee mug floating in the sky,Artifacts,Imagination,b7d006e3a567c6a6c8f76a778f6b76c31f186a425a5bd29fa6551b9acfd0b399
+v54_pixart_alpha_0159,pixart_alpha,locked_test,159,459,1075,540459,a pair of brown suede shoes,Artifacts,Quantity,58f8f2c548f412a4161adc214fb172eaa89c248bed6fcd502dc35d309a3c5c42
+v54_pixart_alpha_0160,pixart_alpha,locked_test,160,460,1214,540460,a wood treehouse in an oak tree,Artifacts,Simple Detail,ac4b4b1135f7e738ef475763887b6d34ba242ad0a8847537be61d40722af9a18
+v54_pixart_alpha_0161,pixart_alpha,locked_test,161,461,1484,540461,a footprint shaped like a peanut,Artifacts,Style & Format,8a001e4fb1563e288c972ed76b75fd6a5b7358a8519a334f19543b09368b549a
+v54_pixart_alpha_0162,pixart_alpha,locked_test,162,462,1631,540462,a series of musical notes on a computer screen,Artifacts,Writing & Symbols,245968a78481425ceb8153c6816938bc7b1c30ae17c93d07dfaa3f1644b292ad
+v54_pixart_alpha_0163,pixart_alpha,locked_test,163,463,1428,540463,a high-quality oil painting of a psychedelic hamster dragon,Arts,Style & Format,50347f963f82a66386d1f7134df222da497d411a56fa04aa96b4fae6e5508e55
+v54_pixart_alpha_0164,pixart_alpha,locked_test,164,464,1278,540464,a green pepper sliced into many pieces,Food & Beverage,Simple Detail,690682830f24efbffba41ee08a968f2d07293d0122814617c5fcac282e762f3b
+v54_pixart_alpha_0165,pixart_alpha,locked_test,165,465,127,540465,a blue metallic sphere,Illustrations,Basic,7fd5c9f06ce5bc099ba4186d62f673e4c7c6c4e6ef3fc38b877ea13e7ac283c5
+v54_pixart_alpha_0166,pixart_alpha,locked_test,166,466,1001,540466,a black background with a large yellow circle and a small red square,Illustrations,Properties & Positioning,b8b24dd5fcf3cfc31ab1e5649d78f034adcc6fb52e5009836ee186eb6874706c
+v54_pixart_alpha_0167,pixart_alpha,locked_test,167,467,1511,540467,a diagram of the solar system,Illustrations,Style & Format,404ac86b370496f16ca6057d24943ad9f8c2b6a764a52a7b5b6396174bb545f4
+v54_pixart_alpha_0168,pixart_alpha,locked_test,168,468,1589,540468,a flag with three vertical stripes,Illustrations,Writing & Symbols,7f76f61565dc790e9d64aded9ab088c6b8b6faf3ea75b99c73ae3b7f70ebf0d7
+v54_pixart_alpha_0169,pixart_alpha,locked_test,169,469,116,540469,a house,Outdoor Scenes,Basic,17c3773b607e12962bc757f7991ebb3202ef8b6faf66d45ad289be2b6a727337
+v54_pixart_alpha_0170,pixart_alpha,locked_test,170,470,482,540470,a cityscape at night with a full moon,Outdoor Scenes,Fine-grained Detail,b82b9686e462cbdf611e839d27d0246dcdc24800eadacd42f3755e2ef6e444a3
+v54_pixart_alpha_0171,pixart_alpha,locked_test,171,471,1125,540471,A red hydrant on the grass,Outdoor Scenes,Simple Detail,b039a51ff49ab866f346ad8d136c92aabc3e13176da6cc3498139aad4c32995a
+v54_pixart_alpha_0172,pixart_alpha,locked_test,172,472,267,540472,a family,People,Basic,0cd0d4aab85992efc771645af9207d6f27fb6fca8afed1555b46c562bdf60dc5
+v54_pixart_alpha_0173,pixart_alpha,locked_test,173,473,382,540473,a woman using a sledgehammer to smash an ice sculpture of a goose,People,Complex,6113ea874de1ab080d858b576ffae1cca82052e3fabff9e0f9918301df50a11d
+v54_pixart_alpha_0174,pixart_alpha,locked_test,174,474,688,540474,a man riding a camel on the beach,People,Fine-grained Detail,588cd0f25c5421564a7134011e2e9e9e52f3716bff1f6c4f15faacdeb4e44a99
+v54_pixart_alpha_0175,pixart_alpha,locked_test,175,475,1090,540475,ten children on a couch,People,Quantity,ede852890124cea6801c915abccdaf6ca2f6715f4615c0455fb378e492ad6206
+v54_pixart_alpha_0176,pixart_alpha,locked_test,176,476,1312,540476,an old man,People,Simple Detail,c71c71ac63ffc5e58dff5a4a3ed8082ce9ac97ce275264d5d1f0bbe2c42c70d5
+v54_pixart_alpha_0177,pixart_alpha,locked_test,177,477,1529,540477,a comic about a girl going to a farm,People,Style & Format,f3e03824892d6af494c8256919c8da424ab12922481770737cf60f72b255597a
+v54_pixart_alpha_0178,pixart_alpha,locked_test,178,478,100,540478,a submarine,Vehicles,Basic,7cf30bb7d64dfb09930ae89a692ef623bda351ee01c11795a7b3d9328a48a63c
+v54_pixart_alpha_0179,pixart_alpha,locked_test,179,479,577,540479,a blue airplane taxiing on a runway with the sun behind it,Vehicles,Fine-grained Detail,2ca195c831c234c344c25baf849cb5a9975b08c8462fcafd3daf1ae2cf4bba67
+v54_pixart_alpha_0180,pixart_alpha,locked_test,180,480,819,540480,a bicycle wheel that is made of red yarn,Vehicles,Imagination,69ba7b469de78538cec08515cec3e24d1b44a198666834b8648b8af87e203121
+v54_pixart_alpha_0181,pixart_alpha,locked_test,181,481,915,540481,Three-quarters front view of a yellow 2017 Corvette coming around a curve in a mountain road and looking over a green valley on a cloudy day.,Vehicles,Perspective,f9d6f5e3fb3026b38cd6a9c91309d7e257ed9285cc2bf9d14569ae605d182b4f
+v54_pixart_alpha_0182,pixart_alpha,locked_test,182,482,1271,540482,an airplane taking off of a runway,Vehicles,Simple Detail,8758a604c4537abad21cfa4765a68c84889aa80819d5f7975b73d30f88b2d19b
+v54_pixart_alpha_0183,pixart_alpha,locked_test,183,483,255,540483,the Great Pyramid,World Knowledge,Basic,3fd5ec76b8cf1afb6f5e1f4def9b177996480957886d553ca4692b4d18c9d15c
+v54_pixart_alpha_0184,pixart_alpha,locked_test,184,484,325,540484,"An anime illustration of Sydney Opera House sitting next to Eiffel tower, under a blue night sky of roiling energy, exploding yellow stars, and radiating swirls of blu",World Knowledge,Complex,da91f3f7065d643171740019dc47e7a68cb58c7fd1fb0aef5c5ea93f1b8aeeef
+v54_pixart_alpha_0185,pixart_alpha,locked_test,185,485,411,540485,A shiny VW van with a cityscape painted on it and parked on grass.,World Knowledge,Fine-grained Detail,3a79240a165075f7514141e1a81139434b60c665533e6b25267461e980168e80
+v54_pixart_alpha_0186,pixart_alpha,locked_test,186,486,746,540486,a impressionistic painting of a scholarly badger reading the Rosetta Stone,World Knowledge,Imagination,322befb75b5827b116dedd67e2feb929183091b84a800c866b8581bc111fe600
+v54_pixart_alpha_0187,pixart_alpha,locked_test,187,487,1191,540487,an Egyptian statue in the desert,World Knowledge,Simple Detail,0015572c696e3e77bff60103fdf5e94648ba6b71ccee0b09a7906e20f8b38599
+v54_pixart_alpha_0188,pixart_alpha,locked_test,188,488,1465,540488,a map of Manhattan,World Knowledge,Style & Format,08980ce178a005b1cbabae47bb509faae8f1d7abdde5d15812162fb5920e95fb
+v54_pixart_alpha_0189,pixart_alpha,locked_test,189,489,45,540489,101,Abstract,Basic,16dc368a89b428b2485484313ba67a3912ca03f2b2b42429174a4f8b3dc84e44
+v54_pixart_alpha_0190,pixart_alpha,locked_test,190,490,99,540490,a cow,Animals,Basic,a3cf2787d70b51af316524d8670b775fc4b6e2f77654fe0d2c86332b5a0c2c9e
+v54_pixart_alpha_0191,pixart_alpha,locked_test,191,491,333,540491,a blue cow is standing next to a tree with red leaves and yellow fruit. the cow is standing in a field with white flowers. impressionistic painting.,Animals,Complex,34e046ca6eb86e5f314f3642a5419383355b3e046efe7fbeaa6343a6e4e15a06
+v54_pixart_alpha_0192,pixart_alpha,locked_test,192,492,537,540492,a snowy owl standing in a grassy field,Animals,Fine-grained Detail,ff492969fcfee079bedb1ca0e05d5011b6e8aaa1d5cbe47250c79e8a9c62f2da
+v54_pixart_alpha_0193,pixart_alpha,locked_test,193,493,798,540493,a yellow tiger with blue stripes,Animals,Imagination,cbdb6c4169bea5bfa0724cffe4f8da7d3db65331edcc7dc10e0ccff89f8a7edd
+v54_pixart_alpha_0194,pixart_alpha,locked_test,194,494,865,540494,"To a squirrel, a dog gives an apple.",Animals,Linguistic Structures,6de8c96d1b4efdc85843db71f7203a7f2ba56638c1d3df815469aac0a457333f
+v54_pixart_alpha_0195,pixart_alpha,locked_test,195,495,919,540495,The frog found itself in the newspaper,Animals,Perspective,5dd7811ff83ca08009b88972bda1d0d76274dfe05bc7f7c86fc4f9cf99221bf0
+v54_pixart_alpha_0196,pixart_alpha,locked_test,196,496,1109,540496,a dolphin in an astronaut suit,Animals,Simple Detail,a0236c9e5580583f88e65a8d36c436c985c0af1c3526c57069926be751ec3289
+v54_pixart_alpha_0197,pixart_alpha,locked_test,197,497,1380,540497,Portrait of a gecko wearing a train conductor’s hat and holding a flag that has a yin-yang symbol on it. Watercolor.,Animals,Style & Format,a9044e361e111b26d0bc26056f6e5a18091d03668baf7f778d24d7b05fade5c2
+v54_pixart_alpha_0198,pixart_alpha,locked_test,198,498,1547,540498,Portrait of a tiger wearing a train conductor's hat and holding a skateboard that has a yin-yang symbol on it. comic book illustration,Animals,Writing & Symbols,bfdb8b8ed8eab499c6bc0d69541fe429cf8fbf311308f70b7557f47f92f999e9
+v54_pixart_alpha_0199,pixart_alpha,locked_test,199,499,139,540499,a handsaw,Artifacts,Basic,1dcba3bf113e0ffff86d9c1bdee92d972ec249beaf92cf7600998d8b0ea72e48
+v54_pixart_alpha_0200,pixart_alpha,locked_test,200,500,510,540500,a large present with a red ribbon,Artifacts,Fine-grained Detail,91bc19900030af0ccada04b73ad34a735c081877e80593c353df6ea523117fa7
+v54_pixart_alpha_0201,pixart_alpha,locked_test,201,501,1050,540501,three green glass bottles,Artifacts,Quantity,6d0008373d2df9931e38b592e6f5886baa23120fa675e05d90b10e17c3edd8d9
+v54_pixart_alpha_0202,pixart_alpha,locked_test,202,502,1292,540502,a yellow fire hydrant in grass,Artifacts,Simple Detail,06eaafe75213f884ebbd8d5ca313eed4889448faea45b60ec846b989ebdc43da
+v54_pixart_alpha_0203,pixart_alpha,locked_test,203,503,1430,540503,a stained glass window of a panda eating bamboo,Artifacts,Style & Format,189c053f2b613590355b657164119ebba3727b1c350010bdf084d72e13badc01
+v54_pixart_alpha_0204,pixart_alpha,locked_test,204,504,1615,540504,a laptop screen showing a bunch of photographs,Artifacts,Writing & Symbols,3a93d5dd6fad25ae3585fab0ab63aaf0111bf62fbe74fdbaffd84d629791c451
+v54_pixart_alpha_0205,pixart_alpha,locked_test,205,505,1416,540505,a dutch baroque painting of a horse in a field of flowers,Arts,Style & Format,ce60b4d1f290c841edc967ea21986e9070eb688fc83d670273553dd3c7508425
+v54_pixart_alpha_0206,pixart_alpha,locked_test,206,506,1233,540506,a roast turkey on the table,Food & Beverage,Simple Detail,da5e60183242b7c8f6ec126ba748bdc46339953a6c23e9b1662bf7f5b300a6f7
+v54_pixart_alpha_0207,pixart_alpha,locked_test,207,507,119,540507,a circle,Illustrations,Basic,0db88fe787dc50e3a3192ad7e44716ebd55b76f3ee22a28a65076d5a35d98902
+v54_pixart_alpha_0208,pixart_alpha,locked_test,208,508,986,540508,a red cube on top of a blue cube,Illustrations,Properties & Positioning,708a73cb192c54ed9ad60dd81f67b5a84347fd2c2e6fed3c0f21161292818a8e
+v54_pixart_alpha_0209,pixart_alpha,locked_test,209,509,1505,540509,graffiti of a funny dog on a street wall,Illustrations,Style & Format,60db2d8678ce7297297af87806d3fb709148911e0650f5a63de5ca8a07962ada
+v54_pixart_alpha_0210,pixart_alpha,locked_test,210,510,1563,540510,"the letters P A X forming a very simple outline of an elephant's shape. the elephant is facing left. vector art, orange logo.",Illustrations,Writing & Symbols,ed55f5e0914ab04c1bb56bd188e80afb9607b868eeaf70c2a6a41d87fc0be0ae
+v54_pixart_alpha_0211,pixart_alpha,locked_test,211,511,78,540511,a sunset,Outdoor Scenes,Basic,086c30b6f70a6e1c3d893782abb95e01bd034562c82a4485245928ab1cb9fa08
+v54_pixart_alpha_0212,pixart_alpha,locked_test,212,512,648,540512,a marina with a herd of dolphins playing in it,Outdoor Scenes,Fine-grained Detail,7a6e32b492ecd078024a9fdd2d2b7f4d58e4baa03496577c4fbac0c547923589
+v54_pixart_alpha_0213,pixart_alpha,locked_test,213,513,1127,540513,A small house in the wilderness,Outdoor Scenes,Simple Detail,f03dab679ffa8cd107030b8bf356177fa3c3de9456a6fc95052b51bb659bd528
+v54_pixart_alpha_0214,pixart_alpha,locked_test,214,514,265,540514,a boy,People,Basic,a078fa225fae02e16d355fcda5a4ce5aa4a14b504fa1aa0ac0e63e9f929b8f75
+v54_pixart_alpha_0215,pixart_alpha,locked_test,215,515,328,540515,Greek statue of a man comforting a cat. The cat has a big head. The man looks angry.,People,Complex,be789f990a397b8d60b135da31858bcc49de1442582e15ba79535f9d31d6ca1c
+v54_pixart_alpha_0216,pixart_alpha,locked_test,216,516,658,540516,an elderly woman with straight hair and metal-rimmed glasses,People,Fine-grained Detail,b6b1da8f86854a82cb489d3b55227cc00f10df38b778e213f0f7314746d62f4b
+v54_pixart_alpha_0217,pixart_alpha,locked_test,217,517,1094,540517,a family of four posing at the Grand Canyon,People,Quantity,1208232bd9428f067ce2463ac4e7998442afe6949bfe2ea8eb72481139bad78d
+v54_pixart_alpha_0218,pixart_alpha,locked_test,218,518,1328,540518,a frustrated child,People,Simple Detail,ff182ff800fbadb53cfa2d415e6b664ec13110e145938b6be84a62ae8ecbb826
+v54_pixart_alpha_0219,pixart_alpha,locked_test,219,519,1525,540519,a painting of a man standing under a tree,People,Style & Format,8c502ccfe09f4b459cd9422ed0b88592eb83b04227bfc202eedeab47bcd6ca7f
+v54_pixart_alpha_0220,pixart_alpha,locked_test,220,520,205,540520,a pick-up truck,Vehicles,Basic,d92596df023bf5bb9027e587461a475825fcc98b546e7018f344c83e344f10b2
+v54_pixart_alpha_0221,pixart_alpha,locked_test,221,521,494,540521,a sunken ship at the bottom of the ocean,Vehicles,Fine-grained Detail,0f3154abc5b60e17ddaf72eae71dc5f3bf7330648af007900f8b2cb768dd73be
+v54_pixart_alpha_0222,pixart_alpha,locked_test,222,522,732,540522,a yellow dump truck filled with soccer balls driving in a coral reef. a blue whale looms in the background.,Vehicles,Imagination,c32892ef104a7711ca5a8cebd6c7cff833040b73d2d3e9e56033e7fc27e97b1b
+v54_pixart_alpha_0223,pixart_alpha,locked_test,223,523,1154,540523,a blue sports car on the road,Vehicles,Simple Detail,045feb7d4bd27a2c891d8298c48480aab36072ca026c5810c640ec62c423dc52
+v54_pixart_alpha_0224,pixart_alpha,locked_test,224,524,155,540524,the Eiffel Tower,World Knowledge,Basic,7514e5622e5e798451f21dbbd8ddf2f751ca645a48a0f7dc49fe122db9735ed9
+v54_pixart_alpha_0225,pixart_alpha,locked_test,225,525,308,540525,"a portrait of a statue of the Egyptian god Anubis wearing aviator goggles, white t-shirt and leather jacket. the skyline of Los Angeles at night can be seen in the background.",World Knowledge,Complex,5c4b932c0b3da101c7d9b6cf699344cdc3c9f05aafcf6beb9624598373d10153
+v54_pixart_alpha_0226,pixart_alpha,locked_test,226,526,418,540526,A map of the United States made out of sushi on the table.,World Knowledge,Fine-grained Detail,99a5b61973fedef45e1719ab368fe9ee367f116432e5737d2ef2efb8eb12d0a3
+v54_pixart_alpha_0227,pixart_alpha,locked_test,227,527,1174,540527,a canal in Venice,World Knowledge,Simple Detail,d9555a7f13d65ff8794b639c279bd281ec9540f483f9509ce8bf1d2cbae13554
+v54_pixart_alpha_0228,pixart_alpha,locked_test,228,528,1384,540528,A photo of an Athenian vase with a painting of pandas playing soccer in the style of Egyptian hieroglyphics,World Knowledge,Style & Format,e24c2357e58a9ce14922b49d7aefbae678b59ebab16d6ced85e5c28f0c2eae16
+v54_pixart_alpha_0229,pixart_alpha,locked_test,229,529,27,540529,feeling,Abstract,Basic,1e8abffb973c275e041eddbe542c020d1e4f4098509018ed4e27f7879d97cbe0
+v54_pixart_alpha_0230,pixart_alpha,locked_test,230,530,184,540530,a Stegasaurus,Animals,Basic,dfbf52e60fa683a75933144d13fe971e6f697cbfdf3e41333efe35455f036004
+v54_pixart_alpha_0231,pixart_alpha,locked_test,231,531,348,540531,a cream-colored labradoodle wearing glasses and black beret teaching calculus at a blackboard,Animals,Complex,8904630d7b0ac74f20125c5e5b47c10707d2c13ee01dad6ea025df80f87bce8d
+v54_pixart_alpha_0232,pixart_alpha,locked_test,232,532,431,540532,a panda bear playing ping pong using a blue paddle against an ostrich using a red paddle,Animals,Fine-grained Detail,909c1b3f9c91920e97b384129f0f0a30f8ace51153413b466b66d1c96d355290
+v54_pixart_alpha_0233,pixart_alpha,locked_test,233,533,766,540533,corgi pizza,Animals,Imagination,057b6bb4093d6ff164a3c60202a95e72e3156e6984184f9166e9f0f6cad67fe6
+v54_pixart_alpha_0234,pixart_alpha,locked_test,234,534,856,540534,A dog gives an apple to a squirrel,Animals,Linguistic Structures,c3c552b9c86754f61b33d1143ffee9a0a9e0397c99ada16bd9fe8dbdda68c300
+v54_pixart_alpha_0235,pixart_alpha,locked_test,235,535,942,540535,a macro photograph of brain coral,Animals,Perspective,373af56e2b57e109cc2561184300bda88a230752e5bfd193e628a163013a3783
+v54_pixart_alpha_0236,pixart_alpha,locked_test,236,536,1260,540536,a squirrell driving a toy car,Animals,Simple Detail,4f195fcfdb24ad95bf1f6be5a423a4f5ea7dcb3e05228c857dc91853878f3042
+v54_pixart_alpha_0237,pixart_alpha,locked_test,237,537,1475,540537,a horse in a field in Minecraft style,Animals,Style & Format,229f25d7f368678ec690111457c253680b64d0f44c556ab284d3357451084bc5
+v54_pixart_alpha_0238,pixart_alpha,locked_test,238,538,198,540538,a large open book,Artifacts,Basic,fa90d5ce02455f4e9290dca11f209a687e284ccaa9ac29d015e241cd839f2925
+v54_pixart_alpha_0239,pixart_alpha,locked_test,239,539,629,540539,a tuba with red flowers protruding from its bell,Artifacts,Fine-grained Detail,b4a457e70da1f7c5fc79165d16055c501cd9f418770c9e387ae3e9a75e764b91
+v54_pixart_alpha_0240,pixart_alpha,locked_test,240,540,1065,540540,an antique chest with three drawers,Artifacts,Quantity,0b11b129ad369d817a02113e0adcf73fdc64dc25f8baf53df3890f8f1c137a29
+v54_pixart_alpha_0241,pixart_alpha,locked_test,241,541,1248,540541,a compass next to a piece of fruit,Artifacts,Simple Detail,e3d69ccaa378f1352b5c698aefc8388b95ee6daff66f82015b5cc71fa713cbea
+v54_pixart_alpha_0242,pixart_alpha,locked_test,242,542,1624,540542,the word 'START' on a blue t-shirt,Artifacts,Writing & Symbols,a1b7e96c6375cabffa71a5c3a9b7b15869331951ce9a19ae0ff4215bdd5b89f2
+v54_pixart_alpha_0243,pixart_alpha,locked_test,243,543,1427,540543,an oil painting of a hamster dragon,Arts,Style & Format,6c8008bb8bdf2d628194aa035dd7850a0bd572c3adbb14fe7f984af899fe44a9
+v54_pixart_alpha_0244,pixart_alpha,locked_test,244,544,1223,540544,a bottle of red wine,Food & Beverage,Simple Detail,b65a7f64135074f119a90e2746eaacdbaf2dc4285e5498f7258fdecdc3cade12
+v54_pixart_alpha_0245,pixart_alpha,locked_test,245,545,120,540545,a red circle,Illustrations,Basic,a1e4a280d27cad5b1aa05b230031f649a0ef0b265df51db178bcf44ccd129fd0
+v54_pixart_alpha_0246,pixart_alpha,locked_test,246,546,990,540546,a red box to the right of a green sphere,Illustrations,Properties & Positioning,83022f28799d573ae801d679fbc82f5d717bf4cbab110ade0dacbd2fe834a7ab
+v54_pixart_alpha_0247,pixart_alpha,locked_test,247,547,1477,540547,a drawing of a hammer,Illustrations,Style & Format,bbd344a114c24871e651f12c059d244a5fe3426f86798315e16772a0b1fee168
+v54_pixart_alpha_0248,pixart_alpha,locked_test,248,548,1618,540548,the words 'KEEP OFF THE GRASS',Illustrations,Writing & Symbols,784295bd0a25e28ba2421210ba27cd3b8ae66f7fcfbc5229dc98ec538f4055cd
+v54_pixart_alpha_0249,pixart_alpha,locked_test,249,549,217,540549,a tidal wave,Outdoor Scenes,Basic,6423b2a755a132c24830da299fe0ba65a732acf9041d9c3667b782ff921f897d
+v54_pixart_alpha_0250,pixart_alpha,locked_test,250,550,571,540550,a tornado passing over a corn field,Outdoor Scenes,Fine-grained Detail,49862621283cb1b755e9d0906cc55b18cfbf53f372a4865974f6b32d252c5c71
+v54_pixart_alpha_0251,pixart_alpha,locked_test,251,551,1116,540551,a horse in a field of flowers,Outdoor Scenes,Simple Detail,1315f48df3197877bf23741ee32edacb89b982309c664cf58667c85a14685ed4
+v54_pixart_alpha_0252,pixart_alpha,locked_test,252,552,55,540552,a handpalm,People,Basic,abd6e4fe6582eeba601c9b4caf386d1912ed978249fdd9ec8bb5d635a37ad3c6
+v54_pixart_alpha_0253,pixart_alpha,locked_test,253,553,372,540553,a woman with long hair next to a luminescent bird,People,Complex,dfb9c60eee172ab26c41ada05b34682e7c49f3125a674b7aefd4e24dc30b7a13
+v54_pixart_alpha_0254,pixart_alpha,locked_test,254,554,669,540554,a witch riding a broom,People,Fine-grained Detail,6eba501976723468a8ecdfd79cb547ef2adb073c02946419bebe6daf11fdeb12
+v54_pixart_alpha_0255,pixart_alpha,locked_test,255,555,1020,540555,several people putting their hands on a basketball,People,Quantity,a06aa16892d0ba8c84aa7733f2e38cdc8cd760f59137208d38c5a16ae0adc951
+v54_pixart_alpha_0256,pixart_alpha,locked_test,256,556,1326,540556,a pumpkin on a man's head,People,Simple Detail,ccb7341a35c492e9f9fe72d7d074de4b1600fc209e0ae782f0b89a7aee69e80b
+v54_pixart_alpha_0257,pixart_alpha,locked_test,257,557,1532,540557,a comic about a father and a son playing tennis,People,Style & Format,81a438703addd919309988aab382e4f3d75b05656b54a71f68ca5fb4012487d8
+v54_pixart_alpha_0258,pixart_alpha,locked_test,258,558,557,540558,a old-time car with a large front grille,Vehicles,Fine-grained Detail,8a8fb3a0a993e150ba975e93311b14184a34d13d20a7d39f376d032d3052a8d5
+v54_pixart_alpha_0259,pixart_alpha,locked_test,259,559,60,540559,A Vietnam map,World Knowledge,Basic,66b5495c03102143d0014a1117f01ef18f025565af07b8806078cdc6b9074b23
+v54_pixart_alpha_0260,pixart_alpha,locked_test,260,560,383,540560,a painting of the mona lisa on a white wall,World Knowledge,Complex,f4c397d5c5273f1374e6a270427c3a354dd8a20c356c7707118ee5865f6ebbd3
+v54_pixart_alpha_0261,pixart_alpha,locked_test,261,561,582,540561,a kachina doll with feathers on its head and wearing a white dress and brown boots.,World Knowledge,Fine-grained Detail,1cdbf014141bcd70a8f7f367a507839814d2f22053c1a96d61d9027219a24e10
+v54_pixart_alpha_0262,pixart_alpha,locked_test,262,562,1281,540562,Times Square during the day,World Knowledge,Simple Detail,306cf662314444e4d6150287427f17b8e5dfbc3bceea553bf592777828bddff3
+v54_pixart_alpha_0263,pixart_alpha,locked_test,263,563,1423,540563,an abstract painting of the Sydney Opera House,World Knowledge,Style & Format,b00ffd13b68b484dde1f98723aa675f9dc883bfbcc8fd32d8b09e359a224515f
+v54_pixart_alpha_0264,pixart_alpha,locked_test,264,564,33,540564,infinity,Abstract,Basic,d79987051a2552ac1895e06b97d12d8cfe5924872f61dba59c15552bcc832f9e
+v54_pixart_alpha_0265,pixart_alpha,locked_test,265,565,54,540565,a shiba inu,Animals,Basic,db0196b2d64e0879ed45cc7279fa75155a451b43fcbb29ec1c797b2f4a2ad0e9
+v54_pixart_alpha_0266,pixart_alpha,locked_test,266,566,350,540566,a cat patting a crystal ball with the number 7 written on it in black marker,Animals,Complex,975a974ccc2434d83c10070ba87e7aa5b1dc2fba64690a31b42cbc69312a4323
+v54_pixart_alpha_0267,pixart_alpha,locked_test,267,567,536,540567,a great gray owl with a mouse in its beak,Animals,Fine-grained Detail,14880b7e116a9b44c2c1cb3363f938b7b4335b56fd9621973be24d53df24662b
+v54_pixart_alpha_0268,pixart_alpha,locked_test,268,568,714,540568,A giant cobra snake made from sushi,Animals,Imagination,9e97080cc73bc668e5d5d041eff0ba80f8e3eaa53aa1e979baf8665f1941344e
+v54_pixart_alpha_0269,pixart_alpha,locked_test,269,569,888,540569,"The dog chased the cat, which ran up a tree. It waited at the top.",Animals,Linguistic Structures,50538e4a69ae262218368295bdbca199758bcd0ecea4932c4e028839ec2b65df
+v54_pixart_alpha_0270,pixart_alpha,locked_test,270,570,923,540570,"A close-up of two beetles wearing karate uniforms and fighting, jumping over a waterfall.",Animals,Perspective,08f4a99e44e2ce1bbe885be34433a2cf2c5dd07344e4b5b2619a4a255b525af9
+v54_pixart_alpha_0271,pixart_alpha,locked_test,271,571,1198,540571,a pig in a forest,Animals,Simple Detail,c3f107879ad4229de4e8673c78bc49c99fe802e0e24a49b24e4d69da984b42a4
+v54_pixart_alpha_0272,pixart_alpha,locked_test,272,572,1354,540572,A photo of a dragonfly made of water.,Animals,Style & Format,08d1c49974296303e8964325186bb055eec0bf852eee45d41b931b30480b4533
+v54_pixart_alpha_0273,pixart_alpha,locked_test,273,573,172,540573,matching socks,Artifacts,Basic,5f68a8dd67616f2dc649fa6e02cfec51e229a6ab17e801ba45db331f26488374
+v54_pixart_alpha_0274,pixart_alpha,locked_test,274,574,518,540574,matching socks with cute cats on them,Artifacts,Fine-grained Detail,acd4479a5703cd1dec24cea4a53ca1f18ea3e45ade50eda911e8fe3cc26ac5ae
+v54_pixart_alpha_0275,pixart_alpha,locked_test,275,575,1028,540575,two chairs,Artifacts,Quantity,d35b16dcdc66900ab1ce058798aa8328b33e26a98fb81ab393f12c882e9a41bf
+v54_pixart_alpha_0276,pixart_alpha,locked_test,276,576,1215,540576,a metal treehouse in an oak tree,Artifacts,Simple Detail,88b2bee11961fddb17095b40a6a76caf981044423169d8918c69c07fa61d5a3b
+v54_pixart_alpha_0277,pixart_alpha,locked_test,277,577,1593,540577,a yellow wall with the word KA-BOOM on it,Artifacts,Writing & Symbols,2c33cfa6302ea0c12a6828da8434dc6d0c1046a2d5b80dd3e45e79c27e4564b6
+v54_pixart_alpha_0278,pixart_alpha,locked_test,278,578,1426,540578,a surrealist dream-like oil painting by salvador dalí of a cat playing checkers,Arts,Style & Format,6d7ab8fbfbaf955cf914c6351d2a9f6a6573c289714280e5040f070cf0cd27ad
+v54_pixart_alpha_0279,pixart_alpha,locked_test,279,579,1275,540579,a pitcher of orange juice,Food & Beverage,Simple Detail,b70e42d7db07955aced14668be7e325ede720c48e87e32bf2e5fcc12b9761d30
+v54_pixart_alpha_0280,pixart_alpha,locked_test,280,580,81,540580,a red cube,Illustrations,Basic,9f967626aad3681265acae6ac6a6a2d349237425eb02f3b3328e403006e1b905
+v54_pixart_alpha_0281,pixart_alpha,locked_test,281,581,998,540581,a white background with a large blue circle,Illustrations,Properties & Positioning,8f3f6da836f4b5b461450e2eb1a127b4ff12ac4b033aa563a05a413c40077375
+v54_pixart_alpha_0282,pixart_alpha,locked_test,282,582,1503,540582,a thumbnail image of a horse and cart,Illustrations,Style & Format,daacc0eda580454bc40debcf460bbbefed168bf9ca2db031081d98703d39f973
+v54_pixart_alpha_0283,pixart_alpha,locked_test,283,583,1569,540583,"The saying ""BE EXCELLENT TO EACH OTHER"" written with carved letters on driftwood.",Illustrations,Writing & Symbols,17460e35cc36a51349dcba5084eef86edcbfc884d0ced88a2c276c952023d2ff
+v54_pixart_alpha_0284,pixart_alpha,locked_test,284,584,251,540584,a windmill,Outdoor Scenes,Basic,42c7732a4e2f332aab992ac258ea8cf6d0ff012f4b7daacc3dfdeaf9f85dfef9
+v54_pixart_alpha_0285,pixart_alpha,locked_test,285,585,433,540585,"a photograph of sand with a bucket, lots of scattered shells but no sandpipers",Outdoor Scenes,Fine-grained Detail,e4f221d53fe84b117cc755b1ca0daea2be072e1ba52b86e251b673bb233a6013
+v54_pixart_alpha_0286,pixart_alpha,locked_test,286,586,1179,540586,a photograph of a house on a mountain,Outdoor Scenes,Simple Detail,fc22a0f91371a226587b3d57fedf16e7534a06ce4f48366aea2650b1bcd76c53
+v54_pixart_alpha_0287,pixart_alpha,locked_test,287,587,379,540587,a young woman with glasses reading a thick book at a mahogany desk,People,Complex,f11022b367123335a1f4b95c37943c127fbaebaf9cd74a9e65bc2d4489250de1
+v54_pixart_alpha_0288,pixart_alpha,locked_test,288,588,679,540588,a child in the air while jumping on a trampoline,People,Fine-grained Detail,abb5fc1556286f934c332d09a92f5834855e38ec6a08acc1791d60184adb6cd2
+v54_pixart_alpha_0289,pixart_alpha,locked_test,289,589,1088,540589,one child on a couch,People,Quantity,9a91d0519a54160df8c34d6dc42af7d672f36fb5a1bb66b9e27c84e9432f35b4
+v54_pixart_alpha_0290,pixart_alpha,locked_test,290,590,1314,540590,a boy going to school,People,Simple Detail,09c27857e5352c3fda85a61ddf535d464e51d21bd2262e133e5d9a90edbfe704
+v54_pixart_alpha_0291,pixart_alpha,locked_test,291,591,1438,540591,a drawing of a bust of homer,People,Style & Format,40ef19ee2fe7a6302abbec397135a5e7fe1a68dc04e5ea79cc954b586d69d45d
+v54_pixart_alpha_0292,pixart_alpha,locked_test,292,592,597,540592,a rusty red pickup truck with white wheel rims,Vehicles,Fine-grained Detail,e6702e2d97c768d79ce97c010deb4fe956c9b8dfbb16363864f082a580ccab9a
+v54_pixart_alpha_0293,pixart_alpha,locked_test,293,593,72,540593,the Sydney Opera House,World Knowledge,Basic,2259e4869c77feec1ce7682169305778548e4915bfc65757261af55390d4547f
+v54_pixart_alpha_0294,pixart_alpha,locked_test,294,594,305,540594,a portrait of a statue of anubis with a crown and wearing a yellow t-shirt that has a space shuttle drawn on it,World Knowledge,Complex,53cfb5467aa5bc3bf09a4e9cab46505371b3fccd0808d8551bb6d387d9957824
+v54_pixart_alpha_0295,pixart_alpha,locked_test,295,595,591,540595,a traffic jam at Times Square,World Knowledge,Fine-grained Detail,327b60bc7e382fb836a9eb41721b7feb15dc2aa22db5293028b20e5385436294
+v54_pixart_alpha_0296,pixart_alpha,locked_test,296,596,1141,540596,a sunset behind the grand canyon,World Knowledge,Simple Detail,5a606f43ad7eabe7207a2a2736562de10e1e4da360237c408e2e83ae0f721a30
+v54_pixart_alpha_0297,pixart_alpha,locked_test,297,597,1336,540597,Downtown Seattle at sunrise. detailed ink wash.,World Knowledge,Style & Format,73f3f369d39ca84155079857311621b6b2c34843ab7ee55d040f83987b5de94b
+v54_pixart_alpha_0298,pixart_alpha,locked_test,298,598,10,540598,fire,Abstract,Basic,dc9f28b12dd1818ee42ffc92ecb940386214598837348d30d3c6c0b7b57e34c9
+v54_pixart_alpha_0299,pixart_alpha,locked_test,299,599,207,540599,a goat,Animals,Basic,0b4c4d126e76c1ea8cf169478cb0186cbe173caf5ced1e34138bc354162b4d80

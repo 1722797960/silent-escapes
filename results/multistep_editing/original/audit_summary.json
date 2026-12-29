@@ -1,0 +1,96 @@
+{
+  "acceptance_passed": true,
+  "artifacts": {
+    "audit_rows_sha256": "20fb91bfa1a0e8345651a7f3636b47fb2e93d939e76b48143d233199222871eb",
+    "config_sha256": "2bb43cf1cbe47ce0ca1b2e0d7cc54d392b562620ab40341ebe81141a0f8310f1",
+    "pixel_rows_sha256": "2b01cee8493ee2413eb4513eeb8e93c3055134c7727ea23008a4a0ab464062a6",
+    "script_sha256": "f38e9abedfb08b275e09b023679ce7af4a43042bc9cb2b63e8e93e1164b1aa37",
+    "sign_rows_sha256": "59cf7436e3ae3cbbadfcea9ab13ce6034e4371790eb4536f218de6b0b48553ac",
+    "wam_rows_sha256": "afe9b764999af5966a29a73984a6279909c2bcdd4b334321df1dac83b3de7c01"
+  },
+  "broken_discontinuity": 800,
+  "broken_valid_manifests": 800,
+  "engineering_failures": 0,
+  "failure_case_ids": [],
+  "full_valid_manifests": 800,
+  "per_condition": {
+    "crop_crop": {
+      "broken_policy_verdicts": {
+        "discontinuity": 200
+      },
+      "evidence_states": {
+        "message-detected": 187,
+        "signal-suppressed": 4,
+        "silent-other": 9
+      },
+      "full_policy_verdicts": {
+        "integrity-clash": 187,
+        "review-signal-suppression": 4,
+        "silent-other": 9
+      },
+      "message_escapes": 13,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 5.440092820663267e-15,
+      "same_scope_median_projection_iou": 0.9888919630305387
+    },
+    "crop_inpaint": {
+      "broken_policy_verdicts": {
+        "discontinuity": 200
+      },
+      "evidence_states": {
+        "message-detected": 1,
+        "signal-suppressed": 199
+      },
+      "full_policy_verdicts": {
+        "integrity-clash": 1,
+        "review-signal-suppression": 199
+      },
+      "message_escapes": 199,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 4.9960036108132044e-15,
+      "same_scope_median_projection_iou": 0.9872119416262748
+    },
+    "crop_resize": {
+      "broken_policy_verdicts": {
+        "discontinuity": 200
+      },
+      "evidence_states": {
+        "message-detected": 185,
+        "signal-suppressed": 3,
+        "silent-other": 12
+      },
+      "full_policy_verdicts": {
+        "integrity-clash": 185,
+        "review-signal-suppression": 3,
+        "silent-other": 12
+      },
+      "message_escapes": 15,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 4.9960036108132044e-15,
+      "same_scope_median_projection_iou": 0.9841464545915126
+    },
+    "inpaint_crop": {
+      "broken_policy_verdicts": {
+        "discontinuity": 200
+      },
+      "evidence_states": {
+        "message-detected": 1,
+        "signal-suppressed": 199
+      },
+      "full_policy_verdicts": {
+        "integrity-clash": 1,
+        "review-signal-suppression": 199
+      },
+      "message_escapes": 199,
+      "n": 200,
+      "same_scope_max_retention_abs_delta": 4.9960036108132044e-15,
+      "same_scope_median_projection_iou": 0.9872119416262748
+    }
+  },
+  "records": 800,
+  "same_scope_evidence_mismatches": 0,
+  "same_scope_max_retention_abs_delta": 5.440092820663267e-15,
+  "same_scope_min_projection_iou": 0.84,
+  "schema": "v49-stage3-multistep-audit-1",
+  "source_mask_evidence_mismatches": 0
+}

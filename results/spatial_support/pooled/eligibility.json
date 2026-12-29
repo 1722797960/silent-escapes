@@ -1,0 +1,26 @@
+{
+  "crop_eligible": 593,
+  "support_eligible": {
+    "subject_region": 594,
+    "compact_equal_area": 594,
+    "fullframe_native": 599,
+    "fullframe_integer_energy_matched": 585
+  },
+  "joint_with_subject": {
+    "subject_region": 594,
+    "compact_equal_area": 590,
+    "fullframe_native": 594,
+    "fullframe_integer_energy_matched": 583
+  },
+  "eligibility_changes": {
+    "original_sdxl_0046": [
+      23,
+      25
+    ]
+  },
+  "locked_bit_count_changes": 0,
+  "energy_error_distribution": {
+    "0": 476,
+    "1": 124
+  }
+}

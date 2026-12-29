@@ -1,0 +1,6 @@
+cohort,denominator,review_001_030,review_005_050,review_020_070
+SDXL,734,605,670,711
+PixArt,904,777,836,886
+Mask-aware,896,781,838,883
+Mild,800,4,5,6
+Heavy,200,54,68,75

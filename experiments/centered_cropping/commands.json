@@ -1,0 +1,12 @@
+{
+  "audit_region": "src/verification/audit_region.py",
+  "embed_region": "src/watermarking/embed_region.py",
+  "plot_regional": "src/visualization/plot_regional.py",
+  "provenance_centered_cache": "src/provenance/provenance_centered_cache.py",
+  "provenance_centered_core": "src/provenance/provenance_centered_core.py",
+  "provenance_centered_features": "src/provenance/provenance_centered_features.py",
+  "provenance_centered_verified": "src/provenance/provenance_centered_verified.py",
+  "provenance_sdxl_analysis": "src/provenance/provenance_sdxl_analysis.py",
+  "regional": "src/watermarking/regional.py",
+  "run_region_pipeline": "src/watermarking/run_region_pipeline.py"
+}

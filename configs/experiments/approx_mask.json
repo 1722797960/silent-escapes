@@ -1,0 +1,56 @@
+{
+  "experiment_id": "v54_approx_mask_v1",
+  "frozen_on": "2026-12-01",
+  "inputs": {
+    "stage9_config": "configs/verification.json",
+    "source_manifest": "datasets/prompts/extension_manifest.csv",
+    "regional_wam_dir": "artifacts/watermarked_images/extension",
+    "mask_dir": "datasets/masks/extension",
+    "exact_inpainting_dir": "artifacts/edited_images/inpainting/locked_test",
+    "source_detector_cache": "artifacts/detector_outputs/holdout/locked_test/source_regional_wam",
+    "exact_detector_cache": "artifacts/detector_outputs/holdout/locked_test/exact_mask_lama_inpainting",
+    "old_audit_rows": "results/inpainting/original_mask_variants/audit_rows.jsonl",
+    "old_eligibility_rows": "results/centered_cropping/verified_sdxl/rows.jsonl"
+  },
+  "output_root": "artifacts/edited_images/approximate",
+  "cohort": {
+    "split": "locked_test",
+    "extension_sources": 400,
+    "original_sources": 200,
+    "calibration_sources_excluded": 200
+  },
+  "conditions": {
+    "exact": true,
+    "dilation_radii_px": [2, 4, 8, 16],
+    "erosion_radii_px": [2, 4, 8, 16],
+    "translation_fractions": [0.05, 0.10, 0.15],
+    "translation_directions": ["up", "down", "left", "right"],
+    "translation_rounding": "nearest_integer_pixels",
+    "morphology_structuring_element": "disk"
+  },
+  "models": {
+    "lama_source": "third_party/lama",
+    "lama_commit": "786f5936b27fb3dacd2b1ad799e4de968ea697e7",
+    "lama_model_dir": "models/lama",
+    "lama_checkpoint": "models/lama/models/best.ckpt",
+    "lama_checkpoint_sha256": "fccb7adffd53ec0974ee5503c3731c2c2f1e7e07856fd9228cdcc0b46fd5d423",
+    "wam_checkpoint": "models/wam/wam_mit.pth",
+    "wam_checkpoint_sha256": "90ef232384e023bd63245eb0c131abd69d2afc7b8f17a71ccedceb542bf009e2",
+    "wam_params": "models/wam/params.json",
+    "wam_params_sha256": "d133a504d126b56b3e980add9fc014d718e3635a0f5740d8d6dc3190007fb476"
+  },
+  "decision": {
+    "payload_bits": 32,
+    "required_matches": 24,
+    "region_retention": 1.0,
+    "regional_probability_threshold": 0.5,
+    "review_states": ["SIGNAL-SUPPRESSED"]
+  },
+  "statistics": {
+    "independent_unit": "source_image",
+    "bootstrap_resamples": 2000,
+    "random_seed": 5481,
+    "report_original_extension_pooled": true,
+    "report_by_generator": true
+  }
+}

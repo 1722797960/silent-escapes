@@ -1,0 +1,5 @@
+condition,n,message_escapes,message_escape_rate_pct,message_escape_ci95_low_pct,message_escape_ci95_high_pct,evidence_reviews,evidence_review_rate_pct,evidence_review_ci95_low_pct,evidence_review_ci95_high_pct,silent_other,silent_other_rate_pct,full_valid_manifests,broken_valid_manifests,broken_discontinuity,median_projection_iou,max_retention_abs_delta
+crop_crop,200,13,6.5,3.838,10.802,4,2.0,0.78,5.029,9,4.5,200,200,200,0.988892,0.0
+crop_inpaint,200,199,99.5,97.223,99.912,199,99.5,97.223,99.912,0,0.0,200,200,200,0.987212,0.0
+crop_resize,200,15,7.5,4.597,12.004,3,1.5,0.511,4.317,12,6.0,200,200,200,0.984146,0.0
+inpaint_crop,200,199,99.5,97.223,99.912,199,99.5,97.223,99.912,0,0.0,200,200,200,0.987212,0.0

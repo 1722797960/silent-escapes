@@ -1,0 +1,11 @@
+{
+  "audit": "v54_pooled_crop_summary_audit_v1",
+  "centered_case_count": 5400,
+  "check_count": 2670,
+  "position_case_count_with_mask_aware": 37800,
+  "qualified_source_count": 593,
+  "script_sha256": "af2ea12564374e574ed572a1f2d48bcfd39d935db7a2c9a3038d19aa5f9e6dce",
+  "source_count": 600,
+  "status": "pass",
+  "summary_sha256": "36bf5c3383b24e8bac9b44cb21a096661c6bd3c226067f67eb69b314d7a2e6d4"
+}

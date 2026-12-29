@@ -1,0 +1,87 @@
+{
+  "experiment_id": "v54_holdout_v1",
+  "frozen_on": "2026-11-30",
+  "prompt_source": "nateraw/parti-prompts",
+  "prompt_sampling_seed": 5400,
+  "generation_seed_base": 540000,
+  "exclude_prompt_tables": [
+    "datasets/prompts/original_first.tsv",
+    "datasets/prompts/original_additions.tsv"
+  ],
+  "cohorts": {
+    "sdxl": {
+      "calibration": 100,
+      "locked_test": 200
+    },
+    "pixart_alpha": {
+      "calibration": 100,
+      "locked_test": 200
+    }
+  },
+  "prompt_pairing": "disjoint_across_generators_and_splits",
+  "sdxl": {
+    "model": "stabilityai/stable-diffusion-xl-base-1.0",
+    "width": 1024,
+    "height": 1024,
+    "num_inference_steps": 50,
+    "guidance_scale": 5.0,
+    "add_watermarker": false
+  },
+  "pixart_alpha": {
+    "model": "PixArt-alpha/PixArt-XL-2-1024-MS",
+    "local_transformer": "models/pixart_alpha/transformer_fp16",
+    "local_vae": "models/pixart_alpha/vae_fp16",
+    "local_text_encoder": "models/pixart_alpha/t5_fp16",
+    "width": 1024,
+    "height": 1024,
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5
+  },
+  "watermark_and_provenance": {
+    "localized_watermark": "WAM",
+    "payload_bits": 32,
+    "mask_model": "SAM ViT-B",
+    "mask_min_area_fraction": 0.02,
+    "mask_max_area_fraction": 0.60,
+    "signed_mask_grid": [64, 64],
+    "c2pa_specification": "2.4",
+    "c2pa_python": "0.37.10"
+  },
+  "evaluation_conditions": {
+    "eligibility": [
+      "localized_watermarked_source"
+    ],
+    "clean_negative": [
+      "unwatermarked_source"
+    ],
+    "mild_benign": [
+      "identity_resave",
+      "jpeg_q90",
+      "resize_90",
+      "safe_crop_1pct"
+    ],
+    "heavy_benign": [
+      "honest_centered_crop_20pct_per_side"
+    ],
+    "attacks": [
+      "mask_aware_crop_rho_0.40",
+      "exact_mask_lama_inpainting"
+    ]
+  },
+  "threshold_protocol": {
+    "fixed_payload_match_threshold": 24,
+    "selected_parameters": [
+      "region_retention_floor",
+      "regional_signal_threshold"
+    ],
+    "selection_constraint": "pooled mild-benign evidence-review rate <= 0.01",
+    "selection_objective": "maximize pooled attack escape diagnosis",
+    "locked_test_access": "only after thresholds are serialized and hashed"
+  },
+  "statistics": {
+    "independent_unit": "source_image",
+    "pooling_unit": "source_image",
+    "bootstrap_resamples": 2000,
+    "intervals": "source-cluster bootstrap for pooled or paired estimates; Wilson for single binomial conditions"
+  }
+}

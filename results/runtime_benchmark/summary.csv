@@ -1,0 +1,16 @@
+cohort,stage,count,mean_ms,p50_ms,p95_ms,stdev_ms
+all_passes,manifest_and_lineage_ms,1200,92.256378,71.018721,175.633014,43.118940
+all_passes,image_preprocess_ms,1200,46.755325,45.614375,58.866559,7.018078
+all_passes,wam_inference_ms,1200,22.867013,21.668080,26.348735,2.229754
+all_passes,region_and_policy_ms,1200,0.577976,0.574917,0.720480,0.117675
+all_passes,end_to_end_ms,1200,162.487288,138.771764,260.162994,50.828718
+first_pass,manifest_and_lineage_ms,400,144.816805,144.024263,202.796888,35.760872
+first_pass,image_preprocess_ms,400,53.330261,54.461815,61.257514,6.119961
+first_pass,wam_inference_ms,400,25.605048,25.792252,27.097332,1.254195
+first_pass,region_and_policy_ms,400,0.649108,0.692189,0.764648,0.122444
+first_pass,end_to_end_ms,400,224.437645,225.469942,288.692754,40.542776
+repeat_passes,manifest_and_lineage_ms,800,65.976165,66.205278,79.703192,8.767340
+repeat_passes,image_preprocess_ms,800,43.467857,43.908323,50.756792,4.769121
+repeat_passes,wam_inference_ms,800,21.497996,21.141260,23.047080,1.022563
+repeat_passes,region_and_policy_ms,800,0.542410,0.562744,0.650566,0.097434
+repeat_passes,end_to_end_ms,800,131.512110,132.261067,153.274819,13.196109

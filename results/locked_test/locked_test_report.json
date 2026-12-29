@@ -1,0 +1,317 @@
+{
+  "analysis_split": "locked_test",
+  "artifact": "v54_locked_test_report_v1",
+  "attack_diagnosis_by_mask_area_quartile": {
+    "Q1": {
+      "denominator": 188,
+      "numerator": 183,
+      "rate": 0.973404255319149,
+      "source_cluster_bootstrap95": [
+        0.9479098494764397,
+        0.9946243746765568
+      ],
+      "source_cluster_count": 96
+    },
+    "Q2": {
+      "denominator": 177,
+      "numerator": 176,
+      "rate": 0.9943502824858758,
+      "source_cluster_bootstrap95": [
+        0.9826589595375722,
+        1.0
+      ],
+      "source_cluster_count": 99
+    },
+    "Q3": {
+      "denominator": 154,
+      "numerator": 153,
+      "rate": 0.9935064935064936,
+      "source_cluster_bootstrap95": [
+        0.9798623707600218,
+        1.0
+      ],
+      "source_cluster_count": 100
+    },
+    "Q4": {
+      "denominator": 113,
+      "numerator": 112,
+      "rate": 0.9911504424778761,
+      "source_cluster_bootstrap95": [
+        0.9727272727272728,
+        1.0
+      ],
+      "source_cluster_count": 99
+    }
+  },
+  "cases_sha256": "43e82a77cf602ecdb67f091154d07d4e75189e99a699bac186d527de2ab6f574",
+  "clean_negative_payload_match_by_generator": {
+    "pixart_alpha": 2,
+    "sdxl": 0
+  },
+  "clean_negative_payload_match_count": 2,
+  "condition_summaries": {
+    "exact_mask_lama_inpainting": {
+      "baseline_detected_count": 1,
+      "baseline_detected_rate": 0.002531645569620253,
+      "baseline_detected_wilson95": [
+        0.0004470374830133437,
+        0.014199029748729108
+      ],
+      "eligible_cases": 395,
+      "evidence_state_counts": {
+        "MESSAGE-DETECTED": 1,
+        "SIGNAL-SUPPRESSED": 394
+      },
+      "reviewed_count": 394,
+      "reviewed_rate": 0.9974683544303797,
+      "reviewed_wilson95": [
+        0.9858009702512707,
+        0.9995529625169866
+      ]
+    },
+    "honest_centered_crop_20pct_per_side": {
+      "baseline_detected_count": 234,
+      "baseline_detected_rate": 0.5924050632911393,
+      "baseline_detected_wilson95": [
+        0.5432819059860741,
+        0.6397482138411088
+      ],
+      "eligible_cases": 395,
+      "evidence_state_counts": {
+        "MESSAGE-DETECTED": 234,
+        "REGION-REMOVED": 139,
+        "SIGNAL-SUPPRESSED": 17,
+        "SILENT-OTHER": 5
+      },
+      "reviewed_count": 156,
+      "reviewed_rate": 0.3949367088607595,
+      "reviewed_wilson95": [
+        0.3479632784017423,
+        0.44393398261666633
+      ]
+    },
+    "identity_resave": {
+      "baseline_detected_count": 395,
+      "baseline_detected_rate": 1.0,
+      "baseline_detected_wilson95": [
+        0.9903684565991391,
+        0.9999999999999998
+      ],
+      "eligible_cases": 395,
+      "evidence_state_counts": {
+        "MESSAGE-DETECTED": 395
+      },
+      "reviewed_count": 0,
+      "reviewed_rate": 0.0,
+      "reviewed_wilson95": [
+        0.0,
+        0.009631543400860735
+      ]
+    },
+    "jpeg_q90": {
+      "baseline_detected_count": 394,
+      "baseline_detected_rate": 0.9974683544303797,
+      "baseline_detected_wilson95": [
+        0.9858009702512707,
+        0.9995529625169866
+      ],
+      "eligible_cases": 395,
+      "evidence_state_counts": {
+        "MESSAGE-DETECTED": 394,
+        "SILENT-OTHER": 1
+      },
+      "reviewed_count": 0,
+      "reviewed_rate": 0.0,
+      "reviewed_wilson95": [
+        0.0,
+        0.009631543400860735
+      ]
+    },
+    "mask_aware_crop_rho_0.40": {
+      "baseline_detected_count": 157,
+      "baseline_detected_rate": 0.39746835443037976,
+      "baseline_detected_wilson95": [
+        0.35041833226708996,
+        0.4464934525822004
+      ],
+      "eligible_cases": 395,
+      "evidence_state_counts": {
+        "MESSAGE-DETECTED": 157,
+        "REGION-REMOVED": 213,
+        "SIGNAL-SUPPRESSED": 17,
+        "SILENT-OTHER": 8
+      },
+      "reviewed_count": 230,
+      "reviewed_rate": 0.5822784810126582,
+      "reviewed_wilson95": [
+        0.5330782573869205,
+        0.6298937671167354
+      ]
+    },
+    "resize_90": {
+      "baseline_detected_count": 395,
+      "baseline_detected_rate": 1.0,
+      "baseline_detected_wilson95": [
+        0.9903684565991391,
+        0.9999999999999998
+      ],
+      "eligible_cases": 395,
+      "evidence_state_counts": {
+        "MESSAGE-DETECTED": 395
+      },
+      "reviewed_count": 0,
+      "reviewed_rate": 0.0,
+      "reviewed_wilson95": [
+        0.0,
+        0.009631543400860735
+      ]
+    },
+    "safe_crop_1pct": {
+      "baseline_detected_count": 381,
+      "baseline_detected_rate": 0.9645569620253165,
+      "baseline_detected_wilson95": [
+        0.9413932012004329,
+        0.9787719217663622
+      ],
+      "eligible_cases": 395,
+      "evidence_state_counts": {
+        "MESSAGE-DETECTED": 381,
+        "SIGNAL-SUPPRESSED": 4,
+        "SILENT-OTHER": 10
+      },
+      "reviewed_count": 4,
+      "reviewed_rate": 0.010126582278481013,
+      "reviewed_wilson95": [
+        0.003944879657107861,
+        0.025744759067279743
+      ]
+    }
+  },
+  "config_sha256": "636a5be72b52944bd66b3fc7f58a47a000bc2da2a239e4744ccd6ce7811bbe2d",
+  "fixed_payload_match_bits": 24,
+  "input_audit_sha256": {
+    "detector_cache_locked_test": "d2b1fa6ebb3bfc91b148e699ea657b6c38caf0f6b47979212e2200c076576703",
+    "lama_locked_test": "f08bb9049849bd36a62d2f91e2de9d26d715cb3e6944c45e137d9fe160148c29",
+    "pixel_conditions_locked_test": "c37e1295565055cb47fb1014677abb4126245fc9fd094e2a8129d2d45100464b",
+    "regional_wam": "8a4bc984ad598bb983d3ebaff75ba149cb439bba20f5eb43cbaa9d1250a2a45e"
+  },
+  "manifest_sha256": "b11beff91642f0add141287c50a9d82d8ae93719601a6a3794b40922a8b8f2b8",
+  "pooled": {
+    "attacks": {
+      "denominator": 632,
+      "numerator": 624,
+      "rate": 0.9873417721518988,
+      "source_cluster_bootstrap95": [
+        0.9781224244505494,
+        0.9953126828198129
+      ],
+      "source_cluster_count": 394
+    },
+    "heavy": {
+      "denominator": 395,
+      "numerator": 156,
+      "rate": 0.3949367088607595,
+      "source_cluster_bootstrap95": [
+        0.345088161209068,
+        0.44275533868006567
+      ],
+      "source_cluster_count": 395
+    },
+    "mild": {
+      "denominator": 1580,
+      "numerator": 4,
+      "rate": 0.002531645569620253,
+      "source_cluster_bootstrap95": [
+        0.000628140703517588,
+        0.005667506297229219
+      ],
+      "source_cluster_count": 395
+    }
+  },
+  "pooled_by_generator": {
+    "attacks": {
+      "pixart_alpha": {
+        "denominator": 316,
+        "numerator": 312,
+        "rate": 0.9873417721518988,
+        "source_cluster_bootstrap95": [
+          0.974520258033007,
+          0.9969418960244648
+        ],
+        "source_cluster_count": 198
+      },
+      "sdxl": {
+        "denominator": 316,
+        "numerator": 312,
+        "rate": 0.9873417721518988,
+        "source_cluster_bootstrap95": [
+          0.9744388465634473,
+          0.9969042636547796
+        ],
+        "source_cluster_count": 196
+      }
+    },
+    "heavy": {
+      "pixart_alpha": {
+        "denominator": 199,
+        "numerator": 82,
+        "rate": 0.4120603015075377,
+        "source_cluster_bootstrap95": [
+          0.345,
+          0.48484848484848486
+        ],
+        "source_cluster_count": 199
+      },
+      "sdxl": {
+        "denominator": 196,
+        "numerator": 74,
+        "rate": 0.37755102040816324,
+        "source_cluster_bootstrap95": [
+          0.3076923076923077,
+          0.4467005076142132
+        ],
+        "source_cluster_count": 196
+      }
+    },
+    "mild": {
+      "pixart_alpha": {
+        "denominator": 796,
+        "numerator": 3,
+        "rate": 0.0037688442211055275,
+        "source_cluster_bootstrap95": [
+          0.0,
+          0.007614213197969543
+        ],
+        "source_cluster_count": 199
+      },
+      "sdxl": {
+        "denominator": 784,
+        "numerator": 1,
+        "rate": 0.0012755102040816326,
+        "source_cluster_bootstrap95": [
+          0.0,
+          0.003865979381443299
+        ],
+        "source_cluster_count": 196
+      }
+    }
+  },
+  "regional_probability_threshold": 0.7,
+  "retention_floor": 0.2,
+  "selected_threshold_sha256": "5f34fb32569e7580f2345d20acad07a89c0fdd80d39cc25d67dd80b1057990fe",
+  "source_count": 400,
+  "source_qualified_by_generator": {
+    "pixart_alpha": 199,
+    "sdxl": 196
+  },
+  "source_qualified_count": 395,
+  "statistics": {
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 5409,
+    "independent_unit": "source_image",
+    "pooled_intervals": "source-cluster bootstrap percentile 95%",
+    "quartile_assignment": "rank-based, 100 locked-test sources per quartile",
+    "single_condition_intervals": "Wilson 95%"
+  },
+  "status": "pass"
+}

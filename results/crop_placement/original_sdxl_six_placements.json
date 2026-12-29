@@ -1,0 +1,13 @@
+{
+  "cohort": "original_sdxl_six_recorded_placements",
+  "diagnosed": 1945,
+  "eligible_nonzero_edits": 9504,
+  "evidence_counts": {
+    "region-removed": 1704,
+    "signal-suppressed": 241,
+    "silent-other": 726
+  },
+  "qualified_sources": 198,
+  "signed_audit_inputs_sha256": "224d8ea3ff070c32f413f72cdef126b5dac8f7ca0e0a454570459955537939e3",
+  "strict_escapes": 2671
+}

@@ -1,0 +1,25 @@
+{
+  "experiment_id": "v54_expanded_grid_v1",
+  "stage_id": "v54_posthoc_grid_extension_v1",
+  "analysis_status": "post-hoc grid extension on frozen prompt-disjoint sources",
+  "base_config": "configs/verification.json",
+  "base_config_sha256": "28128cc80f8227ebaa36a8dbd348d53deb0af4710017853e9e5e38f20bb484d3",
+  "threshold_artifact": "results/threshold_calibration/reproduced/selected_thresholds.json",
+  "threshold_artifact_sha256": "5f34fb32569e7580f2345d20acad07a89c0fdd80d39cc25d67dd80b1057990fe",
+  "split": "locked_test",
+  "centered_per_side_fractions": [0.0, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40],
+  "removed_area_fractions": [0.0, 0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80],
+  "placement_methods": ["center", "left", "right", "top", "bottom", "random"],
+  "derived_policy": "mask-aware selects the minimum signed-mask retention among left/right/top/bottom without detector access",
+  "crop_restore": "PIL LANCZOS to the original 1024x1024 dimensions",
+  "fixed_payload_match_bits": 24,
+  "retention_floor": 0.20,
+  "regional_probability_threshold": 0.70,
+  "random_seed": 5409,
+  "statistics": {
+    "independent_unit": "source_image",
+    "bootstrap_resamples": 2000,
+    "report_original_expanded_and_pooled": true,
+    "calibration_images_excluded_from_evaluation": true
+  }
+}

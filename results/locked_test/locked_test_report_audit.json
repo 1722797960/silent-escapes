@@ -1,0 +1,33 @@
+{
+  "audit": "v54_locked_test_report_audit_v1",
+  "cases_sha256": "43e82a77cf602ecdb67f091154d07d4e75189e99a699bac186d527de2ab6f574",
+  "clean_negative_payload_match_by_generator": {
+    "pixart_alpha": 2,
+    "sdxl": 0
+  },
+  "max_abs_regional_probability_error": 1.7514298378262794e-07,
+  "max_abs_retention_error": 0.0,
+  "pooled_counts": {
+    "attacks": {
+      "denominator": 632,
+      "numerator": 624
+    },
+    "heavy": {
+      "denominator": 395,
+      "numerator": 156
+    },
+    "mild": {
+      "denominator": 1580,
+      "numerator": 4
+    }
+  },
+  "report_sha256": "f45efc4282ee5dfff11b78abc9dcd824b53f130f1cad68aa26ed4d75704fc2cb",
+  "source_qualified_by_generator": {
+    "pixart_alpha": 199,
+    "sdxl": 196
+  },
+  "status": "pass",
+  "threshold_sha256": "5f34fb32569e7580f2345d20acad07a89c0fdd80d39cc25d67dd80b1057990fe",
+  "verified_case_rows": 2800,
+  "verified_sources": 400
+}

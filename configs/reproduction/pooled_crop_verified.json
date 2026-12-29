@@ -1,0 +1,57 @@
+{
+  "experiment_id": "v54_pooled_crop_v1",
+  "analysis_status": "post-hoc pooled analysis over audited original and prompt-disjoint locked-test cohorts",
+  "original_centered_rows": "results/centered_cropping/sdxl/detection.json",
+  "original_centered_rows_sha256": "cc06f2ba404dcbdf49e18c9829f26130255a4d17baf012806aa7deaa0393b740",
+  "original_position_rows": "results/crop_placement/original/audit_rows.jsonl",
+  "original_position_rows_sha256": "2f6da51846cda0497bcefe50fd99c86693cdafcbd467a689e63008257dd15739",
+  "extension_config": "configs/reproduction/expanded_grid.json",
+  "extension_config_sha256": "2594f84b49c3e454a5846c658efb066c257a2cfe15e81ecc1cf327d6f98b772a",
+  "payload_match_bits": 24,
+  "benchmark_retention_floor": 0.05,
+  "benchmark_regional_probability_threshold": 0.5,
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 54056,
+  "centered_per_side_fractions": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4
+  ],
+  "removed_area_fractions": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "placement_methods": [
+    "center",
+    "left",
+    "right",
+    "top",
+    "bottom",
+    "random",
+    "mask_aware"
+  ],
+  "reporting_strata": [
+    "original_sdxl",
+    "extension_all",
+    "extension_sdxl",
+    "extension_pixart_alpha",
+    "pooled_sdxl",
+    "pooled_all"
+  ],
+  "output_dir": "results/crop_placement/pooled",
+  "extension_records": "results/case_records/crop_extension.csv",
+  "extension_records_sha256": "cb77666348af1ee2290b105390cd14ef5b1cee6fc391b295462833291f49fce1"
+}

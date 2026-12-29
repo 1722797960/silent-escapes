@@ -1,0 +1,15 @@
+{
+  "audit_expanded_crop_grid": "src/verification/audit_expanded_crop_grid.py",
+  "audit_pooled_crop_summary": "src/verification/audit_pooled_crop_summary.py",
+  "expanded_crop_grid": "src/image_editing/expanded_crop_grid.py",
+  "placement_attack_suite": "src/image_editing/placement_attack_suite.py",
+  "placement_audit": "src/verification/placement_audit.py",
+  "placement_summarize": "src/statistics/placement_summarize.py",
+  "plot_pooled_crop": "src/visualization/plot_pooled_crop.py",
+  "provenance_placement_cohort": "src/provenance/provenance_placement_cohort.py",
+  "provenance_placement_cohort_analysis": "src/provenance/provenance_placement_cohort_analysis.py",
+  "provenance_placement_cohort_audit": "src/provenance/provenance_placement_cohort_audit.py",
+  "provenance_placement_cohort_verify": "src/provenance/provenance_placement_cohort_verify.py",
+  "provenance_placement_inventory": "src/provenance/provenance_placement_inventory.py",
+  "summarize_pooled_crop": "src/statistics/summarize_pooled_crop.py"
+}

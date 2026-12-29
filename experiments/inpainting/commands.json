@@ -1,0 +1,21 @@
+{
+  "audit_approx_mask_detector": "src/verification/audit_approx_mask_detector.py",
+  "audit_approx_mask_pixels": "src/verification/audit_approx_mask_pixels.py",
+  "audit_approx_mask_summary": "src/verification/audit_approx_mask_summary.py",
+  "audit_lama_condition": "src/verification/audit_lama_condition.py",
+  "cache_approx_mask_detector": "src/verification/cache_approx_mask_detector.py",
+  "editing_audit": "src/verification/editing_audit.py",
+  "editing_mask_finalize": "src/image_editing/editing_mask_finalize.py",
+  "editing_registry": "src/image_editing/editing_registry.py",
+  "editing_sign": "src/provenance/editing_sign.py",
+  "editing_wam_finalize": "src/image_editing/editing_wam_finalize.py",
+  "editing_wam_infer": "src/image_editing/editing_wam_infer.py",
+  "generate_approx_masks": "src/image_editing/generate_approx_masks.py",
+  "generate_lama_condition": "src/watermarking/generate_lama_condition.py",
+  "inpainting_audit": "src/verification/inpainting_audit.py",
+  "inpainting_lama": "src/image_editing/inpainting_lama.py",
+  "inpainting_resign": "src/provenance/inpainting_resign.py",
+  "plot_approx_mask": "src/visualization/plot_approx_mask.py",
+  "summarize_approx_mask": "src/statistics/summarize_approx_mask.py",
+  "summarize_inpainting": "src/statistics/summarize_inpainting.py"
+}

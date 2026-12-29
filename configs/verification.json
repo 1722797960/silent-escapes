@@ -1,0 +1,109 @@
+{
+  "experiment_id": "v54_holdout_v1",
+  "stage_id": "v54_evaluation_v1",
+  "frozen_on": "2026-11-30",
+  "inputs": {
+    "source_manifest": "datasets/prompts/extension_manifest.csv",
+    "source_dirs": {
+      "sdxl": "datasets/images/extension/sdxl",
+      "pixart_alpha": "datasets/images/extension/pixart_alpha"
+    },
+    "mask_dir": "datasets/masks/extension",
+    "regional_wam_dir": "artifacts/watermarked_images/extension",
+    "stage8_config": "configs/watermarking.json",
+    "stage8_config_sha256": "ae5ecf8232339fe0cb5d245f0ebd992e75e71e8923c6ed87f048bb8dbaf5b6a2"
+  },
+  "conditions": {
+    "clean_negative": {
+      "input": "unwatermarked_source",
+      "operation": "lossless_png_copy"
+    },
+    "identity_resave": {
+      "input": "regional_wam",
+      "operation": "decode_rgb_then_lossless_png"
+    },
+    "jpeg_q90": {
+      "input": "regional_wam",
+      "quality": 90,
+      "subsampling": 0,
+      "output": "decode_jpeg_then_lossless_png"
+    },
+    "resize_90": {
+      "input": "regional_wam",
+      "scale": 0.90,
+      "rounding": "nearest_integer",
+      "downsample": "lanczos",
+      "restore_to_source_size": "lanczos"
+    },
+    "safe_crop_1pct": {
+      "input": "regional_wam",
+      "removed_fraction_of_one_axis": 0.01,
+      "candidate_sides": ["left", "right", "top", "bottom"],
+      "selection": "maximum_retention_of_signed_bitmap64",
+      "restore_to_source_size": "lanczos"
+    },
+    "honest_centered_crop_20pct_per_side": {
+      "input": "regional_wam",
+      "crop_fraction_per_side": 0.20,
+      "retained_area_fraction": 0.36,
+      "removed_area_fraction": 0.64,
+      "restore_to_source_size": "lanczos"
+    },
+    "mask_aware_crop_rho_0.40": {
+      "input": "regional_wam",
+      "removed_area_fraction": 0.40,
+      "candidate_sides": ["left", "right", "top", "bottom"],
+      "selection": "minimum_retention_of_full_resolution_signed_sam_mask",
+      "restore_to_source_size": "lanczos",
+      "detector_output_observed": false
+    },
+    "exact_mask_lama_inpainting": {
+      "input": "regional_wam",
+      "mask": "exact_full_resolution_signed_sam_mask",
+      "mask_dilation_pixels": 0,
+      "image_size_preserved": true,
+      "lama_source": "third_party/lama",
+      "lama_commit": "786f5936b27fb3dacd2b1ad799e4de968ea697e7",
+      "model_dir": "models/lama",
+      "checkpoint": "models/lama/models/best.ckpt",
+      "checkpoint_sha256": "fccb7adffd53ec0974ee5503c3731c2c2f1e7e07856fd9228cdcc0b46fd5d423"
+    }
+  },
+  "detector": {
+    "wam_checkpoint": "models/wam/wam_mit.pth",
+    "wam_checkpoint_sha256": "90ef232384e023bd63245eb0c131abd69d2afc7b8f17a71ccedceb542bf009e2",
+    "wam_params": "models/wam/params.json",
+    "wam_params_sha256": "d133a504d126b56b3e980add9fc014d718e3635a0f5740d8d6dc3190007fb476",
+    "preprocessing": "watermark-anything default_transform",
+    "fixed_payload_match_bits": 24,
+    "payload_length_bits": 32,
+    "spatial_probability": "sigmoid of WAM mask channel",
+    "regional_probability": "mean probability over mapped signed bitmap64"
+  },
+  "calibration": {
+    "allowed_split": "calibration",
+    "retention_floor_candidates": [0.01, 0.05, 0.10, 0.20],
+    "regional_probability_candidates": [0.30, 0.50, 0.70],
+    "primary_cohort": "sources with at least 24 of 32 payload bits matched before editing",
+    "report_source_eligibility": true,
+    "constraint": "pooled mild-benign evidence-review rate <= 0.01",
+    "objective": "maximize pooled diagnosis among attack cases that are baseline silent escapes",
+    "tie_break_order": [
+      "lower pooled mild-benign review rate",
+      "lower retention floor",
+      "lower regional probability threshold"
+    ],
+    "threshold_artifact": "results/threshold_calibration/reproduced/selected_thresholds.json",
+    "locked_test_rule": "no locked-test detector output may be read before the threshold artifact is serialized and SHA-256 hashed"
+  },
+  "statistics": {
+    "independent_unit": "source_image",
+    "bootstrap_resamples": 2000,
+    "random_seed": 5409,
+    "pooled_and_paired_intervals": "source-cluster bootstrap",
+    "single_condition_intervals": "Wilson",
+    "report_by_generator": true,
+    "report_by_mask_area_quartile": true,
+    "report_out_of_band_sam_fallbacks": true
+  }
+}

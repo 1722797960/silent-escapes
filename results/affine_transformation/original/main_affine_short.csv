@@ -1,0 +1,5 @@
+group,conditions,sources,condition_assets,message_escapes,message_escape_rate_pct,message_escape_cluster_ci95_low_pct,message_escape_cluster_ci95_high_pct,evidence_reviews,evidence_review_rate_pct,evidence_review_cluster_ci95_low_pct,evidence_review_cluster_ci95_high_pct,silent_other,silent_other_rate_pct,median_mask_iou,median_signed_region_coverage,median_projection_iou,min_projection_iou,max_retention_abs_delta,evidence_mismatches
+Rotation,rotate_m02deg;rotate_m05deg;rotate_p02deg;rotate_p05deg,198,792,44,5.556,3.03,8.333,5,0.631,0.0,1.641,39,4.924,,,0.985009,0.821429,0.000382022,0
+Scale,scale_095;scale_105,198,396,27,6.818,3.788,10.101,7,1.768,0.505,3.535,20,5.051,,,0.986238,0.84,0.007503658,0
+Horizontal translation,translate_x_m05;translate_x_p05,198,396,45,11.364,7.828,15.152,2,0.505,0.0,1.263,43,10.859,,,1.0,1.0,0.003064516,0
+Vertical translation,translate_y_m05;translate_y_p05,198,396,30,7.576,4.545,11.111,5,1.263,0.253,2.778,25,6.313,,,1.0,1.0,0.003365385,0

@@ -1,0 +1,33 @@
+{
+  "experiment_id": "v54_holdout_v1",
+  "stage_id": "v54_localization_v1",
+  "frozen_on": "2026-11-30",
+  "source_manifest": "datasets/prompts/extension_manifest.csv",
+  "source_dirs": {
+    "sdxl": "datasets/images/extension/sdxl",
+    "pixart_alpha": "datasets/images/extension/pixart_alpha"
+  },
+  "sam": {
+    "model_type": "vit_b",
+    "checkpoint": "models/sam/sam_vit_b_01ec64.pth",
+    "checkpoint_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+    "points_per_side": 16,
+    "pred_iou_threshold": 0.86,
+    "stability_threshold": 0.90,
+    "min_mask_region_area": 2000,
+    "preferred_area_fraction": [0.02, 0.60],
+    "small_subject_fraction": 0.03,
+    "out_of_band_target_fraction": 0.25,
+    "no_mask_policy": "mark_ineligible"
+  },
+  "wam": {
+    "checkpoint": "models/wam/wam_mit.pth",
+    "checkpoint_sha256": "90ef232384e023bd63245eb0c131abd69d2afc7b8f17a71ccedceb542bf009e2",
+    "params_json": "models/wam/params.json",
+    "params_sha256": "d133a504d126b56b3e980add9fc014d718e3635a0f5740d8d6dc3190007fb476",
+    "payload_bits": 32,
+    "payload_derivation": "sha256_msb32_v1",
+    "payload_domain_separator": "silent-escapes|v54_holdout_v1|wam-payload-v1",
+    "signed_mask_grid": [64, 64]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "audit_protocol": "src/verification/audit_protocol.py",
+  "check_baseline": "src/watermarking/check_baseline.py",
+  "recompute_region_retention": "src/watermarking/recompute_region_retention.py",
+  "sign_images": "src/provenance/sign_images.py",
+  "strict_paired_comparison": "src/watermarking/strict_paired_comparison.py",
+  "table_statistics": "src/statistics/table_statistics.py",
+  "verify_baseline": "src/verification/verify_baseline.py",
+  "verify_images": "src/verification/verify_images.py",
+  "wam_detect": "src/verification/wam_detect.py",
+  "wam_embed": "src/watermarking/wam_embed.py",
+  "wam_regional_detect": "src/verification/wam_regional_detect.py",
+  "wam_regional_embed": "src/watermarking/wam_regional_embed.py",
+  "watermark_attack": "src/image_editing/watermark_attack.py",
+  "watermark_detect": "src/verification/watermark_detect.py",
+  "watermark_embed": "src/watermarking/watermark_embed.py"
+}

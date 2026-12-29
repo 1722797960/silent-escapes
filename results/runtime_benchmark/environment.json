@@ -1,0 +1,38 @@
+{
+  "c2pa_python": "0.37.10",
+  "cuda_available": true,
+  "device": "cuda:0",
+  "mode": "full",
+  "model_startup_ms": 4891.221512,
+  "numpy": "2.2.6",
+  "nvidia_smi": [
+    {
+      "driver": "550.120",
+      "index": "0",
+      "memory_mib": "12288",
+      "name": "NVIDIA GeForce RTX 3080 Ti"
+    },
+    {
+      "driver": "550.120",
+      "index": "1",
+      "memory_mib": "12288",
+      "name": "NVIDIA GeForce RTX 3080 Ti"
+    },
+    {
+      "driver": "550.120",
+      "index": "2",
+      "memory_mib": "12288",
+      "name": "NVIDIA GeForce RTX 3080 Ti"
+    }
+  ],
+  "pillow": "12.3.0",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "processor": "x86_64",
+  "psutil": "7.2.2",
+  "python": "3.10.14 (main, May  6 2024, 19:42:50) [GCC 11.2.0]",
+  "repetitions": 3,
+  "schema": "protocol-v2-benchmark-environment-1",
+  "seed": 20261014,
+  "torch": "2.5.1+cu124",
+  "warmup_cases": 20
+}

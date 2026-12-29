@@ -1,0 +1,76 @@
+{
+  "experiment": "C2PA 2.4 AI Disclosure protocol-v2 compatibility matrix",
+  "version": "ai_disclosure_matrix_v1",
+  "base_matrix_condition": "honest-ancestor-ai-child-omits",
+  "conditions": [
+    {
+      "id": "legacy-action-ai",
+      "topology": "ancestor-reference",
+      "parent_semantics": "ai",
+      "parent_ai_disclosure": null,
+      "current_ai_disclosure": null,
+      "expected_semantics": "ai-disclosed-in-chain",
+      "expected_lineage": "ancestor"
+    },
+    {
+      "id": "ancestor-ai-disclosure-child-omits",
+      "topology": "ancestor-reference",
+      "parent_semantics": "digital-creation",
+      "parent_ai_disclosure": "sdxl",
+      "current_ai_disclosure": null,
+      "expected_semantics": "ai-disclosed-in-chain",
+      "expected_lineage": "ancestor"
+    },
+    {
+      "id": "current-ai-disclosure",
+      "topology": "ancestor-reference",
+      "parent_semantics": "capture",
+      "parent_ai_disclosure": null,
+      "current_ai_disclosure": "sdxl",
+      "expected_semantics": "ai-disclosed-in-chain",
+      "expected_lineage": "ancestor"
+    },
+    {
+      "id": "digital-creation-no-ai-disclosure",
+      "topology": "ancestor-reference",
+      "parent_semantics": "digital-creation",
+      "parent_ai_disclosure": null,
+      "current_ai_disclosure": null,
+      "expected_semantics": "no-ai-disclosure-in-chain",
+      "expected_lineage": "ancestor"
+    },
+    {
+      "id": "digital-capture-no-ai-disclosure",
+      "topology": "ancestor-reference",
+      "parent_semantics": "capture",
+      "parent_ai_disclosure": null,
+      "current_ai_disclosure": null,
+      "expected_semantics": "no-ai-disclosure-in-chain",
+      "expected_lineage": "ancestor"
+    },
+    {
+      "id": "cut-chain-fresh-root",
+      "topology": "cut-chain",
+      "parent_semantics": "capture",
+      "parent_ai_disclosure": null,
+      "current_ai_disclosure": null,
+      "expected_semantics": "no-ai-disclosure-in-chain",
+      "expected_lineage": "discontinuity"
+    }
+  ],
+  "pilot_per_dataset": {
+    "identity_resave": 3,
+    "jpeg_q90": 3,
+    "resize_90": 3,
+    "safe_crop_1pct": 3,
+    "centered_crop_10pct_per_side": 2,
+    "centered_crop_20pct_per_side": 2,
+    "lama_inpainting": 2,
+    "mask_aware_crop_rho_0.4": 2
+  },
+  "full_per_dataset": 25,
+  "expected_pilot_cases": 20,
+  "expected_full_cases": 200,
+  "expected_condition_count": 6,
+  "gpu_inference_allowed": false
+}
